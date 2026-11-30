@@ -1,0 +1,120 @@
+{
+  "trading_date": "2026-11-30",
+  "generated_at": "2026-11-30T01:03:42Z",
+  "data_cutoff_at": "2026-11-30T08:50:00+08:00",
+  "model_version": "v1.analyst-scenarios.reconstructed.2026-11-30",
+  "feature_version": "1.0-asof0850-weekend-partial",
+  "prompt_version": "legacy-v1-reconstruction-2026-11-30",
+  "data_manifest_hash": "f9eb218c4c56b5a5067b0242498850f6626e05d616c2a500802385c6473f3081",
+  "scenarios": {
+    "bull": 0.35,
+    "base": 0.4,
+    "bear": 0.25
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "down",
+    "expected_open_gap_bps": 29,
+    "expected_close_return_bps": 22
+  },
+  "narrative": {
+    "market_view": "延遲補建reconstructed/late_generated，非準時正式樣本。美股科技反彈但台指夜盤與本地廣度背離，預期偏開高後震盪回吐、收盤小漲，權值可能強於多數股票。主觀未校準legacy情境，非TimesFM/Ridge輸出。",
+    "open_hypothesis": "情境加權expected_open_gap_bps=+29bp（+0.29%），open_direction=up，相對前收39308.08；科技股利多與夜盤收黑抵銷，不把夜盤-197點或ADR溢價直接套成現貨gap。",
+    "intraday_hypothesis": "gap_fade主情境：開盤反彈後受前日廣度不足及上檔賣壓制約，日內雙向震盪；若買盤全面擴散才轉bull。未使用今日盤中證據，屬未驗證腳本。",
+    "close_hypothesis": "相對前收加權expected_close_return_bps=+22bp（+0.22%），close_direction=up；低於預期開盤+29bp，偏向開高回吐後仍留小漲；base單獨close+10bp不等於整體加權預期。",
+    "breadth_hypothesis": "breadth_direction=down：預期上市股票上漲/(上漲+下跌)<50%；前日438/989=44.29%，權值走強不代表全面上漲，不冒稱等權報酬。",
+    "bull_script": "35%：權值反彈擴散至中小型，09:30後守住開盤與VWAP，股票上漲比率>60%；情境錨點open+120bp、close+180bp。純待驗證條件，不是已發生行情。",
+    "base_script": "40%：海外科技反彈支撐開高，但夜盤與廣度背離、外資賣壓限制延續，open+30bp、close+10bp，開高回吐且上漲股票未過半。",
+    "bear_script": "25%：開盤承接不足，09:30後在前收與VWAP下、股票上漲比率<40%，open-100bp、close-180bp，反彈失敗轉弱。"
+  },
+  "key_drivers": [
+    "美東11/27半日現貨Nasdaq+2.31%、SOX+4.69%、TSMC ADR+3.21%，支撐科技權值反彈；正確標註為週六凌晨已收盤資訊。",
+    "TX202612夜收39153對前日日盤最後39363約-0.5335%，與美科技反彈背離；最新夜盤實際收於11/28 05:00，非11/30新夜盤。",
+    "11/27 TAIEX+0.40%，但股票上漲438、下跌551；本地內部擴散尚弱，不能由指數漲判定普漲。",
+    "官方USD/TWD32.935，小幅台幣升值；外資連10賣，匯率改善不代表現貨買盤已翻多。",
+    "WTI1月11/27跌0.7%；美10Y par4.94%（精確發布時間不足未輸入delta）；ChinaPMI、GTC及本週公司/政策事件仍有風險，不加入未公布結果。"
+  ],
+  "invalidation_conditions": [
+    "若實際TAIEX開盤gap<=+5bp，open up不命中；不能以盤中一度上漲替代開盤。",
+    "若09:30後連續15分鐘守住開盤與VWAP且股票上漲比率>60%，gap_fade/breadth-down主劇本轉bull風險；需獨立時戳資料，另存更新不覆寫。",
+    "若09:30後連續15分鐘在前收與VWAP下且上漲比率<40%，base失效偏bear；只另存盤中更新。",
+    "若正式收盤報酬<=+5bp，close up不命中；若股票上漲/(上漲+下跌)>=50%，breadth down不命中；含平盤與等權另評。"
+  ],
+  "v0_references": [
+    {
+      "trading_date": "2026-10-29",
+      "item": "R01",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A2:P2",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "a7cfe6967062dce611214dcefde11b8773bb02f1a2d77b874c4b8c32fe00011b"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R02",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A3:P3",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "44a8cccd2a5e6b728effb63bf35b04e4d7e056259c73ce2961420be145822447"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R04",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A5:P5",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "7c843480cfbb8a68864c81850c27f260b581e9efb525995f7636a09ec5331ffd"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R14",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A15:P15",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "4ec738793084068f69c0e9ef558797037c40108ee5d99283e16d53fa4c22706f"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R15",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A16:P16",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "e24516948c17416f70979b8d7be75e8f21658868178a45cf1995eb30e652914c"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R16",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A17:P17",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "def7f7cb63ca366b5da62d16c1173c9d279eb043913a76e8416539f677c3abd8"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R17",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A18:P18",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "d15bb93f933d6ae3675895dada1061defb0e11158bd15ca52af0cd252d9d3672"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R18",
+      "note": "僅紀錄/評分規範，不視為已驗證數值係數；完整原列在manifest。",
+      "source_row": "模型規則主表!A19:P19",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "e7fcd560a66e6c9d159f2b5daa891fdc0207358b4e5a61f3613f1f97ff3770d7"
+    },
+    {
+      "trading_date": "2026-09-22",
+      "item": "R01修正沿革",
+      "note": "Open、Close/前收、Close/Open分開預測評分，未依單日勝負調參。",
+      "source_row": "模型修正紀錄!A2:T2",
+      "extracted_at": "2026-11-30T01:02:49Z",
+      "content_hash": "2f1b541e00d435efa240472bba15a61367ab2e7dfd34300783fba16196400c6e"
+    }
+  ],
+  "snapshot_hash": "cbb08c2916f8ea0afa368d3a41714f228c245d04d5f383fe05d20872d3d5586a"
+}
