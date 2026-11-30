@@ -1,0 +1,640 @@
+{
+  "trading_date": "2026-11-30",
+  "target_date": "2026-11-30",
+  "is_trading_day": true,
+  "evaluated_at": "2026-11-30T15:17:42.333419+08:00",
+  "evaluation_version": "legacy-close-evaluation-v1.20261130",
+  "model_version": "v1.analyst-scenarios.reconstructed.2026-11-30",
+  "feature_version": "1.0-asof0850-weekend-partial",
+  "prompt_version": "legacy-v1-reconstruction-2026-11-30",
+  "status": "completed_legacy_reconstructed_late_evaluation",
+  "prediction_snapshot": {
+    "path": "predictions/2026-11-30.json",
+    "git_blob_sha": "97e5a1b3e4c16081369604e1bf463b2b8b8c883f",
+    "commit_sha": "5b563c1c9c09e81766c994dcdbf83096414b3736",
+    "persisted_at": "2026-11-30T01:03:58Z",
+    "generated_at": "2026-11-30T01:03:42+00:00",
+    "data_cutoff_at": "2026-11-30T08:50:00+08:00",
+    "snapshot_hash": "cbb08c2916f8ea0afa368d3a41714f228c245d04d5f383fe05d20872d3d5586a",
+    "hash_verified": true,
+    "raw_utf8_sha256": "8fa83c9fca15a0daa4d62527ce0ba59e688203ca67d9a71ef7b03f9cb34a31c7"
+  },
+  "prediction_source_manifest": {
+    "path": "data/manifests/2026-11-30.json",
+    "git_blob_sha": "1047bb82c4e59cd290ea903d25a0497533fd620a",
+    "canonical_sha256": "f9eb218c4c56b5a5067b0242498850f6626e05d616c2a500802385c6473f3081",
+    "hash_verified": true
+  },
+  "eligibility": {
+    "cohort": "legacy_v1_late_reconstructed_not_0830_0840_ohlc_research",
+    "eligible_for_on_time_premarket_metrics": false,
+    "eligible_for_new_ohlc_or_news_trial_metrics": false,
+    "reason": "Generated09:03:42 and persisted09:03:58 after cash open and08:40 formal deadline; claimed08:50 cutoff exceeds formal08:30.",
+    "hash_limitation": "Consistency does not prove pre-open existence or historical availability."
+  },
+  "realization_path": "realizations/2026-11-30.json",
+  "realization": {
+    "trading_date": "2026-11-30",
+    "previous_close": 39308.08,
+    "open": 39904.07,
+    "high": 41208.27,
+    "low": 39904.07,
+    "close": 41119.55,
+    "turnover": 1019685062523,
+    "turnover_scope": "TWSE MI_INDEX inclusive total(1~15), not regular-session headline",
+    "turnover_regular_twd_rounded": 995597000000,
+    "breadth_up": 788,
+    "breadth_down": 235,
+    "breadth_flat": 59,
+    "breadth_scope": "TWSE stocks column, exclude flat from ratio",
+    "otc_return_pct": 6.06,
+    "heavyweight_contribution_points": {},
+    "observed_at": "2026-11-30T15:17:42.333419+08:00",
+    "intraday_summary": {
+      "complete_index_series_available": true,
+      "high_time": "12:39:15",
+      "low_time": "09:00:05",
+      "above_open_samples": 3239,
+      "below_open_samples": 0,
+      "first30_end": [
+        "09:30:00",
+        40436.76
+      ],
+      "vwap": null,
+      "intraday_stock_breadth": null
+    },
+    "sector_return_pct": {
+      "電子工業類指數": 5.21,
+      "金融保險類指數": 1.28
+    },
+    "source_manifest": [
+      {
+        "id": "twse_market",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261130&type=ALLBUT0999",
+        "trading_date": "2026-11-30",
+        "fetched_at": "2026-11-30T07:16:01.764667+00:00",
+        "response_sha256": "2a4c1ab660d9c80d69b0d41152f3c99ba0d11d1b1150548f15c42c711e502c29",
+        "extract": {
+          "index_row": [
+            "發行量加權股價指數",
+            "41,119.55",
+            "<p style ='color:red'>+</p>",
+            "1,811.47",
+            "4.61",
+            ""
+          ],
+          "breadth_fields": [
+            "類型",
+            "整體市場",
+            "股票"
+          ],
+          "breadth_rows": [
+            [
+              "上漲(漲停)",
+              "8,523(246)",
+              "788(84)"
+            ],
+            [
+              "下跌(跌停)",
+              "1,413(140)",
+              "235(1)"
+            ],
+            [
+              "持平",
+              "370",
+              "59"
+            ],
+            [
+              "未成交",
+              "26,474",
+              "5"
+            ],
+            [
+              "無比價",
+              "5,820",
+              "1"
+            ]
+          ],
+          "inclusive_turnover_twd": 1019685062523,
+          "sector_return_pct": {
+            "電子工業類指數": 5.21,
+            "金融保險類指數": 1.28
+          }
+        }
+      },
+      {
+        "id": "twse_5second_index",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261130",
+        "trading_date": "2026-11-30",
+        "fetched_at": "2026-11-30T07:16:08.133635+00:00",
+        "response_sha256": "708e85cbc281af9af2f77c98ce31200706fe62b3c1e8c5049ad81340aa05db4c",
+        "total_rows": 3241,
+        "rows_used": 3240,
+        "interval_seconds": 5,
+        "filter": "Exclude09:00:00 previous-close reference; use09:00:05 through13:30:00 inclusive.",
+        "first": [
+          "09:00:05",
+          39904.07
+        ],
+        "last": [
+          "13:30:00",
+          41119.55
+        ],
+        "high": [
+          "12:39:15",
+          41208.27
+        ],
+        "low": [
+          "09:00:05",
+          39904.07
+        ],
+        "first30_end": [
+          "09:30:00",
+          40436.76
+        ]
+      },
+      {
+        "id": "cna_close",
+        "url": "https://www.cna.com.tw/news/afe/202611300104.aspx",
+        "published_at": "2026-11-30T13:48:00+08:00",
+        "verified_at": "2026-11-30T15:17:42.333419+08:00",
+        "extract": {
+          "open": 39904.07,
+          "high": 41208.27,
+          "low": 39904.07,
+          "close": 41119.55,
+          "regular_turnover_twd_rounded": 995597000000,
+          "breadth_reported": [
+            804,
+            238,
+            68
+          ]
+        },
+        "scope_note": "CNA breadth804/238/68 differs from official stock subset788/235/59; use TWSE for target. Inclusive turnover differs from regular-session headline."
+      },
+      {
+        "id": "cna_drivers",
+        "url": "https://www.cna.com.tw/news/afe/202611300119.aspx",
+        "published_at": "2026-11-30T14:20:00+08:00",
+        "updated_at": "2026-11-30T14:28:00+08:00",
+        "verified_at": "2026-11-30T15:17:42.333419+08:00",
+        "extract": {
+          "drivers": [
+            "美股期貨與日韓股市走強",
+            "MSCI季度調整收盤生效",
+            "電子及中小型廣泛上漲"
+          ],
+          "last_auction_turnover_twd_rounded": 271466000000,
+          "tsmc_close": 2280,
+          "tsmc_change": 100,
+          "otc_return_pct": 6.06
+        },
+        "attribution_note": "Reported market explanations and closing auction volume, not causal price coefficients or all-day flow proof."
+      },
+      {
+        "id": "cna_intraday",
+        "url": "https://www.cna.com.tw/news/afe/202611300036.aspx",
+        "published_at": "2026-11-30T11:01:00+08:00",
+        "updated_at": "2026-11-30T11:26:00+08:00",
+        "verified_at": "2026-11-30T15:17:42.333419+08:00",
+        "extract": {
+          "at_1050_index": 40286.6,
+          "at_1050_otc_return_pct": 4.56,
+          "path": "早盤漲幅收斂後仍守穩4萬點；午後再走高由官方序列確認。"
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "trading_date": "2026-11-30",
+    "open_direction_realized": "up",
+    "open_direction_hit": 1.0,
+    "close_direction_realized": "up",
+    "close_direction_hit": 1.0,
+    "open_gap_bps_realized": 151.62022668113062,
+    "open_gap_mae_bps": 122.62022668113062,
+    "close_return_bps_realized": 460.83909465941986,
+    "close_return_mae_bps": 438.83909465941986,
+    "mfe_bps": 483.4095178395881,
+    "mae_bps": 151.62022668113062,
+    "scenario_outcome": "bull",
+    "brier_score": 0.215,
+    "sample_count": 1,
+    "sample_period": [
+      "2026-11-30",
+      "2026-11-30"
+    ],
+    "direction_neutral_band_bps": 5,
+    "breadth_ratio": 0.7702834799608993,
+    "breadth_direction_realized": "up",
+    "breadth_direction_hit": 0,
+    "direction_hits": 2,
+    "direction_targets_scored": 3,
+    "intraday_regime_formal_accuracy": null,
+    "intraday_regime_realized": null,
+    "gap_fade_terminal_claim_hit": 0,
+    "intraday_diagnostic": "Open at full-day low; all3239 subsequent samples above open; close above open despite intraday pullbacks. No predeclared full regime classifier in repo.",
+    "open_gap_signed_error_bps": -122.62022668113062,
+    "close_return_signed_error_bps": -438.83909465941986,
+    "expected_open_price": 39422.073432,
+    "expected_close_price": 39394.557776,
+    "open_price_absolute_error_points": 481.9965680000023,
+    "close_price_absolute_error_points": 1724.9922240000014,
+    "open_to_close_return_bps": 304.6005081687175,
+    "range_bps_previous_close": 331.7892911584583,
+    "scenario_most_likely_predicted": "base",
+    "scenario_argmax_hit": 0,
+    "brier_score_unnormalized": 0.645,
+    "scenario_log_loss": 1.0498221244986778,
+    "brier_uniform": 0.2222222222222222,
+    "brier_improvement_vs_uniform": 0.007222222222222213,
+    "snapshot_scenario_probability_score": null,
+    "scenario_scope_note": "Brier is repo terminal-return proxy: bull>50/base[-50,50]/bear<-50bp. Snapshot has conditional scripts and point anchors, not exhaustive outcome buckets; no full bull-path validation from this score.",
+    "calibration_error": null,
+    "calibration_note": "One late reconstructed observation permits loss calculation, not calibration/ECE, probability validation or out-of-sample accuracy.",
+    "mfe_mae_note": "Repository mfe_bps=high/prev-1 and mae_bps=low/prev-1, not strategy excursions or regression MAE."
+  },
+  "narrative_evaluation": [
+    {
+      "field": "market_view",
+      "verdict": "partial",
+      "reason": "偏開高收紅成立，但開高回吐小漲與權值強於多數股票的主敘事錯誤；實際強勢延伸且OTC+6.06%。",
+      "error_types": [
+        "weight_misspecification",
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "open_hypothesis",
+      "verdict": "partial",
+      "reason": "up方向命中，29bp顯著低估實際開盤gap。",
+      "error_types": [
+        "magnitude_underestimate"
+      ]
+    },
+    {
+      "field": "intraday_hypothesis",
+      "verdict": "incorrect",
+      "reason": "全日最低即開盤，其後全部5秒樣本高於開盤；局部回檔不等於開盤缺口回吐。",
+      "error_types": [
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "close_hypothesis",
+      "verdict": "partial",
+      "reason": "up方向命中，22bp大幅低估實際；C<O的回吐命題不成立。",
+      "error_types": [
+        "magnitude_underestimate",
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "breadth_hypothesis",
+      "verdict": "incorrect",
+      "reason": "股票788漲235跌，上漲比率77.028348%>50%，與down相反。",
+      "error_types": [
+        "wrong_direction",
+        "weight_misspecification"
+      ]
+    },
+    {
+      "field": "bull_script",
+      "verdict": "partial",
+      "reason": "非台積電與中小型擴散符合，實際超過180bp錨點；缺09:30後連續15分鐘VWAP及廣度，完整條件未證實。",
+      "error_types": []
+    },
+    {
+      "field": "base_script",
+      "verdict": "incorrect",
+      "reason": "最高權重40%的回吐、廣度未過半與10bp收盤錨點不符。",
+      "error_types": [
+        "weight_misspecification",
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "bear_script",
+      "verdict": "incorrect",
+      "reason": "全日最低高於前收，低於前收的必要條件未出現；備選未發生不單獨證明其25%機率錯誤。",
+      "error_types": []
+    },
+    {
+      "field": "targets.open_direction",
+      "verdict": "correct",
+      "reason": "實際開盤>前收+5bp。",
+      "error_types": []
+    },
+    {
+      "field": "targets.close_direction",
+      "verdict": "correct",
+      "reason": "實際收盤>前收+5bp。",
+      "error_types": []
+    },
+    {
+      "field": "targets.intraday_regime",
+      "verdict": "incorrect",
+      "reason": "gap_fade主命題與完整指數路徑相反；formal accuracy留null，避免事後建立分類規則。",
+      "error_types": [
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "targets.breadth_direction",
+      "verdict": "incorrect",
+      "reason": "股票上漲比率>50%，實際up，預測down。",
+      "error_types": [
+        "wrong_direction"
+      ]
+    },
+    {
+      "field": "targets.expected_open_gap_bps",
+      "verdict": "partial",
+      "reason": "方向命中但幅度低估，量化連續誤差不臨時新增通過門檻。",
+      "error_types": [
+        "magnitude_underestimate"
+      ]
+    },
+    {
+      "field": "targets.expected_close_return_bps",
+      "verdict": "partial",
+      "reason": "方向命中但幅度低估。",
+      "error_types": [
+        "magnitude_underestimate"
+      ]
+    }
+  ],
+  "key_drivers_evaluation": [
+    {
+      "index": 0,
+      "verdict": "correct",
+      "reason": "美科技反彈與當日電子+5.21%、台積電強漲方向一致；不據此宣稱精確因果權重。"
+    },
+    {
+      "index": 1,
+      "verdict": "partial",
+      "reason": "週末夜盤陳舊性及背離有明示；其負向約束未主導今日現貨，權重可能高估但單日無法識別。"
+    },
+    {
+      "index": 2,
+      "verdict": "partial",
+      "reason": "前日弱廣度是真實背景，但未延續到今日；用前日內部擴散限制今日反彈的推論錯估。"
+    },
+    {
+      "index": 3,
+      "verdict": "unverified",
+      "reason": "前日匯率/外資背景不等於今日同方向資金流；未有同日完整流量歸因證據。"
+    },
+    {
+      "index": 4,
+      "verdict": "unverified",
+      "reason": "油價利率與日程背景缺獨立當日歸因，未追加未核實的PMI或公司結果。"
+    }
+  ],
+  "invalidation_conditions_evaluation": [
+    {
+      "index": 0,
+      "status": "not_triggered",
+      "reason": "實際gap>+5bp，open up未失效。"
+    },
+    {
+      "index": 1,
+      "status": "partially_supported_not_fully_verifiable",
+      "reason": "09:30後所有指數樣本在開盤上，收盤廣度>60%；無連續15分鐘同時點VWAP及股票廣度，不宣稱完整AND條件觸發。"
+    },
+    {
+      "index": 2,
+      "status": "not_triggered",
+      "reason": "全日最低高於前收，低於前收必要條件不成立。"
+    },
+    {
+      "index": 3,
+      "status": "partly_triggered_breadth_invalidated",
+      "reason": "close>+5bp仍命中；股票上漲比率>=50%，breadth down失效。"
+    }
+  ],
+  "actual_drivers": [
+    {
+      "description": "海外期貨與日韓股市走強，電子權值及中小型反彈擴散。",
+      "basis": "CNA14:20新聞及TWSE電子+5.21%、金融+1.28%、股票廣度。"
+    },
+    {
+      "description": "MSCI權重調整收盤生效，最後一筆成交額2714.66億元；不能把成交額直接等同買超或因果漲點。",
+      "basis": "CNA13:47/14:20歸因及數據。"
+    },
+    {
+      "description": "台積電上漲100元、OTC+6.06%，實際不是僅權值小漲/廣度弱。",
+      "basis": "CNA14:20，股票廣度採TWSE官方子欄。"
+    }
+  ],
+  "error_taxonomy": {
+    "observed": [
+      "magnitude_underestimate",
+      "wrong_direction",
+      "regime_misclassification",
+      "missing_information"
+    ],
+    "reasoning_hypotheses": [
+      "weight_misspecification",
+      "event_decay_misspecification"
+    ],
+    "data_gaps": [
+      "缺同時點VWAP/盤中股票廣度",
+      "manifest未明示MSCI收盤調整，建議查盤前事件覆蓋；本次未獨立稽核原公告時間，不聲稱已證明盤前遺漏。"
+    ],
+    "not_established": [
+      "timestamp_leakage",
+      "wrong_market_data",
+      "prediction_rewritten_after_open"
+    ],
+    "process_findings": [
+      "late_generated",
+      "reconstructed",
+      "formal_premarket_exclusion"
+    ]
+  },
+  "baseline_comparison": {
+    "always_up_open_close_hits": 2,
+    "previous_day_continuation_open_close_hits": 2,
+    "night_sign_open_close_hits": 0,
+    "scenario_open_close_hits": 2,
+    "direction_accuracy_lift_vs_always_up": 0,
+    "direction_accuracy_lift_vs_night_sign": 1,
+    "weighted_overnight_and_logistic": null,
+    "limitation": "Single-day descriptive comparison; night sign uses same-contract last basis recorded in manifest. No frozen fitted/weighted prediction exists; do not reconstruct after close."
+  },
+  "source_manifest": [
+    {
+      "id": "twse_market",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261130&type=ALLBUT0999",
+      "trading_date": "2026-11-30",
+      "fetched_at": "2026-11-30T07:16:01.764667+00:00",
+      "response_sha256": "2a4c1ab660d9c80d69b0d41152f3c99ba0d11d1b1150548f15c42c711e502c29",
+      "extract": {
+        "index_row": [
+          "發行量加權股價指數",
+          "41,119.55",
+          "<p style ='color:red'>+</p>",
+          "1,811.47",
+          "4.61",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "8,523(246)",
+            "788(84)"
+          ],
+          [
+            "下跌(跌停)",
+            "1,413(140)",
+            "235(1)"
+          ],
+          [
+            "持平",
+            "370",
+            "59"
+          ],
+          [
+            "未成交",
+            "26,474",
+            "5"
+          ],
+          [
+            "無比價",
+            "5,820",
+            "1"
+          ]
+        ],
+        "inclusive_turnover_twd": 1019685062523,
+        "sector_return_pct": {
+          "電子工業類指數": 5.21,
+          "金融保險類指數": 1.28
+        }
+      }
+    },
+    {
+      "id": "twse_5second_index",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261130",
+      "trading_date": "2026-11-30",
+      "fetched_at": "2026-11-30T07:16:08.133635+00:00",
+      "response_sha256": "708e85cbc281af9af2f77c98ce31200706fe62b3c1e8c5049ad81340aa05db4c",
+      "total_rows": 3241,
+      "rows_used": 3240,
+      "interval_seconds": 5,
+      "filter": "Exclude09:00:00 previous-close reference; use09:00:05 through13:30:00 inclusive.",
+      "first": [
+        "09:00:05",
+        39904.07
+      ],
+      "last": [
+        "13:30:00",
+        41119.55
+      ],
+      "high": [
+        "12:39:15",
+        41208.27
+      ],
+      "low": [
+        "09:00:05",
+        39904.07
+      ],
+      "first30_end": [
+        "09:30:00",
+        40436.76
+      ]
+    },
+    {
+      "id": "cna_close",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx",
+      "published_at": "2026-11-30T13:48:00+08:00",
+      "verified_at": "2026-11-30T15:17:42.333419+08:00",
+      "extract": {
+        "open": 39904.07,
+        "high": 41208.27,
+        "low": 39904.07,
+        "close": 41119.55,
+        "regular_turnover_twd_rounded": 995597000000,
+        "breadth_reported": [
+          804,
+          238,
+          68
+        ]
+      },
+      "scope_note": "CNA breadth804/238/68 differs from official stock subset788/235/59; use TWSE for target. Inclusive turnover differs from regular-session headline."
+    },
+    {
+      "id": "cna_drivers",
+      "url": "https://www.cna.com.tw/news/afe/202611300119.aspx",
+      "published_at": "2026-11-30T14:20:00+08:00",
+      "updated_at": "2026-11-30T14:28:00+08:00",
+      "verified_at": "2026-11-30T15:17:42.333419+08:00",
+      "extract": {
+        "drivers": [
+          "美股期貨與日韓股市走強",
+          "MSCI季度調整收盤生效",
+          "電子及中小型廣泛上漲"
+        ],
+        "last_auction_turnover_twd_rounded": 271466000000,
+        "tsmc_close": 2280,
+        "tsmc_change": 100,
+        "otc_return_pct": 6.06
+      },
+      "attribution_note": "Reported market explanations and closing auction volume, not causal price coefficients or all-day flow proof."
+    },
+    {
+      "id": "cna_intraday",
+      "url": "https://www.cna.com.tw/news/afe/202611300036.aspx",
+      "published_at": "2026-11-30T11:01:00+08:00",
+      "updated_at": "2026-11-30T11:26:00+08:00",
+      "verified_at": "2026-11-30T15:17:42.333419+08:00",
+      "extract": {
+        "at_1050_index": 40286.6,
+        "at_1050_otc_return_pct": 4.56,
+        "path": "早盤漲幅收斂後仍守穩4萬點；午後再走高由官方序列確認。"
+      }
+    }
+  ],
+  "limitations": [
+    "完整5秒指數可查價格路徑，但無同時點VWAP與股票廣度，完整15分鐘AND條件未能驗證。",
+    "repo無正式regime分類器，保留文字命題評分，正式分類accuracy為null。",
+    "無當日指定TX與完整八價預測，八項OHLC MAE/RMSE、區間coverage不適用。",
+    "單日晚建樣本不能估計校準、正式模型準確率或新聞增益。",
+    "CNA804/238/68與TWSE股票788/235/59廣度分開記錄，目標用官方股票子欄。"
+  ],
+  "proposed_model_changes": [
+    {
+      "proposal": "檢驗週末陳舊夜盤負向訊號、前日弱廣度與當日正向海外訊號的權重，增加事件日/MSCI調整日覆蓋。",
+      "status": "proposal_only",
+      "gate": "先稽核盤前公告時點，固定特徵與規則後跨日walk-forward驗證；不得用今日盤中廣度或成交回灌盤前。"
+    },
+    {
+      "proposal": "明確區分開盤缺口回吐與局部高點回落，補同時點VWAP/廣度，數字於08:40前保存。",
+      "status": "proposal_only",
+      "gate": "未改模型邏輯或排程，不因單日誤差直接調權重。"
+    }
+  ],
+  "repo_contract": {
+    "evaluation_path": "reports/evaluations/2026-11-30.json",
+    "evaluation_schema": "No dedicated evaluation schema in current main; existing directory, metrics.py and methodology followed.",
+    "correction_structure": "No correction/lesson structure in main; proposals only inside evaluation.",
+    "direction_band_bps": 5,
+    "scenario_buckets": {
+      "bull": ">50bp",
+      "base": "[-50,50]bp",
+      "bear": "<-50bp"
+    },
+    "source_code_commit": "5b563c1c9c09e81766c994dcdbf83096414b3736"
+  },
+  "preservation": {
+    "prediction_modified": false,
+    "v0_modified": false,
+    "model_logic_modified": false,
+    "schedules_modified": false
+  }
+}
