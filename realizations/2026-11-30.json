@@ -1,0 +1,172 @@
+{
+  "trading_date": "2026-11-30",
+  "previous_close": 39308.08,
+  "open": 39904.07,
+  "high": 41208.27,
+  "low": 39904.07,
+  "close": 41119.55,
+  "turnover": 1019685062523,
+  "turnover_scope": "TWSE MI_INDEX inclusive total(1~15), not regular-session headline",
+  "turnover_regular_twd_rounded": 995597000000,
+  "breadth_up": 788,
+  "breadth_down": 235,
+  "breadth_flat": 59,
+  "breadth_scope": "TWSE stocks column, exclude flat from ratio",
+  "otc_return_pct": 6.06,
+  "heavyweight_contribution_points": {},
+  "observed_at": "2026-11-30T15:17:42.333419+08:00",
+  "intraday_summary": {
+    "complete_index_series_available": true,
+    "high_time": "12:39:15",
+    "low_time": "09:00:05",
+    "above_open_samples": 3239,
+    "below_open_samples": 0,
+    "first30_end": [
+      "09:30:00",
+      40436.76
+    ],
+    "vwap": null,
+    "intraday_stock_breadth": null
+  },
+  "sector_return_pct": {
+    "電子工業類指數": 5.21,
+    "金融保險類指數": 1.28
+  },
+  "source_manifest": [
+    {
+      "id": "twse_market",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261130&type=ALLBUT0999",
+      "trading_date": "2026-11-30",
+      "fetched_at": "2026-11-30T07:16:01.764667+00:00",
+      "response_sha256": "2a4c1ab660d9c80d69b0d41152f3c99ba0d11d1b1150548f15c42c711e502c29",
+      "extract": {
+        "index_row": [
+          "發行量加權股價指數",
+          "41,119.55",
+          "<p style ='color:red'>+</p>",
+          "1,811.47",
+          "4.61",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "8,523(246)",
+            "788(84)"
+          ],
+          [
+            "下跌(跌停)",
+            "1,413(140)",
+            "235(1)"
+          ],
+          [
+            "持平",
+            "370",
+            "59"
+          ],
+          [
+            "未成交",
+            "26,474",
+            "5"
+          ],
+          [
+            "無比價",
+            "5,820",
+            "1"
+          ]
+        ],
+        "inclusive_turnover_twd": 1019685062523,
+        "sector_return_pct": {
+          "電子工業類指數": 5.21,
+          "金融保險類指數": 1.28
+        }
+      }
+    },
+    {
+      "id": "twse_5second_index",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261130",
+      "trading_date": "2026-11-30",
+      "fetched_at": "2026-11-30T07:16:08.133635+00:00",
+      "response_sha256": "708e85cbc281af9af2f77c98ce31200706fe62b3c1e8c5049ad81340aa05db4c",
+      "total_rows": 3241,
+      "rows_used": 3240,
+      "interval_seconds": 5,
+      "filter": "Exclude09:00:00 previous-close reference; use09:00:05 through13:30:00 inclusive.",
+      "first": [
+        "09:00:05",
+        39904.07
+      ],
+      "last": [
+        "13:30:00",
+        41119.55
+      ],
+      "high": [
+        "12:39:15",
+        41208.27
+      ],
+      "low": [
+        "09:00:05",
+        39904.07
+      ],
+      "first30_end": [
+        "09:30:00",
+        40436.76
+      ]
+    },
+    {
+      "id": "cna_close",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx",
+      "published_at": "2026-11-30T13:48:00+08:00",
+      "verified_at": "2026-11-30T15:17:42.333419+08:00",
+      "extract": {
+        "open": 39904.07,
+        "high": 41208.27,
+        "low": 39904.07,
+        "close": 41119.55,
+        "regular_turnover_twd_rounded": 995597000000,
+        "breadth_reported": [
+          804,
+          238,
+          68
+        ]
+      },
+      "scope_note": "CNA breadth804/238/68 differs from official stock subset788/235/59; use TWSE for target. Inclusive turnover differs from regular-session headline."
+    },
+    {
+      "id": "cna_drivers",
+      "url": "https://www.cna.com.tw/news/afe/202611300119.aspx",
+      "published_at": "2026-11-30T14:20:00+08:00",
+      "updated_at": "2026-11-30T14:28:00+08:00",
+      "verified_at": "2026-11-30T15:17:42.333419+08:00",
+      "extract": {
+        "drivers": [
+          "美股期貨與日韓股市走強",
+          "MSCI季度調整收盤生效",
+          "電子及中小型廣泛上漲"
+        ],
+        "last_auction_turnover_twd_rounded": 271466000000,
+        "tsmc_close": 2280,
+        "tsmc_change": 100,
+        "otc_return_pct": 6.06
+      },
+      "attribution_note": "Reported market explanations and closing auction volume, not causal price coefficients or all-day flow proof."
+    },
+    {
+      "id": "cna_intraday",
+      "url": "https://www.cna.com.tw/news/afe/202611300036.aspx",
+      "published_at": "2026-11-30T11:01:00+08:00",
+      "updated_at": "2026-11-30T11:26:00+08:00",
+      "verified_at": "2026-11-30T15:17:42.333419+08:00",
+      "extract": {
+        "at_1050_index": 40286.6,
+        "at_1050_otc_return_pct": 4.56,
+        "path": "早盤漲幅收斂後仍守穩4萬點；午後再走高由官方序列確認。"
+      }
+    }
+  ]
+}
