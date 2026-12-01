@@ -1,0 +1,166 @@
+{
+  "trading_date": "2026-12-01",
+  "previous_close": 41119.55,
+  "open": 41118.57,
+  "high": 42291.2,
+  "low": 41118.57,
+  "close": 41540.04,
+  "turnover": 1040947484338,
+  "turnover_scope": "TWSE MI_INDEX inclusive total(1~15), not regular-session headline",
+  "turnover_regular_twd_rounded": 1010600000000,
+  "breadth_up": 676,
+  "breadth_down": 323,
+  "breadth_flat": 81,
+  "breadth_scope": "TWSE stocks column, exclude flat from ratio",
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "observed_at": "2026-12-01T15:15:14.903670+08:00",
+  "intraday_summary": {
+    "complete_index_series_available": true,
+    "high_time": "11:10:50",
+    "low_time": "09:00:05",
+    "above_open_samples": 3239,
+    "below_open_samples": 0,
+    "first30_end": [
+      "09:30:00",
+      41661.2
+    ],
+    "vwap": null,
+    "intraday_stock_breadth": null
+  },
+  "sector_return_pct": {
+    "電子工業類指數": 1.13,
+    "金融保險類指數": -0.2
+  },
+  "source_manifest": [
+    {
+      "id": "twse_market",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261201&type=ALLBUT0999",
+      "trading_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:12:50.701818+00:00",
+      "response_sha256": "4b4a0ab69ba43a7555bc6c30a3b37ad71c69de9dcfa0299031526aee1d23d9c9",
+      "extract": {
+        "index_row": [
+          "發行量加權股價指數",
+          "41,540.04",
+          "<p style ='color:red'>+</p>",
+          "420.49",
+          "1.02",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "9,894(272)",
+            "676(50)"
+          ],
+          [
+            "下跌(跌停)",
+            "2,712(120)",
+            "323(0)"
+          ],
+          [
+            "持平",
+            "616",
+            "81"
+          ],
+          [
+            "未成交",
+            "24,301",
+            "4"
+          ],
+          [
+            "無比價",
+            "5,090",
+            "4"
+          ]
+        ],
+        "inclusive_turnover_twd": 1040947484338,
+        "sector_return_pct": {
+          "電子工業類指數": 1.13,
+          "金融保險類指數": -0.2
+        }
+      }
+    },
+    {
+      "id": "twse_5second_index",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261201",
+      "trading_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:13:25.965394+00:00",
+      "response_sha256": "774fe99177db12d2c79e85522f1dfee42da383f6581ae6942a54414f3fabff32",
+      "total_rows": 3241,
+      "rows_used": 3240,
+      "interval_seconds": 5,
+      "filter": "Exclude09:00:00 reference; use09:00:05 through13:30:00 inclusive.",
+      "first": [
+        "09:00:05",
+        41118.57
+      ],
+      "last": [
+        "13:30:00",
+        41540.04
+      ],
+      "high": [
+        "11:10:50",
+        42291.2
+      ],
+      "low": [
+        "09:00:05",
+        41118.57
+      ],
+      "first30_end": [
+        "09:30:00",
+        41661.2
+      ]
+    },
+    {
+      "id": "cna_open",
+      "url": "https://www.cna.com.tw/news/afe/202612010019.aspx",
+      "published_at": "2026-12-01T09:05:00+08:00",
+      "verified_at": "2026-12-01T15:15:14.903670+08:00",
+      "extract": {
+        "open": 41118.57,
+        "change": -0.98
+      },
+      "scope_note": "Official first traded index and CNA opening dispatch agree; later early-session quote is not opening price."
+    },
+    {
+      "id": "cna_close_drivers",
+      "url": "https://www.cna.com.tw/news/afe/202612010146.aspx",
+      "published_at": "2026-12-01T14:13:00+08:00",
+      "updated_at": "2026-12-01T14:21:00+08:00",
+      "verified_at": "2026-12-01T15:15:14.903670+08:00",
+      "extract": {
+        "close": 41540.04,
+        "change": 420.49,
+        "regular_turnover_twd_rounded": 1010600000000,
+        "tsmc_close": 2280,
+        "tsmc_change": 0,
+        "mediatek_close": 4160,
+        "mediatek_return_pct": 4.13,
+        "drivers": [
+          "AI信心回升",
+          "PCB及光通訊等跌深反彈",
+          "台積電尾盤壓回令指數漲幅收斂"
+        ]
+      },
+      "attribution_note": "News explanations are not causal coefficients; turnover headline rounded to whole億元, separate from inclusive official total."
+    },
+    {
+      "id": "cna_intraday",
+      "url": "https://www.cna.com.tw/news/afe/202612010046.aspx",
+      "published_at": "2026-12-01T10:41:00+08:00",
+      "verified_at": "2026-12-01T15:15:14.903670+08:00",
+      "extract": {
+        "at_1030_index": 41983.86,
+        "at_1030_change": 864.31,
+        "path": "AI買盤延續，PCB及玻纖布多檔漲停，盤中收復42000。"
+      }
+    }
+  ]
+}
