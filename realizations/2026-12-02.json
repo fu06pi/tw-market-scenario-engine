@@ -1,0 +1,263 @@
+{
+  "trading_date": "2026-12-02",
+  "previous_close": 41540.04,
+  "open": 42262.38,
+  "high": 42655.36,
+  "low": 40884.15,
+  "close": 41252.01,
+  "turnover": 1019875488256,
+  "turnover_scope": "TWSE MI_INDEX inclusive total(1~15), not regular-session headline",
+  "breadth_up": 207,
+  "breadth_down": 819,
+  "breadth_flat": 56,
+  "breadth_scope": "TWSE official stocks column; exclude flat from ratio; not all-securities universe or equal-weight return",
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "observed_at": "2026-12-02T15:18:53.662313+08:00",
+  "intraday_summary": {
+    "complete_index_series_available": true,
+    "high_time": "09:01:15",
+    "low_time": "12:59:15",
+    "first30_end": [
+      "09:30:00",
+      41848.86
+    ],
+    "first30_low": [
+      "09:27:55",
+      41826.15
+    ],
+    "first_below_previous_close": [
+      "10:26:05",
+      41535.22
+    ],
+    "vwap": null,
+    "intraday_stock_breadth": null
+  },
+  "sector_return_pct": {
+    "電子工業類指數": -0.53,
+    "金融保險類指數": -0.7
+  },
+  "source_manifest": [
+    {
+      "id": "twse_market",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261202&type=ALLBUT0999",
+      "trading_date": "2026-12-02",
+      "fetched_at": "2026-12-02T07:16:35.484408+00:00",
+      "response_sha256": "bfc0e5957f75f992df8349f91e88b3441f8ba8386a50ea7a4af1c20f0732fad2",
+      "extract": {
+        "index_row": [
+          "發行量加權股價指數",
+          "41,252.01",
+          "<p style ='color:green'>-</p>",
+          "288.03",
+          "-0.69",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "4,194(68)",
+            "207(15)"
+          ],
+          [
+            "下跌(跌停)",
+            "8,756(115)",
+            "819(0)"
+          ],
+          [
+            "持平",
+            "774",
+            "56"
+          ],
+          [
+            "未成交",
+            "25,924",
+            "3"
+          ],
+          [
+            "無比價",
+            "2,995",
+            "3"
+          ]
+        ],
+        "inclusive_turnover_twd": 1019875488256,
+        "sector_return_pct": {
+          "電子工業類指數": -0.53,
+          "金融保險類指數": -0.7
+        },
+        "stock_fields": [
+          "證券代號",
+          "證券名稱",
+          "成交股數",
+          "成交筆數",
+          "成交金額",
+          "開盤價",
+          "最高價",
+          "最低價",
+          "收盤價",
+          "漲跌(+/-)",
+          "漲跌價差",
+          "最後揭示買價",
+          "最後揭示買量",
+          "最後揭示賣價",
+          "最後揭示賣量",
+          "本益比"
+        ],
+        "stock_rows": [
+          [
+            "2308",
+            "台達電",
+            "15,589,093",
+            "38,648",
+            "17,947,754,510",
+            "1,210.00",
+            "1,225.00",
+            "1,110.00",
+            "1,125.00",
+            "<p style= color:green>-</p>",
+            "40.00",
+            "1,125.00",
+            "160",
+            "1,130.00",
+            "125",
+            "33.78"
+          ],
+          [
+            "2317",
+            "鴻海",
+            "32,583,224",
+            "39,013",
+            "7,405,308,474",
+            "230.00",
+            "235.00",
+            "223.00",
+            "224.00",
+            "<p style= color:green>-</p>",
+            "2.50",
+            "224.00",
+            "367",
+            "224.50",
+            "166",
+            "13.55"
+          ],
+          [
+            "2330",
+            "台積電",
+            "29,803,343",
+            "83,519",
+            "68,958,520,215",
+            "2,340.00",
+            "2,350.00",
+            "2,280.00",
+            "2,310.00",
+            "<p style= color:red>+</p>",
+            "30.00",
+            "2,305.00",
+            "109",
+            "2,310.00",
+            "351",
+            "23.51"
+          ],
+          [
+            "2454",
+            "聯發科",
+            "13,351,946",
+            "86,924",
+            "54,428,479,465",
+            "4,300.00",
+            "4,300.00",
+            "3,890.00",
+            "3,925.00",
+            "<p style= color:green>-</p>",
+            "235.00",
+            "3,920.00",
+            "73",
+            "3,925.00",
+            "53",
+            "63.13"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "twse_5second_index",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261202",
+      "trading_date": "2026-12-02",
+      "fetched_at": "2026-12-02T07:16:42.963095+00:00",
+      "response_sha256": "a2dab566c59e81a3f57ff383e49b32ff143d1325e79aa596591675d3bec98bb3",
+      "total_rows": 3241,
+      "rows_used": 3240,
+      "interval_seconds": 5,
+      "filter": "Exclude09:00:00 previous-close reference; use09:00:05 through13:30:00 inclusive.",
+      "first": [
+        "09:00:05",
+        42262.38
+      ],
+      "last": [
+        "13:30:00",
+        41252.01
+      ],
+      "high": [
+        "09:01:15",
+        42655.36
+      ],
+      "low": [
+        "12:59:15",
+        40884.15
+      ],
+      "first30_end": [
+        "09:30:00",
+        41848.86
+      ],
+      "first30_low": [
+        "09:27:55",
+        41826.15
+      ]
+    },
+    {
+      "id": "cna_open",
+      "url": "https://www.cna.com.tw/news/afe/202612020034.aspx",
+      "published_at": "2026-12-02T09:04:00+08:00",
+      "verified_at": "2026-12-02T15:18:53.662313+08:00",
+      "extract": {
+        "open": 42262.38,
+        "change": 722.34
+      }
+    },
+    {
+      "id": "ftnn_close",
+      "url": "https://www.ftnn.com.tw/news/601705",
+      "published_at": "2026-12-02T13:37:00+08:00",
+      "verified_at": "2026-12-02T15:18:53.662313+08:00",
+      "retrieval": "Fresh web search returned dated body; direct open unavailable.",
+      "extract": {
+        "close": 41252.01,
+        "change": -288.03,
+        "high": 42655.36,
+        "low": 40884.15,
+        "tsmc_change": 30,
+        "mediatek_change": -235,
+        "description": "電子權值多數收黑，台積電逆勢收紅未能抵銷。"
+      },
+      "scope_note": "All price facts independently match official TWSE; no unsupported macro cause inferred."
+    },
+    {
+      "id": "moneyweekly_intraday",
+      "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/266842",
+      "publication_date": "2026-12-02",
+      "published_at": null,
+      "verified_at": "2026-12-02T15:18:53.662313+08:00",
+      "extract": {
+        "market_observation_at": "2026-12-02T10:35:00+08:00",
+        "index_approx": 41339.7,
+        "description": "早盤急漲逾千點後翻黑；此為盤中觀測，非全日極值。"
+      },
+      "scope_note": "Use explicit market-observation time only; exact publication minute unavailable."
+    }
+  ]
+}
