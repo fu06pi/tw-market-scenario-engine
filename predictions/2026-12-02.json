@@ -1,0 +1,128 @@
+{
+  "trading_date": "2026-12-02",
+  "generated_at": "2026-12-02T01:02:48Z",
+  "data_cutoff_at": "2026-12-02T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261202",
+  "feature_version": "1.0",
+  "prompt_version": "legacy-0850-reconstruction-v1",
+  "data_manifest_hash": "370cd125424233f619e2055ba77495bcfbd5318644f2cd1fc441e01b89b62f8d",
+  "scenarios": {
+    "bull": 0.4,
+    "base": 0.45,
+    "bear": 0.15
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "up",
+    "expected_open_gap_bps": 133.5,
+    "expected_close_return_bps": 95.25
+  },
+  "narrative": {
+    "market_view": "reconstructed/late_generated：08:50前已公開資料的延遲補建，不是準時正式盤前樣本。海外科技、台積電ADR與台指夜盤同向支持開高，但前日高檔回吐、利率與油價上升使全天追價風險仍高。主情境開高後部分回吐，收盤相對前收仍偏正；未校準主觀權重，不是模型勝率。",
+    "open_hypothesis": "開盤相對前收偏高。Nasdaq+1.31%、SOX+4.71%、TSM ADR+3.54%，TX202612夜盤42279較同合約前日日盤最後41542上漲約1.774%；情境加權開盤均值+133.5bps（+1.335%），非夜盤點數直接搬到現貨。",
+    "intraday_hypothesis": "主情境gap_fade：利多在跳空先反映，之後遇前日高42291.20附近壓力、獲利了結與利率上升；部分回吐不等於收黑。日內路徑未驗證，不使用當日開盤後資料。",
+    "close_hypothesis": "收盤相對前收41540.04的均值+95.25bps（+0.9525%），低於預期開盤缺口，對應開高後消化；Close/前收與Close/Open分開，不以隔夜利多保證趨勢延伸。",
+    "breadth_hypothesis": "假設上市普通股上漲/(上漲+下跌)>0.5，方向up、低信心，電子較有支持而非電子不確定。V0今日廣度不判定，本次為獨立未驗證情境；前日廣度來源衝突，特徵留空，不能冒充等權報酬。",
+    "bull_script": "40%：台積電與AI買盤擴散，消化前日高附近供給後維持強勢；條件錨點開盤+180bps、收盤+210bps。",
+    "base_script": "45%：開高後漲幅部分收斂，電子支撐與獲利了結抵銷；條件錨點開盤+130bps、收盤+65bps，仍較前收上漲但低於開盤。",
+    "bear_script": "15%：正向缺口迅速遭賣壓吞噬，權值與中小型同步轉弱，利率/油價風險壓過科技題材；條件錨點開盤+20bps、收盤-120bps。"
+  },
+  "key_drivers": [
+    "美國12/1正式收盤Nasdaq+1.31%、SOX+4.71%、台積電ADR+3.54%；CNA06:40/08:09及經濟日報07:24交叉確認。",
+    "TX202612夜盤實際12/1 15:00–12/2 05:00收42279；同合約日最後41542、結算41536分開；相對day-last約+1.774%，新聞+743點屬結算參考。",
+    "12/1現貨收41540.04、前日高42291.20，收盤較高點低751.16；OTC317.46、+4.74%，均為已完成前日資料。",
+    "前日美元/台幣32.943；美債殖利率上升與油價反彈構成估值風險，利率精確close特徵缺漏。",
+    "12/1晚間已公開AI美國製造合作背景；12/2日曆有ADP與富邦金法說，未知發布結果不入特徵。"
+  ],
+  "invalidation_conditions": [
+    "後續若09:00–09:30連續有時戳資料顯示站穩前日高42291.20且上市股票廣度>=0.6，gap_fade主情境需轉Bull觀察；只另存盤中版。",
+    "後續若09:00–09:30回落到前收41540.04以下且上市股票廣度<=0.4，偏多收盤假說失效轉Bear觀察；不以全日極值代替早盤資料。",
+    "如截止前原始資料被證實合約、交易日或close/last錯誤，保留本原件並另記資料錯誤，不靜默修改。",
+    "08:50後重大政策、公司或地緣事件僅另存更新，不能改寫此快照。"
+  ],
+  "v0_references": [
+    {
+      "trading_date": "2026-10-29",
+      "item": "R01 Open與Close分開預測／隔夜訊號用途",
+      "note": "Open、Close/前收與Close/Open分別鎖定目標並評分，允許共享截止前的SOX、ADR、期貨訊號；不把隔夜利多等同全天續漲，也不把其對Close的影響固定設為零。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A2:P2",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "a7cfe6967062dce611214dcefde11b8773bb02f1a2d77b874c4b8c32fe00011b"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R02 事件時間對齊與資訊隔離",
+      "note": "每則事件保存event_time、published_at、observed_at、Asia/Taipei時區；盤前僅使用截止前可得資訊，未公布內容不入特徵；盤中及盤後資訊分別歸入更新、覆盤或下一交易日。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A3:P3",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "44a8cccd2a5e6b728effb63bf35b04e4d7e056259c73ce2961420be145822447"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R04 市場廣度定義與權值／等權分離",
+      "note": "TAIEX報酬、上漲/(上漲+下跌)、含平盤占比、漲跌家數差、OTC與正式等權報酬各自保存並事先鎖定評分口徑；沒有等權序列不得用上漲家數冒充等權報酬。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A5:P5",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "7c843480cfbb8a68864c81850c27f260b581e9efb525995f7636a09ec5331ffd"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R14 首30分鐘時間戳與門檻證據",
+      "note": "首30分鐘一律用事先定義的09:00–09:30有時戳資料。時窗內單點跨門檻可證明該門檻達成，不能當作精確極值；無完整時窗不得證明未達門檻。正式全日最低=開盤可證下探為零，正式全日最高=開盤可證上探為零。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A15:P15",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "4ec738793084068f69c0e9ef558797037c40108ee5d99283e16d53fa4c22706f"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R15 固定評分口徑與中性帶",
+      "note": "Gap、Close/前收、Close/Open、振幅、CLV與High-to-Close分別計算；保留原始硬門檻。中性帶、方向分類與敏感度須事先指定，不能追溯改判勝負；H=L時CLV記NA。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A16:P16",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "e24516948c17416f70979b8d7be75e8f21658868178a45cf1995eb30e652914c"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R16 快照雜湊、盤前落檔與回讀",
+      "note": "分別保存generated_at、persisted_at、target_date、cutoff及canonical hash；盤前落檔後回讀確認。延遲補登、重建與通過完整性檢查的盤前快照分層評估；失敗原件保留。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A17:P17",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "def7f7cb63ca366b5da62d16c1173c9d279eb043913a76e8416539f677c3abd8"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R17 海外行情close／last與來源核對",
+      "note": "海外行情記交易日、時區、最後時間、正式close或盤中last類型及來源；正式收盤與盤中幅度分開；來源衝突未釐清前不輸入相應特徵。錯誤衍生特徵另建修正版，原始預測保留。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A18:P18",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "d15bb93f933d6ae3675895dada1061defb0e11158bd15ca52af0cd252d9d3672"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R18 最近可交易夜盤與新鮮度",
+      "note": "週一或休市後讀取最近實際交易夜盤，保存session日期、close時間、合約、參考價及資料距今時間；缺交易時段與抓取失敗分開記錄。 僅採紀錄規範，不改數值係數。",
+      "source_row": "模型規則主表!A19:P19",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "e7fcd560a66e6c9d159f2b5daa891fdc0207358b4e5a61f3613f1f97ff3770d7"
+    },
+    {
+      "trading_date": "2026-09-22",
+      "item": "模型修正紀錄 R01",
+      "note": "原始案例保留，Open/Close分開；舊價格不作今日特徵。",
+      "source_row": "模型修正紀錄!A2:T2",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "2f1b541e00d435efa240472bba15a61367ab2e7dfd34300783fba16196400c6e"
+    },
+    {
+      "trading_date": "2026-12-02",
+      "item": "今日V0盤前假說原始18列",
+      "note": "完整原樣保存在manifest；僅質性對照、不搬用信心數字。V0未有可驗證完整盤前凍結時間，不能當V1正式快照。",
+      "source_row": "每日預測與覆盤!A627:P644",
+      "extracted_at": "2026-12-02T01:02:48Z",
+      "content_hash": "4221a3300fa09825b8be36907fbbe2599665bdce9a364a1f25e6ae9b50113499"
+    }
+  ],
+  "snapshot_hash": "ce1c76277b3aea436e544981a9597f30152837ddfc75f1d10621b682805021b4"
+}
