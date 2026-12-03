@@ -1,0 +1,334 @@
+{
+  "trading_date": "2026-12-03",
+  "previous_close": 41252.01,
+  "open": 41212.15,
+  "high": 42212.98,
+  "low": 41034.21,
+  "close": 42043.09,
+  "turnover": 779894794786,
+  "breadth_up": 907,
+  "breadth_down": 111,
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "recorded_at": "2026-12-03T07:17:08.609116+00:00",
+  "market": "TWSE_TAIEX",
+  "is_trading_day": true,
+  "trading_day_basis": "Same-date official completed TWSE session date20261203 statOK and3240 intraday observations confirm trading occurred; annual TWSE calendar lists Dec25 holiday, not Dec3.",
+  "previous_close_basis": "Same-day official close minus official positive change, independently matches09:00:00 baseline. No other prediction snapshot read.",
+  "turnover_currency": "TWD",
+  "turnover_scope": "TWSE MI_INDEX total1–15 inclusive summary; differs from regular-session headline",
+  "regular_session_turnover_secondary_twd_100m": 7592.34,
+  "regular_session_turnover_secondary_range_twd_100m": [
+    7592.34,
+    7592.35
+  ],
+  "breadth_scope": "TWSE table漲跌證券數合計 column股票; excludes flat in primary ratio; no ETF/warrant overall-market counts",
+  "breadth_flat": 64,
+  "breadth_untraded": 3,
+  "breadth_no_comparison": 2,
+  "breadth_ratio_excluding_flat": 0.8909626719056974,
+  "breadth_ratio_including_flat": 0.8382624768946395,
+  "breadth_difference": 796,
+  "limit_up_stocks": 47,
+  "limit_down_stocks": 1,
+  "sector_returns": [
+    {
+      "name": "塑膠類指數",
+      "close": 424.5,
+      "return_pct": 6.3
+    },
+    {
+      "name": "電子工業類指數",
+      "close": 2631.29,
+      "return_pct": 2.04
+    },
+    {
+      "name": "電子零組件類指數",
+      "close": 715.5,
+      "return_pct": 7.52
+    },
+    {
+      "name": "金融保險類指數",
+      "close": 3229.45,
+      "return_pct": -0.57
+    }
+  ],
+  "observed_stock_prices": [
+    {
+      "code": "1303",
+      "name": "南亞",
+      "open": 255.0,
+      "high": 276.0,
+      "low": 251.0,
+      "close": 274.5,
+      "change_points": 20.5,
+      "return_pct": 8.070866141732283
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "open": 1155.0,
+      "high": 1235.0,
+      "low": 1145.0,
+      "close": 1235.0,
+      "change_points": 110.0,
+      "return_pct": 9.777777777777779
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "open": 223.0,
+      "high": 229.0,
+      "low": 223.0,
+      "close": 228.0,
+      "change_points": 4.0,
+      "return_pct": 1.7857142857142856
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "open": 2300.0,
+      "high": 2330.0,
+      "low": 2280.0,
+      "close": 2315.0,
+      "change_points": 5.0,
+      "return_pct": 0.21645021645021645
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "open": 4265.0,
+      "high": 4595.0,
+      "low": 4245.0,
+      "close": 4595.0,
+      "change_points": 415.0,
+      "return_pct": 9.92822966507177
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "open": 3910.0,
+      "high": 4045.0,
+      "low": 3890.0,
+      "close": 3995.0,
+      "change_points": 70.0,
+      "return_pct": 1.78343949044586
+    }
+  ],
+  "intraday_observations": {
+    "source_id": "twse_intraday",
+    "sample_interval_seconds": 5,
+    "baseline_090000_excluded": true,
+    "rows": 3240,
+    "expected_rows": 3240,
+    "missing_times": 0,
+    "duplicate_times": 0,
+    "start": "09:00:05",
+    "end": "13:30:00",
+    "high": {
+      "time": "12:44:50",
+      "value": 42212.98
+    },
+    "low": {
+      "time": "09:01:40",
+      "value": 41034.21
+    },
+    "first30": {
+      "window": "09:00:05–09:30:00 Asia/Taipei",
+      "rows": 360,
+      "low": [
+        "09:01:40",
+        41034.21
+      ],
+      "high": [
+        "09:29:30",
+        41538.39
+      ],
+      "bull_price_threshold": 41582.02608,
+      "bull_price_threshold_met": false,
+      "bear_price_threshold": 40884.15,
+      "bear_price_threshold_met": false
+    },
+    "description": "開盤低於前收，09:01:40見全日低，12:44:50見全日高，收盤高於開盤及前收。定性為開低反彈、日內偏上；不是預先鎖定的四類分類器輸出。",
+    "formal_regime_accuracy": null
+  },
+  "source_manifest": [
+    {
+      "id": "twse_daily",
+      "provider": "TWSE",
+      "trading_date": "2026-12-03",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261203&type=ALLBUT0999",
+      "fetched_at": "2026-12-03T07:14:25.677950+00:00",
+      "sha256": "59c7520ec004ee432934372031134b1126222ddb49153133e86d36b540c967ba",
+      "date": "20261203",
+      "stat": "OK",
+      "scope": "MI_INDEX ALLBUT0999; TAIEX price index; breadth table stock column, not overall market; turnover total1–15 inclusive exchange summary",
+      "verified_fields": [
+        "previous_close",
+        "close",
+        "change_points",
+        "turnover",
+        "breadth_up",
+        "breadth_down",
+        "breadth_flat",
+        "sector_returns",
+        "stock_prices"
+      ],
+      "selected_raw": {
+        "index": [
+          "發行量加權股價指數",
+          "42,043.09",
+          "<p style ='color:red'>+</p>",
+          "791.08",
+          "1.92",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "8,574(180)",
+            "907(47)"
+          ],
+          [
+            "下跌(跌停)",
+            "3,543(105)",
+            "111(1)"
+          ],
+          [
+            "持平",
+            "714",
+            "64"
+          ],
+          [
+            "未成交",
+            "25,456",
+            "3"
+          ],
+          [
+            "無比價",
+            "4,397",
+            "2"
+          ]
+        ],
+        "turnover_fields": [
+          "成交統計",
+          "成交金額(元)",
+          "成交股數(股)",
+          "成交筆數"
+        ],
+        "turnover_total_row": [
+          "總計(1~15)",
+          "779,894,794,786",
+          "10,093,949,570",
+          "3,662,305"
+        ]
+      }
+    },
+    {
+      "id": "twse_intraday",
+      "provider": "TWSE",
+      "trading_date": "2026-12-03",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261203",
+      "fetched_at": "2026-12-03T07:14:33.071655+00:00",
+      "sha256": "5adc1982fbe7d626220cc9b30fe29987d97f40a31a0ff7c60ee21d038c400b67",
+      "date": "20261203",
+      "stat": "OK",
+      "scope": "TAIEX every5seconds;09:00:00 is previous-close baseline, excluded from O/H/L/C",
+      "verified_fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "price_order",
+        "first30_price_thresholds"
+      ],
+      "selected_raw": {
+        "baseline": [
+          "09:00:00",
+          "41,252.01"
+        ],
+        "first_trade": [
+          "09:00:05",
+          41212.15
+        ],
+        "last_trade": [
+          "13:30:00",
+          42043.09
+        ],
+        "low": {
+          "time": "09:01:40",
+          "value": 41034.21
+        },
+        "high": {
+          "time": "12:44:50",
+          "value": 42212.98
+        }
+      },
+      "completeness": {
+        "rows": 3240,
+        "interval_seconds": 5,
+        "missing_times": 0,
+        "duplicate_times": 0
+      }
+    },
+    {
+      "id": "cna_syndication",
+      "provider": "CNA via Economic Daily",
+      "url": "https://money.udn.com/money/story/5607/9917984",
+      "trading_date": "2026-12-03",
+      "published_at": "2026-12-03T14:12:24+08:00",
+      "fetched_at": "2026-12-03T07:17:08.609116+00:00",
+      "availability_basis": "Search-index full article; direct web-open inaccessible",
+      "facts": {
+        "close": 42043.09,
+        "change_points": 791.08,
+        "tsmc_change": 5,
+        "tsmc_close": 2315,
+        "delta_and_tuc_limit_up": true,
+        "electronics_and_traditional_sectors_strong": true
+      },
+      "note": "Article turnover unit omits 億; do not use its printed bare yuan amount."
+    },
+    {
+      "id": "cnyes_close",
+      "provider": "Anue reporter Zhang Qin-fa",
+      "url": "https://news.cnyes.com/news/id/6679219",
+      "trading_date": "2026-12-03",
+      "published_at": "2026-12-03T14:19:00+08:00",
+      "fetched_at": "2026-12-03T07:17:08.609116+00:00",
+      "availability_basis": "Search-index article; direct web-open inaccessible",
+      "facts": {
+        "reported_regular_turnover_twd_100m": 7592.35,
+        "ai_leo_pcb_rally": true
+      },
+      "note": "CNA/TTV reports7592.34; secondary0.01億元 difference retained. Official inclusive turnover has different scope."
+    },
+    {
+      "id": "ttv_close",
+      "provider": "TTV News",
+      "url": "https://news.ttv.com.tw/news/11512030001500W",
+      "trading_date": "2026-12-03",
+      "published_at": "2026-12-03T14:06:00+08:00",
+      "fetched_at": "2026-12-03T07:17:08.609116+00:00",
+      "availability_basis": "Search-index article; direct web-open inaccessible",
+      "facts": {
+        "open": 41212.15,
+        "high": 42212.98,
+        "close": 42043.09,
+        "change_points": 791.08,
+        "reported_regular_turnover_twd_100m": 7592.34
+      },
+      "note": "OHLC crosscheck consistent; turnover secondary report scope regular session."
+    }
+  ],
+  "limitations": [
+    "未取得同時點盤中股票廣度，不能以收盤89.10%代替首30分鐘廣度。",
+    "OTC正式同日指數未獨立取回，保留null；指數貢獻點數無權重基準不估造。",
+    "上漲家數比例不等同正式等權投資組合報酬。"
+  ]
+}
