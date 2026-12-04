@@ -1,0 +1,305 @@
+{
+  "trading_date": "2026-12-04",
+  "recorded_at": "2026-12-04T07:18:33.344818+00:00",
+  "market": "TWSE_TAIEX",
+  "is_trading_day": true,
+  "trading_day_basis": "當日官方TWSE date20261204 statOK與完整09:00:05–13:30:00交易序列，確認實際開市。",
+  "previous_close": 42043.09,
+  "previous_close_basis": "同日官方收盤減有號漲跌；交叉核對09:00:00參考基準及當日manifest前收。",
+  "open": 42348.64,
+  "high": 42466.63,
+  "low": 40937.9,
+  "close": 40963.46,
+  "turnover": 879564388512,
+  "turnover_currency": "TWD",
+  "turnover_scope": "TWSE MI_INDEX總計1–15，非一般交易新聞成交值",
+  "regular_session_turnover_secondary_twd_100m": 8507.67,
+  "breadth_up": 275,
+  "breadth_down": 715,
+  "breadth_flat": 86,
+  "breadth_ratio_excluding_flat": 0.2777777777777778,
+  "breadth_ratio_including_flat": 0.2555762081784387,
+  "breadth_difference": -440,
+  "breadth_scope": "TWSE股票欄，主比例排除平盤；不使用整體市場欄或CNA不同分母家數",
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "sector_returns": [
+    {
+      "name": "塑膠類指數",
+      "return_pct": -3.62
+    },
+    {
+      "name": "電子工業類指數",
+      "return_pct": -2.75
+    },
+    {
+      "name": "電子零組件類指數",
+      "return_pct": -3.97
+    },
+    {
+      "name": "金融保險類指數",
+      "return_pct": -1.73
+    }
+  ],
+  "stock_observations": [
+    {
+      "code": "1303",
+      "name": "南亞",
+      "close": 263.0,
+      "change": -11.5,
+      "return_pct": -4.18943533697632
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "close": 1200.0,
+      "change": -35.0,
+      "return_pct": -2.834008097165992
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "close": 223.0,
+      "change": -5.0,
+      "return_pct": -2.192982456140351
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "close": 2260.0,
+      "change": -55.0,
+      "return_pct": -2.375809935205184
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "close": 3850.0,
+      "change": -145.0,
+      "return_pct": -3.6295369211514394
+    }
+  ],
+  "intraday_observations": {
+    "source_id": "twse_intraday",
+    "interval_seconds": 5,
+    "rows": 3240,
+    "missing_times": 0,
+    "duplicate_times": 0,
+    "excluded_baseline": "09:00:00",
+    "first_trade": [
+      "09:00:05",
+      42348.64
+    ],
+    "last_trade": [
+      "13:30:00",
+      40963.46
+    ],
+    "high": [
+      "09:00:25",
+      42466.63
+    ],
+    "low": [
+      "13:24:40",
+      40937.9
+    ],
+    "first_below_previous_close": [
+      "09:14:10",
+      42040.87
+    ],
+    "first30": {
+      "window": "09:00:05–09:30:00 Asia/Taipei",
+      "rows": 360,
+      "low": [
+        "09:23:20",
+        41855.44
+      ],
+      "high": [
+        "09:00:25",
+        42466.63
+      ],
+      "price_below_previous_close_observed": true
+    },
+    "qualitative_description": "正向缺口，09:00:25見高，09:14:10首次跌破前收，13:24:40見低；收盤近低。gap_fade價格特徵成立並延伸為偏弱走勢。",
+    "formal_regime_classifier_available": false
+  },
+  "source_manifest": [
+    {
+      "id": "twse_daily",
+      "provider": "TWSE",
+      "trading_date": "2026-12-04",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261204&type=ALLBUT0999",
+      "fetched_at": "2026-12-04T07:16:40.491597+00:00",
+      "sha256": "427de103e32138be0dcdd5e6698d90bb8784da26f9c3836c899e70a74af6c1bc",
+      "date": "20261204",
+      "stat": "OK",
+      "fields": [
+        "previous_close",
+        "close",
+        "turnover",
+        "breadth",
+        "sector_returns",
+        "stock_prices"
+      ],
+      "selected_raw": {
+        "index": [
+          "發行量加權股價指數",
+          "40,963.46",
+          "<p style ='color:green'>-</p>",
+          "1,079.63",
+          "-2.57",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "4,479(62)",
+            "275(17)"
+          ],
+          [
+            "下跌(跌停)",
+            "8,415(101)",
+            "715(0)"
+          ],
+          [
+            "持平",
+            "853",
+            "86"
+          ],
+          [
+            "未成交",
+            "25,936",
+            "7"
+          ],
+          [
+            "無比價",
+            "2,832",
+            "4"
+          ]
+        ],
+        "turnover_total": [
+          "總計(1~15)",
+          "879,564,388,512",
+          "10,752,044,769",
+          "4,398,864"
+        ]
+      },
+      "scope": "廣度採股票欄；成交額採總計1–15，含多種交易方式，與一般交易新聞成交額不同。"
+    },
+    {
+      "id": "twse_intraday",
+      "provider": "TWSE",
+      "trading_date": "2026-12-04",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261204",
+      "fetched_at": "2026-12-04T07:16:49.171031+00:00",
+      "sha256": "670ae07aa4dcd10aae9e3701d1d08c31a9eb419774ae2fa4efa9cc261457d42f",
+      "date": "20261204",
+      "stat": "OK",
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "price_order",
+        "first30"
+      ],
+      "completeness": {
+        "source_id": "twse_intraday",
+        "interval_seconds": 5,
+        "rows": 3240,
+        "missing_times": 0,
+        "duplicate_times": 0,
+        "excluded_baseline": "09:00:00",
+        "first_trade": [
+          "09:00:05",
+          42348.64
+        ],
+        "last_trade": [
+          "13:30:00",
+          40963.46
+        ],
+        "high": [
+          "09:00:25",
+          42466.63
+        ],
+        "low": [
+          "13:24:40",
+          40937.9
+        ],
+        "first_below_previous_close": [
+          "09:14:10",
+          42040.87
+        ],
+        "first30": {
+          "window": "09:00:05–09:30:00 Asia/Taipei",
+          "rows": 360,
+          "low": [
+            "09:23:20",
+            41855.44
+          ],
+          "high": [
+            "09:00:25",
+            42466.63
+          ],
+          "price_below_previous_close_observed": true
+        },
+        "qualitative_description": "正向缺口，09:00:25見高，09:14:10首次跌破前收，13:24:40見低；收盤近低。gap_fade價格特徵成立並延伸為偏弱走勢。",
+        "formal_regime_classifier_available": false
+      }
+    },
+    {
+      "id": "cna_close",
+      "provider": "CNA via Economic Daily",
+      "url": "https://money.udn.com/money/story/5607/9920194?from=edn_newestlist_rank",
+      "trading_date": "2026-12-04",
+      "published_at": "2026-12-04T13:55:15+08:00",
+      "fetched_at": "2026-12-04T07:18:33.344818+00:00",
+      "retrieval": "search-index article",
+      "facts": {
+        "open": 42348.64,
+        "high": 42466.63,
+        "low": 40937.9,
+        "close": 40963.46,
+        "change_points": -1079.63,
+        "regular_session_turnover_twd_100m": 8507.67,
+        "reported_up": 280,
+        "reported_down": 727,
+        "reported_flat": 99
+      },
+      "scope_note": "OHLC與TWSE一致；家數分母與正式股票欄不一致，保留新聞原數但不入廣度評分。"
+    },
+    {
+      "id": "intraday_news",
+      "provider": "Economic Daily foreign-news compilation",
+      "url": "https://money.udn.com/money/story/5599/9919735?from=edn_world_index",
+      "trading_date": "2026-12-04",
+      "published_at": "2026-12-04T11:05:34+08:00",
+      "fetched_at": "2026-12-04T07:18:33.344818+00:00",
+      "retrieval": "search-index; direct web-open inaccessible",
+      "facts": {
+        "reported_event": "報導引述WSJ知情人士，稱OpenAI營收落後內部目標，並記述亞股及美股期貨轉弱。",
+        "nasdaq100_futures_reported_pct": -1.4
+      },
+      "attribution_limit": "二手報導與同時市場反應，非官方公司財務核驗或已識別的因果係數；不可回填盤前。"
+    },
+    {
+      "id": "cnyes_close",
+      "provider": "Anue reporter Huang Hao-chen",
+      "url": "https://news.cnyes.com/news/id/6680347",
+      "trading_date": "2026-12-04",
+      "published_at": "2026-12-04T14:40:00+08:00",
+      "fetched_at": "2026-12-04T07:18:33.344818+00:00",
+      "retrieval": "search-index; direct web-open inaccessible",
+      "facts": {
+        "reported_drivers": "AI權值股走弱；監管/聽證風險為盤後報導解釋；資安與電信相對強。"
+      },
+      "attribution_limit": "新聞歸因非本次因果檢定，不聲稱單一消息解釋全部跌點。"
+    }
+  ],
+  "missing_data": [
+    "無首30分鐘同時點股票廣度、正式等權報酬、OTC正式同日核對與精確個股指數貢獻；保留NA，不由指數或股票漲跌家數冒充。"
+  ]
+}
