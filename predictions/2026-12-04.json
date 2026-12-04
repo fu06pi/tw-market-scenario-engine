@@ -1,0 +1,120 @@
+{
+  "trading_date": "2026-12-04",
+  "generated_at": "2026-12-04T00:56:23Z",
+  "data_cutoff_at": "2026-12-04T08:50:00+08:00",
+  "model_version": "V1.legacy-scenario.analyst-reconstructed.20261204",
+  "feature_version": "1.0.partial-verified",
+  "prompt_version": "legacy-0850-reconstruction.20261204",
+  "data_manifest_hash": "4dc9608d1224009ef0a3cd3dc61df3d7e3bb46f3a982163005233843b98839b7",
+  "scenarios": {
+    "bull": 0.36,
+    "base": 0.46,
+    "bear": 0.18
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "up",
+    "expected_open_gap_bps": 48.6,
+    "expected_close_return_bps": 30.8
+  },
+  "narrative": {
+    "market_view": "reconstructed/late_generated：實際於08:50後補建，與正式盤前樣本分開評估。隔夜科技與台指期支持偏多開盤，但不等於全天趨勢上漲；前日現貨已反彈，今晚非農及輝達監管風險使追價延續須驗證。量化為未校準分析情境，不是已訓練模型輸出。",
+    "open_hypothesis": "預期開高，機率加權缺口+48.6bps（約+0.486%）。TX202612夜盤42261相對前日日盤最後成交41999約+0.624%；不用+239結算參考差直接當現貨缺口。",
+    "intraday_hypothesis": "主情境gap_fade：開高後先消化獲利回吐，再由半導體與非權值承接決定是否守住前收；盤中強弱僅供另存觀察，不回寫此快照。",
+    "close_hypothesis": "收盤對前收偏上，機率加權+30.8bps，低於開盤缺口；偏多不代表收盤高於開盤，也不預設非農結果。",
+    "breadth_hypothesis": "上市普通股廣度偏up但低信心；觀察上漲/(上漲+下跌)>0.5，不把權值指數上漲或OTC指數當等權報酬。前日家數口徑衝突，未輸入廣度比率。",
+    "bull_script": "36%：開盤約+100bps、收盤約+130bps；半導體承接擴散，09:00–09:30守住開盤並有多數普通股上漲，才支持趨勢向上分支。",
+    "base_script": "46%：開盤約+45bps、收盤約+20bps；科技帶動開高、獲利回吐後仍略高前收，形成開高回落而非單邊上漲。",
+    "bear_script": "18%：開盤約-45bps、收盤約-140bps；監管與資安風險壓過隔夜科技利多，或開高迅速跌破前收且廣度轉弱。錨點是情境代表值，不是區間保證。"
+  },
+  "key_drivers": [
+    "官方TX202612夜盤LAST42261，對前日日盤LAST41999約+0.624%；reported+239另以settlement42022為基準。",
+    "07:34報導TSM ADR376.05美元/+1.47%、SOX約+3.9%、Nasdaq24773.02/+84.01。",
+    "12/03 TAIEX42043.09/+791.08、OTC324.92/+4.50%；不是今日行情，也不是昨日預測。",
+    "CBC12/03 USD/TWD32.946 vs32.991，TWD升值；前日外資買超僅作背景，非今日流向。",
+    "06:44:50已知非農、RBI決策及台積電擴建典禮日程；結果未入特徵。"
+  ],
+  "invalidation_conditions": [
+    "若09:00–09:30有時戳資料顯示跌破前收42043.09且上市普通股廣度低於0.5，偏多主假說失效；無分鐘資料不得宣稱未發生。",
+    "若同時守住開盤、持續擴散並收高於開盤，base開高回吐路徑被bull分支取代；僅事後分支標記，不修改原始概率。",
+    "若夜盤合約、收盤/結算或來源日期核對失敗，相關特徵需另存資料修正版，原快照保留。",
+    "利率、油價、權重與除息影響未知；若出現重大新消息，屬截止後新資訊，不能拿來補修本次盤前預測。"
+  ],
+  "v0_references": [
+    {
+      "trading_date": "2026-10-29",
+      "item": "R01: Open與Close分開預測／隔夜訊號用途",
+      "note": "僅採紀錄治理，不採候選權重；Open、Close/前收與Close/Open分別鎖定目標並評分，允許共享截止前的SOX、ADR、期貨訊號；不把隔夜利多等同全天續漲，也不把其對Close的影響固定設為零。",
+      "source_row": "模型規則主表!A2:P2",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "a7cfe6967062dce611214dcefde11b8773bb02f1a2d77b874c4b8c32fe00011b"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R02: 事件時間對齊與資訊隔離",
+      "note": "僅採紀錄治理，不採候選權重；每則事件保存event_time、published_at、observed_at、Asia/Taipei時區；盤前僅使用截止前可得資訊，未公布內容不入特徵；盤中及盤後資訊分別歸入更新、覆盤或下一交易日。",
+      "source_row": "模型規則主表!A3:P3",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "44a8cccd2a5e6b728effb63bf35b04e4d7e056259c73ce2961420be145822447"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R04: 市場廣度定義與權值／等權分離",
+      "note": "僅採紀錄治理，不採候選權重；TAIEX報酬、上漲/(上漲+下跌)、含平盤占比、漲跌家數差、OTC與正式等權報酬各自保存並事先鎖定評分口徑；沒有等權序列不得用上漲家數冒充等權報酬。",
+      "source_row": "模型規則主表!A5:P5",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "7c843480cfbb8a68864c81850c27f260b581e9efb525995f7636a09ec5331ffd"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R14: 首30分鐘時間戳與門檻證據",
+      "note": "僅採紀錄治理，不採候選權重；首30分鐘一律用事先定義的09:00–09:30有時戳資料。時窗內單點跨門檻可證明該門檻達成，不能當作精確極值；無完整時窗不得證明未達門檻。正式全日最低=開盤可證下探為零，正式全日最高=開盤可證上探為零。",
+      "source_row": "模型規則主表!A15:P15",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "4ec738793084068f69c0e9ef558797037c40108ee5d99283e16d53fa4c22706f"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R15: 固定評分口徑與中性帶",
+      "note": "僅採紀錄治理，不採候選權重；Gap、Close/前收、Close/Open、振幅、CLV與High-to-Close分別計算；保留原始硬門檻。中性帶、方向分類與敏感度須事先指定，不能追溯改判勝負；H=L時CLV記NA。",
+      "source_row": "模型規則主表!A16:P16",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "e24516948c17416f70979b8d7be75e8f21658868178a45cf1995eb30e652914c"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R16: 快照雜湊、盤前落檔與回讀",
+      "note": "僅採紀錄治理，不採候選權重；分別保存generated_at、persisted_at、target_date、cutoff及canonical hash；盤前落檔後回讀確認。延遲補登、重建與通過完整性檢查的盤前快照分層評估；失敗原件保留。",
+      "source_row": "模型規則主表!A17:P17",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "def7f7cb63ca366b5da62d16c1173c9d279eb043913a76e8416539f677c3abd8"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R17: 海外行情close／last與來源核對",
+      "note": "僅採紀錄治理，不採候選權重；海外行情記交易日、時區、最後時間、正式close或盤中last類型及來源；正式收盤與盤中幅度分開；來源衝突未釐清前不輸入相應特徵。錯誤衍生特徵另建修正版，原始預測保留。",
+      "source_row": "模型規則主表!A18:P18",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "d15bb93f933d6ae3675895dada1061defb0e11158bd15ca52af0cd252d9d3672"
+    },
+    {
+      "trading_date": "2026-10-29",
+      "item": "R18: 最近可交易夜盤與新鮮度",
+      "note": "僅採紀錄治理，不採候選權重；週一或休市後讀取最近實際交易夜盤，保存session日期、close時間、合約、參考價及資料距今時間；缺交易時段與抓取失敗分開記錄。",
+      "source_row": "模型規則主表!A19:P19",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "e7fcd560a66e6c9d159f2b5daa891fdc0207358b4e5a61f3613f1f97ff3770d7"
+    },
+    {
+      "trading_date": "2026-09-22",
+      "item": "模型修正紀錄 R01 原始修正之現行決策",
+      "note": "僅參照Open/Close分開記錄，不採歷史示例數值或當作今日特徵。",
+      "source_row": "模型修正紀錄!A2:T2",
+      "extracted_at": "2026-12-04T00:56:23Z",
+      "content_hash": "2f1b541e00d435efa240472bba15a61367ab2e7dfd34300783fba16196400c6e"
+    }
+  ],
+  "snapshot_hash": "ebdeeff8ea03ed39b1899ea64db61705f1baf5188cc5a4b9952a12157a07a2ef"
+}
