@@ -1,0 +1,365 @@
+{
+  "manifest_version": "1.0",
+  "trading_date": "2026-12-07",
+  "generated_at": "2026-12-07T01:00:10Z",
+  "data_cutoff_at": "2026-12-07T08:50:00+08:00",
+  "reconstructed": true,
+  "late_generated": true,
+  "evaluation_cohort": "reconstructed_legacy_0850_scenario",
+  "frozen_original_found": false,
+  "original_search": {
+    "prediction_path": "predictions/2026-12-07.json",
+    "result": {
+      "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "Not Found",
+        "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+        "status": "404"
+      }
+    },
+    "manifest_path": "data/manifests/2026-12-07.json",
+    "manifest_result": "404 NOT_FOUND",
+    "local_date_files": "no matches",
+    "scope_limit": "未讀V0；未宣稱搜尋所有可能的外部原稿。未找到可恢復的今日凍結原件。"
+  },
+  "trading_calendar": {
+    "scheduled_trading_day": true,
+    "source_id": "calendar"
+  },
+  "sources": [
+    {
+      "id": "calendar",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=91&response=html",
+      "published_at": null,
+      "event_time": "2026",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "is_scheduled_trading_day": true,
+        "target_date": "2026-12-07",
+        "weekday": "Monday"
+      },
+      "availability_basis": "TWSE115年全年休市表搜尋索引兩月前已收錄；12月僅12/25，12/07非週末；未宣稱即時停市公告全集已核驗。"
+    },
+    {
+      "id": "night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?marketCode=1",
+      "published_at": null,
+      "event_time": "2026-12-05T05:00:00+08:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "exchange_trading_date": "2026-12-07",
+        "session_start": "2026-12-04T15:00:00+08:00",
+        "contract": "TX202612",
+        "last": 40698,
+        "reported_change": 16,
+        "reference_settlement": 40682
+      },
+      "availability_basis": "官方session日期及05:00結束；08:27:41盤前文章已報同值40698，作為公開時間上界；週末沒有新增夜盤，距cutoff51小時50分。"
+    },
+    {
+      "id": "day",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?commodity_id=TX",
+      "published_at": null,
+      "event_time": "2026-12-04T13:45:00+08:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "contract": "TX202612",
+        "last": 40690,
+        "settlement": 40682
+      },
+      "availability_basis": "官方12/04一般交易時段，LAST40690非settlement40682；既有12/05報價頁亦顯示40690，無今日行情。"
+    },
+    {
+      "id": "prior_and_sox",
+      "url": "https://money.udn.com/money/story/5607/9924166?from=udnamp-referralnews_ch1001artbottom",
+      "published_at": "2026-12-07T08:27:41+08:00",
+      "event_time": "2026-12-04",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "taiex_previous_close": 40963.46,
+        "taiex_change": -1079.63,
+        "foreign_net_buy_twd_100m": -412.18,
+        "sox_return_pct": -6.4,
+        "tsm_adr_return_pct": -4.69
+      },
+      "availability_basis": "已開啟本文日期與段落；僅取前日實際值與週五美股，不把券商預測當模型係數。"
+    },
+    {
+      "id": "nasdaq",
+      "url": "https://tweb.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0010&SN=6380836001",
+      "published_at": "2026-12-05T09:07:00+08:00",
+      "event_time": "2026-12-04T16:00:00-05:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "close": 24186.78,
+        "previous_close": 24773.02,
+        "change": -586.24
+      },
+      "availability_basis": "時報本文明列20261204收盤及發布時間，非盤中last。"
+    },
+    {
+      "id": "adr",
+      "url": "https://www.sinotrade.com.tw/richclub/news/6b13691bfa07162da59afd6a",
+      "published_at": "2026-12-05T09:09:00+08:00",
+      "event_time": "2026-12-04T16:00:00-05:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "close_usd": 358.41,
+        "return_pct": -4.69
+      },
+      "availability_basis": "開啟頁面標題與09:09時間；搜尋索引01:09時區有歧義，採較晚但仍早於cutoff之09:09。"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+      "published_at": null,
+      "event_time": "2026-12-04T16:00:00+08:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "close": 32.981,
+        "previous_close": 32.946
+      },
+      "availability_basis": "CBC說明每工作日16–17時提供當日值；中央社12/04 16:06報導同值32.981，佐證截止前可得。"
+    },
+    {
+      "id": "fx_time",
+      "url": "https://www.cna.com.tw/news/afe/202612040173.aspx",
+      "published_at": "2026-12-04T16:06:00+08:00",
+      "event_time": "2026-12-04T16:00:00+08:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "usd_twd_close": 32.981
+      },
+      "availability_basis": "中央社文章已開啟核對。"
+    },
+    {
+      "id": "rates",
+      "url": "https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=f8277f1a-48f4-4c28-aaff-f730d2a2998f",
+      "published_at": "2026-12-07T06:10:15+08:00",
+      "event_time": "2026-12-04",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "us10y_pct": 5.016,
+        "us10y_delta_bps": -6,
+        "quote_type": "New York late-session, CNBC quoted by MoneyDJ"
+      },
+      "availability_basis": "搜尋結果全文可見06:10:15；開啟回傳not accessible。採新聞所報尾盤數值，不聲稱官方結算。"
+    },
+    {
+      "id": "oil",
+      "url": "https://www2.moeaea.gov.tw/oil111/More/News",
+      "published_at": null,
+      "event_time": "2026-12-04",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "wti_jan_close_usd": 83.15,
+        "brent_feb_close_usd": 91.63,
+        "published_date": "2026-12-05"
+      },
+      "availability_basis": "能源署轉載中央社，日期12/05整日早於cutoff；僅取收盤水準。CNA跌1.4%與MoneyDJ跌1.9%衝突，return設null不任選。"
+    },
+    {
+      "id": "otc",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=0010&SN=6380399001",
+      "published_at": "2026-12-04T14:12:00+08:00",
+      "event_time": "2026-12-04T13:30:00+08:00",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "close": 317.9,
+        "change": -7.02
+      },
+      "availability_basis": "時報收盤行情引述櫃買；不把可能含ETF等全證券家數當普通股廣度。"
+    },
+    {
+      "id": "calendar_events",
+      "url": "https://money.udn.com/money/story/5607/9924098?from=edn_next_story",
+      "published_at": "2026-12-07T06:43:21+08:00",
+      "event_time": "2026-12-07",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "known_scheduled_events": [
+          "歐元區Q3 GDP終值",
+          "國安基金管理條例審查",
+          "星宇航空除權息",
+          "台達電等15家公司法說"
+        ]
+      },
+      "availability_basis": "本文時間06:43:21；結果不預填。"
+    },
+    {
+      "id": "weekend_news",
+      "url": "https://money.udn.com/money/story/123398/9924107",
+      "published_at": "2026-12-07T07:08:48+08:00",
+      "event_time": "2026-12-06",
+      "observed_at": "2026-12-07T01:00:10Z",
+      "facts": {
+        "reported": "美司法部長表示目前無證據顯示黃仁勳或輝達犯罪；國會追查仍持續",
+        "cross_venue_proxy": "報導Hyperliquid追蹤輝達永續合約反彈4.6%，僅背景，非NYSE正式行情"
+      },
+      "availability_basis": "本文07:08:48，頁首推薦顯示08:15，兩者均早於cutoff；不將跨平台永續合約當NVDA正式股價回報。"
+    }
+  ],
+  "features": {
+    "taifex_night_return_pct": {
+      "value": 0.019660850331781887,
+      "source_ids": [
+        "night",
+        "day"
+      ],
+      "formula": "(40698/40690-1)*100; same TX202612 LAST; not +16/settlement"
+    },
+    "sox_return_pct": {
+      "value": -6.4,
+      "source_ids": [
+        "prior_and_sox"
+      ],
+      "precision": "reported rounded"
+    },
+    "nasdaq_return_pct": {
+      "value": -2.3664454313604075,
+      "source_ids": [
+        "nasdaq"
+      ]
+    },
+    "tsmc_adr_return_pct": {
+      "value": -4.69,
+      "source_ids": [
+        "adr"
+      ]
+    },
+    "usd_twd_return_pct": {
+      "value": 0.10623444424211481,
+      "source_ids": [
+        "fx",
+        "fx_time"
+      ]
+    },
+    "us10y_delta_bps": {
+      "value": -6,
+      "source_ids": [
+        "rates"
+      ],
+      "type": "reported late-session approximate, not official close"
+    },
+    "oil_return_pct": {
+      "value": null,
+      "source_ids": [
+        "oil"
+      ],
+      "reason": "reported daily return conflict -1.4% vs-1.9%; settlement level agrees but prior reference not verified"
+    },
+    "tsmc_weight_proxy": {
+      "value": null,
+      "source_ids": [],
+      "reason": "缺截止前同口徑成分權重"
+    },
+    "top10_weight_concentration": {
+      "value": null,
+      "source_ids": [],
+      "reason": "缺成分權重"
+    },
+    "previous_day_breadth_ratio": {
+      "value": null,
+      "source_ids": [],
+      "reason": "缺上市普通股固定分母的官方家數"
+    },
+    "macro_event_count_high_impact": {
+      "value": null,
+      "source_ids": [],
+      "reason": "僅有局部行事曆，未鎖定高影響分級"
+    },
+    "tsmc_event_flag": {
+      "value": null,
+      "source_ids": [],
+      "reason": "未查得完整台積電當日日程，不將未知填0"
+    },
+    "major_company_event_count": {
+      "value": null,
+      "source_ids": [],
+      "reason": "沒有完整事件全集"
+    },
+    "ex_dividend_weight_points": {
+      "value": null,
+      "source_ids": [],
+      "reason": "已知星宇除息但缺指數點數換算"
+    },
+    "catalyst_age_hours": {
+      "value": null,
+      "source_ids": [],
+      "reason": "多事件沒有唯一時間錨點"
+    },
+    "previous_day_stock_return_pct": {
+      "value": null,
+      "source_ids": [],
+      "reason": "未指定股票池，不以指數代替個股"
+    },
+    "previous_day_relative_volume": {
+      "value": null,
+      "source_ids": [],
+      "reason": "缺指定池及歷史均量"
+    },
+    "previous_day_otc_return_pct": {
+      "value": -2.1605318232180233,
+      "source_ids": [
+        "otc"
+      ]
+    }
+  },
+  "v0_references": [],
+  "v0_usage": "本次未參照V0，不複用前次擷取內容；未修改Sheet或排程。",
+  "quantification": {
+    "type": "uncalibrated analyst judgment, not model inference",
+    "scenario_anchors_bps": {
+      "bull": {
+        "p": 0.25,
+        "open": 80,
+        "close": 140
+      },
+      "base": {
+        "p": 0.45,
+        "open": -20,
+        "close": -10
+      },
+      "bear": {
+        "p": 0.3,
+        "open": -150,
+        "close": -230
+      }
+    },
+    "formula": "probability weighted anchors; analyst chosen representative values, not fitted/calibrated",
+    "rationale": "週五科技大跌及外資流出偏空，但夜盤持平與週末司法消息降低直接追空信心，base區間最大；bull反彈25%、bear續跌30%。未用舊日機率或今日價格。",
+    "direction_neutral_band_bps": 10,
+    "breadth_definition": "上市普通股上漲/(上漲+下跌)，>0.5 up、<0.5 down、=0.5 flat；不冒充等權報酬",
+    "baseline_previous_cash_close": 40963.46
+  },
+  "limitations": [
+    "08:50後實際生成之補建，非當時已存在正式樣本；須分層評估。",
+    "18特徵僅7項非null；未執行Ridge、TimesFM或night_carry已訓練模型，概率未校準，不稱模型勝率。",
+    "與repo08:30/08:40 OHLC研究隔離；此為使用者要求legacy08:50情境，不改程式、V0或排程。",
+    "只取截止前可驗證發布的歷史內容；今日開盤/日盤/盤中/收盤一概未入特徵。",
+    "官方行情未提供精確歷史發布時戳時，記錄新聞佐證上界或前日發布制度；不把觀測時間倒填available_at。",
+    "夜盤距cutoff51小時50分，週末消息不可能已由該夜盤反映。",
+    "日OHLC不能驗證日內路徑或廣度，range/down為未驗證假說；須分鐘資料與固定股票分母另評。",
+    "商品收益率衝突保留null；美債為新聞尾盤quote、非官方結算；公司與總經事件清單不完整。"
+  ],
+  "repository_versions": {
+    "README.md": "bb8a631f0b5e41ed66e4db08bfc3c89e00c3ac61",
+    "AGENTS.md": "ee10da2f44adc69268c7f7e66dd8931d95c93628",
+    "config/features.yaml": "c9552c952e59cded043ada6eecea8773460988ef",
+    "schemas/prediction_snapshot.schema.json": "77edf088921c9ae8556d707a7abb5f42c627935c",
+    "src/tw_scenario/snapshot.py": "9a8f8c57d2da8c7b702420edc9c1ea7bd9f8830b",
+    "src/tw_scenario/models.py": "b512fc39335cba97c7f0cf76ee67e01b74fecbe1",
+    "docs/methodology/RESEARCH_DESIGN.md": "e9a84e2017233ff1506add30acd84ef6a085dde2"
+  },
+  "excluded": [
+    {
+      "url": "https://www.equitynewsdesk.com/?market=tw&phase=regular",
+      "reason": "混列過時42261夜盤，不用今日標題當正確session證據"
+    },
+    {
+      "url": "https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=C2B80A11-CEF9-42E9-8FAB-84298C72DBFD",
+      "reason": "油價跌幅-1.9%與CNA-1.4%不一致，均不填入return"
+    }
+  ]
+}
