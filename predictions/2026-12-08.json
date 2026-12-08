@@ -1,0 +1,48 @@
+{
+  "trading_date": "2026-12-08",
+  "generated_at": "2026-12-08T00:52:43Z",
+  "data_cutoff_at": "2026-12-08T08:50:00+08:00",
+  "model_version": "V1.legacy-scenario.analyst-reconstructed.20261208",
+  "feature_version": "1.0.partial-verified",
+  "prompt_version": "legacy-0850-reconstruction.20261208",
+  "data_manifest_hash": "cba79c4cc3c0851ca55fc720502524d00ea07f652bbdb3ed3121e4951242c2a1",
+  "scenarios": {
+    "bull": 0.18,
+    "base": 0.42,
+    "bear": 0.4
+  },
+  "targets": {
+    "open_direction": "down",
+    "close_direction": "down",
+    "intraday_regime": "range",
+    "breadth_direction": "down",
+    "expected_open_gap_bps": -95.9,
+    "expected_close_return_bps": -95.2
+  },
+  "narrative": {
+    "market_view": "reconstructed/late_generated：08:50後依先前發布資料補建，與正式樣本分層。科技與夜盤同向偏空，但前日已大跌，保留跌深回補。主情境低開震盪、尾部續跌風險高；機率及幅度為未校準分析，不是訓練模型輸出。",
+    "open_hypothesis": "預期低開，情境加權缺口-95.9bps（-0.959%）。TX202612夜盤38534對前日日盤LAST38887約-0.908%；公告-377以settlement38911為基準，不直接拿它映射現貨。",
+    "intraday_hypothesis": "base為range：低開後嘗試回補但難完全收復前收；看承接能否擴散，不預設低開即最低或必然續跌。需09:00後分鐘資料另驗，不回改快照。",
+    "close_hypothesis": "收盤對前收偏下，情境加權-95.2bps。base代表值-40bps，但bear尾部拖低均值；不是保證報酬或置信區間。",
+    "breadth_hypothesis": "上市普通股廣度偏down、低信心，預期上漲/(上漲+下跌)<0.5；不用TAIEX漲跌或OTC回報冒充等權指數，前日全證券家數不納普通股比率。",
+    "bull_script": "18%：開盤代表錨點+20bps、收盤+120bps；跌深買盤吸收科技賣壓，回到前收之上且普通股廣度轉強，形成回補反彈。",
+    "base_script": "42%：開盤-75bps、收盤-40bps；低開後承接帶來部分缺口回補，在前收以下震盪，非單邊趨勢。",
+    "bear_script": "40%：開盤-170bps、收盤-250bps；半導體疑慮延續、非權值同步弱勢，反彈無法守住開盤而再探低。代表錨點不是保證區間。"
+  },
+  "key_drivers": [
+    "已完成12/07美股：SOX-3.96%、Nasdaq-1.49%、TSM ADR340.80美元/-4.91%，06:41報導且其他媒體同值。",
+    "TAIFEX TX202612夜盤12/07 15:00至12/08 05:00 LAST38534，前日日盤LAST38887，方向與美股同向偏空。",
+    "前日TAIEX38886.28、跌2077.18點，OTC300.13/-17.77；是歷史行情，不是昨日預測。",
+    "CBC USD/TWD32.955 vs32.981，TWD升值，對沖部分風險；美債新聞尾盤約降2bps，非官方精確結算。",
+    "WTI1月81.59/-1.56，需求與供給背景偏弱；不採口徑不明的81.21為同合約值。",
+    "06:35:41已知台灣CPI、澳洲央行、日本GDP、美國貿易、新思財報及公司法說日程，結果未填；輝達季報/出口監管消息為公開報導，非已核實終局法律結論。"
+  ],
+  "invalidation_conditions": [
+    "若09:00–09:30有時戳資料顯示指數站回前收38886.28且普通股廣度>0.5、守住開盤，偏空主假說失效，另記bull分支，不改原機率。",
+    "若低開後持續跌破開盤、反彈失敗且廣度<0.5，range路徑失效，另記bear趨勢分支；不能只憑全日OHLC判定時序。",
+    "若發現夜盤合約/日期/收盤與結算混淆，或消息發布晚於08:50，相關輸入須另存修正版而保留原件。",
+    "截止後的新公告僅能另存更新；缺分鐘或固定口徑廣度時維持未核實，不事後補判命中。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "b6f45bc6aa7af6489c83804a672bc0f4281f8d17de5f810134b48e082951c0e7"
+}
