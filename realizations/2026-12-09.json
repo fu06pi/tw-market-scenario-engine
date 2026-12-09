@@ -1,0 +1,284 @@
+{
+  "trading_date": "2026-12-09",
+  "recorded_at": "2026-12-09T07:21:43.755777+00:00",
+  "market": "TWSE_TAIEX",
+  "is_trading_day": true,
+  "trading_day_basis": "同日官方收盤與完整5秒序列確認交易，未使用失敗休市表",
+  "calendar_audit": {
+    "requested_year": 2026,
+    "queryYear": "115",
+    "actual_response_year": null,
+    "year_verified": false,
+    "accepted_for_trading_day_decision": false,
+    "fetch_error": "HTTP Error 307: Temporary Redirect",
+    "resolution": "本次休市表HTTP307失敗，沒有可驗實際年份內容，未採queryYear/stat作證；同日TWSE date20261209與完整交易序列證實開市。"
+  },
+  "previous_close": 38976.81,
+  "previous_close_basis": "同日收盤加官方跌點，核對09:00:00基準及manifest",
+  "open": 38756.66,
+  "high": 38967.33,
+  "low": 38323.2,
+  "close": 38633.29,
+  "turnover": 556153977222,
+  "turnover_currency": "TWD",
+  "turnover_scope": "MI_INDEX總計1–15，含各交易方式",
+  "regular_turnover_secondary_twd_100m": 5395.33,
+  "breadth_up": 293,
+  "breadth_down": 702,
+  "breadth_flat": 79,
+  "breadth_ratio_excluding_flat": 0.29447236180904524,
+  "breadth_ratio_including_flat": 0.27281191806331473,
+  "breadth_difference": -409,
+  "breadth_scope": "TWSE股票欄；主比例不含flat；非等權報酬",
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "sector_returns": [
+    {
+      "name": "塑膠類指數",
+      "return_pct": 1.39
+    },
+    {
+      "name": "電子工業類指數",
+      "return_pct": -0.93
+    },
+    {
+      "name": "金融保險類指數",
+      "return_pct": -1.2
+    }
+  ],
+  "stock_observations": [
+    {
+      "code": "2308",
+      "name": "台達電",
+      "close": 1040.0,
+      "change_points": -35.0,
+      "return_pct": -3.255813953488372
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "close": 215.5,
+      "change_points": -1.5,
+      "return_pct": -0.6912442396313364
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "close": 2120.0,
+      "change_points": -10.0,
+      "return_pct": -0.4694835680751174
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "close": 1660.0,
+      "change_points": 150.0,
+      "return_pct": 9.933774834437086
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "close": 3605.0,
+      "change_points": -170.0,
+      "return_pct": -4.503311258278146
+    }
+  ],
+  "intraday_observations": {
+    "interval_seconds": 5,
+    "rows": 3240,
+    "missing_times": 0,
+    "duplicate_times": 0,
+    "baseline_090000_excluded": true,
+    "first_trade": [
+      "09:00:05",
+      38756.66
+    ],
+    "last_trade": [
+      "13:30:00",
+      38633.29
+    ],
+    "first_high": [
+      "10:00:25",
+      38967.33
+    ],
+    "first_low": [
+      "11:00:35",
+      38323.2
+    ],
+    "first30": {
+      "rows": 360,
+      "low": [
+        "09:23:40",
+        38547.23
+      ],
+      "high": [
+        "09:05:05",
+        38947.69
+      ],
+      "ever_above_previous_close": false,
+      "ever_below_open": true
+    },
+    "description": "低開後接近但未越前收；10:00:25見高、11:00:35見低，後有回升但收低於開盤/前收。不能說逐筆單調，也不能只靠OHLC判路徑。"
+  },
+  "source_manifest": [
+    {
+      "id": "twse_daily",
+      "provider": "TWSE",
+      "trading_date": "2026-12-09",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261209&type=ALLBUT0999",
+      "fetched_at": "2026-12-09T07:19:56.618095+00:00",
+      "sha256": "32035b0042b66e18f46561622629174b9885c8d0cc399f1234cd9b3c8e55d5b6",
+      "date": "20261209",
+      "stat": "OK",
+      "selected_raw": {
+        "index": [
+          "發行量加權股價指數",
+          "38,633.29",
+          "<p style ='color:green'>-</p>",
+          "343.52",
+          "-0.88",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "3,189(28)",
+            "293(8)"
+          ],
+          [
+            "下跌(跌停)",
+            "7,539(144)",
+            "702(2)"
+          ],
+          [
+            "持平",
+            "874",
+            "79"
+          ],
+          [
+            "未成交",
+            "28,401",
+            "5"
+          ],
+          [
+            "無比價",
+            "2,633",
+            "8"
+          ]
+        ],
+        "turnover_total": [
+          "總計(1~15)",
+          "556,153,977,222",
+          "7,953,887,218",
+          "3,216,063"
+        ]
+      },
+      "scope": "廣度股票欄；成交總計1–15含多交易方式，與一般交易新聞額區分。"
+    },
+    {
+      "id": "twse_intraday",
+      "provider": "TWSE",
+      "trading_date": "2026-12-09",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261209",
+      "fetched_at": "2026-12-09T07:20:01.501878+00:00",
+      "sha256": "435eee308046377b84b0494e566d9e7283831aa35de61ef613b212dab6ec6a32",
+      "date": "20261209",
+      "stat": "OK",
+      "completeness": {
+        "interval_seconds": 5,
+        "rows": 3240,
+        "missing_times": 0,
+        "duplicate_times": 0,
+        "baseline_090000_excluded": true,
+        "first_trade": [
+          "09:00:05",
+          38756.66
+        ],
+        "last_trade": [
+          "13:30:00",
+          38633.29
+        ],
+        "first_high": [
+          "10:00:25",
+          38967.33
+        ],
+        "first_low": [
+          "11:00:35",
+          38323.2
+        ],
+        "first30": {
+          "rows": 360,
+          "low": [
+            "09:23:40",
+            38547.23
+          ],
+          "high": [
+            "09:05:05",
+            38947.69
+          ],
+          "ever_above_previous_close": false,
+          "ever_below_open": true
+        },
+        "description": "低開後接近但未越前收；10:00:25見高、11:00:35見低，後有回升但收低於開盤/前收。不能說逐筆單調，也不能只靠OHLC判路徑。"
+      }
+    },
+    {
+      "id": "calendar_unavailable",
+      "target_date": "2026-12-09",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=115&response=json",
+      "error": "HTTP Error 307: Temporary Redirect",
+      "audit": {
+        "requested_year": 2026,
+        "queryYear": "115",
+        "actual_response_year": null,
+        "year_verified": false,
+        "accepted_for_trading_day_decision": false,
+        "fetch_error": "HTTP Error 307: Temporary Redirect",
+        "resolution": "本次休市表HTTP307失敗，沒有可驗實際年份內容，未採queryYear/stat作證；同日TWSE date20261209與完整交易序列證實開市。"
+      },
+      "used_for_realized_prices": false
+    },
+    {
+      "id": "cna_close",
+      "provider": "CNA",
+      "url": "https://www.cna.com.tw/news/afe/202612090135.aspx",
+      "trading_date": "2026-12-09",
+      "published_at": "2026-12-09T13:49:00+08:00",
+      "fetched_at": "2026-12-09T07:21:43.755777+00:00",
+      "retrieval": "search-index article",
+      "facts": {
+        "open": 38756.66,
+        "high": 38967.33,
+        "low": 38323.2,
+        "close": 38633.29,
+        "change_points": -343.52,
+        "regular_turnover_twd_100m": 5395.33,
+        "up": 302,
+        "down": 711,
+        "flat": 92
+      },
+      "scope_note": "OHLC一致；新聞家數與正式股票293/702/79不同分母，不混算。"
+    },
+    {
+      "id": "cna_structure",
+      "provider": "CNA reporter Wu Jia-hao",
+      "url": "https://www.cna.com.tw/news/afe/202612090131.aspx",
+      "trading_date": "2026-12-09",
+      "published_at": "2026-12-09T13:42:00+08:00",
+      "fetched_at": "2026-12-09T07:21:43.755777+00:00",
+      "retrieval": "search-index article; direct web-open inaccessible",
+      "facts": {
+        "reported_context": "市場等待Fed與輝達結果，電金疲弱；台積電尾盤有拉抬，聯發科/台達電較弱。"
+      },
+      "causal_limit": "新聞歸因非因果係數；FOMC/公司未公布結果不倒填。"
+    }
+  ],
+  "missing_data": [
+    "無同步盤中股票廣度、正式等權報酬、OTC正式同日獨立核對及精確個股指數貢獻，不造值。"
+  ]
+}
