@@ -1,0 +1,419 @@
+{
+  "trading_date": "2026-12-10",
+  "recorded_at": "2026-12-10T07:22:28.094100+00:00",
+  "market": "TWSE_TAIEX",
+  "is_trading_day": true,
+  "trading_day_basis": "當日官方MI_INDEX/完整5秒交易序列",
+  "calendar_audit": {
+    "requested_year": 2026,
+    "queryYear": "115",
+    "accepted_for_trading_day_decision": false,
+    "resolution": "無同年可採休市表證據則不採queryYear/stat；以同日官方date20261210完整交易序列確認開市。",
+    "fetch": {
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=115&response=json",
+      "error": "HTTP Error 307: Temporary Redirect"
+    }
+  },
+  "previous_close": 38633.29,
+  "previous_close_basis": "同日收盤減官方漲點，與09:00:00 raw基準及manifest相符；另核對可用MI_5MINS_HIST同日期列",
+  "open": 39108.59,
+  "high": 39600.83,
+  "low": 38738.29,
+  "close": 38880.12,
+  "turnover": 598400190457,
+  "turnover_currency": "TWD",
+  "turnover_scope": "MI_INDEX總計1–15，多交易方式合計",
+  "regular_turnover_secondary_twd_100m": 5825.1,
+  "breadth_up": 853,
+  "breadth_down": 145,
+  "breadth_flat": 74,
+  "breadth_ratio_excluding_flat": 0.8547094188376754,
+  "breadth_scope": "官方股票欄代理；快照固定ordinary排除preferred之逐檔全集未鎖定/核驗，exact ordinary accuracy保留null",
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "sector_returns": [
+    {
+      "name": "塑膠類指數",
+      "return_pct": 2.57
+    },
+    {
+      "name": "電子工業類指數",
+      "return_pct": 0.41
+    },
+    {
+      "name": "金融保險類指數",
+      "return_pct": 0.95
+    }
+  ],
+  "stock_observations": [
+    {
+      "code": "2308",
+      "name": "台達電",
+      "open": 1085.0,
+      "high": 1090.0,
+      "low": 1040.0,
+      "close": 1045.0,
+      "exchange_change_sign_raw": "<p style= color:red>+</p>",
+      "exchange_change_value_raw": "5.00",
+      "note": "除權息/無比價標記不能當原始前收價差，2330不以X/0推算昨日價。"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "open": 218.0,
+      "high": 219.5,
+      "low": 213.0,
+      "close": 213.0,
+      "exchange_change_sign_raw": "<p style= color:green>-</p>",
+      "exchange_change_value_raw": "2.50",
+      "note": "除權息/無比價標記不能當原始前收價差，2330不以X/0推算昨日價。"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "open": 2160.0,
+      "high": 2160.0,
+      "low": 2110.0,
+      "close": 2110.0,
+      "exchange_change_sign_raw": "<p>X</p>",
+      "exchange_change_value_raw": "0.00",
+      "note": "除權息/無比價標記不能當原始前收價差，2330不以X/0推算昨日價。"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "open": 3790.0,
+      "high": 3830.0,
+      "low": 3710.0,
+      "close": 3795.0,
+      "exchange_change_sign_raw": "<p style= color:red>+</p>",
+      "exchange_change_value_raw": "190.00",
+      "note": "除權息/無比價標記不能當原始前收價差，2330不以X/0推算昨日價。"
+    }
+  ],
+  "intraday_observations": {
+    "interval_seconds": 5,
+    "rows": 3240,
+    "missing_times": 0,
+    "duplicate_times": 0,
+    "baseline_090000_excluded": true,
+    "first_trade": [
+      "09:00:05",
+      39108.59
+    ],
+    "last_trade": [
+      "13:30:00",
+      38880.12
+    ],
+    "first_high": [
+      "09:09:35",
+      39600.83
+    ],
+    "first_low": [
+      "09:51:25",
+      38738.29
+    ],
+    "first30": {
+      "rows": 360,
+      "low": [
+        "09:00:05",
+        39108.59
+      ],
+      "high": [
+        "09:09:35",
+        39600.83
+      ],
+      "completed_5min_closes": [
+        [
+          "09:05:00",
+          39446.73
+        ],
+        [
+          "09:10:00",
+          39500.32
+        ],
+        [
+          "09:15:00",
+          39371.33
+        ],
+        [
+          "09:20:00",
+          39324.95
+        ],
+        [
+          "09:25:00",
+          39468.69
+        ],
+        [
+          "09:30:00",
+          39331.56
+        ]
+      ],
+      "two_consecutive_closes_below_previous_close": false,
+      "two_consecutive_closes_above_open": true
+    },
+    "description": "正缺口後09:09:35見高、09:51:25見低，C<O但C>P。支持gap_fade原定價格子命題，並非宣稱逐筆單調。"
+  },
+  "dividend_explanation_only": {
+    "scope_date": "2026-12-10",
+    "scoring_basis": "raw cash TAIEX / prior official raw close38633.29; no dividend deduction",
+    "raw_previous_close": 38633.29,
+    "raw_open_gap_points": 475.29999999999563,
+    "estimated_ex_dividend_points": 55.62,
+    "estimate_source": "user supplied estimate, not independently verified official exact point impact",
+    "explanation_reference": 38577.67,
+    "explanation_open_difference_points": 530.9199999999983,
+    "explanation_gap_bps": 137.62365637945527,
+    "used_as_scoring_target": false,
+    "second_deduction_applied": false,
+    "tsmc_reference_fields": {
+      "ex_dividend_reference_price": 2112.99,
+      "opening_auction_reference_price": 2115,
+      "source": "user supplied distinct fields; no independent primary re-fetch in this run",
+      "not_interchangeable": true
+    },
+    "adr_preserved": {
+      "close_usd": 341.43,
+      "return_pct": 1.12,
+      "already_in_snapshot": true,
+      "prediction_rewritten": false
+    }
+  },
+  "event_timing_audit": {
+    "scope_date": "2026-12-10",
+    "sec_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+    "sec_accepted_eastern": "2026-12-09T16:41:29-05:00",
+    "sec_accepted_taipei": "2026-12-10T05:41:29+08:00",
+    "verified_from_sec_filing_index": true,
+    "tx_night_end_taipei": "2026-12-10T05:00:00+08:00",
+    "cannot_explain_tx_night": true,
+    "reason": "接受時間晚於夜盤結束41分29秒；不得將該正式10-Q接受事件歸因到夜盤last。",
+    "pre_cash_open_information": true,
+    "causal_stock_effect_identified": false,
+    "tx_return_bases": {
+      "contract": "TX202612",
+      "night_last": 39695,
+      "prior_day_last": 38633,
+      "prior_settlement": 38624,
+      "vs_last_points": 1062,
+      "vs_last_pct": 2.748945202288189,
+      "vs_settlement_points": 1071,
+      "vs_settlement_pct": 2.7728873239436513,
+      "reported_settlement_pct": 2.77
+    },
+    "basis_sources": "TAIFEX current official night report corroborates39695/+1071; prior LAST/settlement from same-day frozen manifest and user provided facts."
+  },
+  "source_manifest": [
+    {
+      "id": "twse_daily",
+      "provider": "TWSE",
+      "trading_date": "2026-12-10",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261210&type=ALLBUT0999",
+      "fetched_at": "2026-12-10T07:20:06.899682+00:00",
+      "sha256": "95a7523ab5ae93c5d346115c702d449040de03ffc583e707887a41386eb06fa4",
+      "date": "20261210",
+      "stat": "OK",
+      "selected_raw": {
+        "index": [
+          "發行量加權股價指數",
+          "38,880.12",
+          "<p style ='color:red'>+</p>",
+          "246.83",
+          "0.64",
+          ""
+        ],
+        "breadth_fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "breadth_rows": [
+          [
+            "上漲(漲停)",
+            "7,540(72)",
+            "853(22)"
+          ],
+          [
+            "下跌(跌停)",
+            "2,518(111)",
+            "145(0)"
+          ],
+          [
+            "持平",
+            "774",
+            "74"
+          ],
+          [
+            "未成交",
+            "28,390",
+            "5"
+          ],
+          [
+            "無比價",
+            "3,492",
+            "8"
+          ]
+        ],
+        "turnover_total": [
+          "總計(1~15)",
+          "598,400,190,457",
+          "8,001,630,708",
+          "3,005,063"
+        ]
+      },
+      "scope": "廣度股票欄，不聲稱與快照排除preferred之固定普通股全集已逐檔核對；成交總計1–15含多交易方式。"
+    },
+    {
+      "id": "twse_intraday",
+      "provider": "TWSE",
+      "trading_date": "2026-12-10",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_5MINS_INDEX?response=json&date=20261210",
+      "fetched_at": "2026-12-10T07:20:13.658147+00:00",
+      "sha256": "ec02eb83d8698e26cf743654d5802069cba9455532766b9c9554a24666af36b1",
+      "date": "20261210",
+      "stat": "OK",
+      "completeness": {
+        "interval_seconds": 5,
+        "rows": 3240,
+        "missing_times": 0,
+        "duplicate_times": 0,
+        "baseline_090000_excluded": true,
+        "first_trade": [
+          "09:00:05",
+          39108.59
+        ],
+        "last_trade": [
+          "13:30:00",
+          38880.12
+        ],
+        "first_high": [
+          "09:09:35",
+          39600.83
+        ],
+        "first_low": [
+          "09:51:25",
+          38738.29
+        ],
+        "first30": {
+          "rows": 360,
+          "low": [
+            "09:00:05",
+            39108.59
+          ],
+          "high": [
+            "09:09:35",
+            39600.83
+          ],
+          "completed_5min_closes": [
+            [
+              "09:05:00",
+              39446.73
+            ],
+            [
+              "09:10:00",
+              39500.32
+            ],
+            [
+              "09:15:00",
+              39371.33
+            ],
+            [
+              "09:20:00",
+              39324.95
+            ],
+            [
+              "09:25:00",
+              39468.69
+            ],
+            [
+              "09:30:00",
+              39331.56
+            ]
+          ],
+          "two_consecutive_closes_below_previous_close": false,
+          "two_consecutive_closes_above_open": true
+        },
+        "description": "正缺口後09:09:35見高、09:51:25見低，C<O但C>P。支持gap_fade原定價格子命題，並非宣稱逐筆單調。"
+      }
+    },
+    {
+      "id": "twse_history",
+      "target_date": "2026-12-10",
+      "url": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261210",
+      "error": "HTTP Error 307: Temporary Redirect",
+      "selected_rows": [],
+      "use": "只核對12/09原始收及12/10OHLC；若回應失敗/缺當日則以同日MI_INDEX及完整序列為主"
+    },
+    {
+      "id": "calendar_audit",
+      "target_date": "2026-12-10",
+      "audit": {
+        "requested_year": 2026,
+        "queryYear": "115",
+        "accepted_for_trading_day_decision": false,
+        "resolution": "無同年可採休市表證據則不採queryYear/stat；以同日官方date20261210完整交易序列確認開市。",
+        "fetch": {
+          "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=115&response=json",
+          "error": "HTTP Error 307: Temporary Redirect"
+        }
+      }
+    },
+    {
+      "id": "sec_index",
+      "target_date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+      "accepted_at": "2026-12-09T16:41:29-05:00",
+      "fetched_at": "2026-12-10T07:22:28.094100+00:00",
+      "verified_fact": "Accepted2026-12-09 16:41:29",
+      "use": "時間稽核，不當夜盤原因"
+    },
+    {
+      "id": "taifex_night",
+      "trading_date": "2026-12-10",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?commodity_id=TX&marketCode=1",
+      "fetched_at": "2026-12-10T07:22:28.094100+00:00",
+      "facts": {
+        "contract": "202612",
+        "night_last": 39695,
+        "reported_change": 1071,
+        "reported_pct": 2.77,
+        "session": "12/09 15:00–12/10 05:00"
+      }
+    },
+    {
+      "id": "cna_close",
+      "provider": "CNA via Economic Daily",
+      "trading_date": "2026-12-10",
+      "url": "https://money.udn.com/money/story/5607/9932062?from=edn_related_storybottom",
+      "published_at": "2026-12-10T14:00:38+08:00",
+      "fetched_at": "2026-12-10T07:22:28.094100+00:00",
+      "facts": {
+        "open": 39108.59,
+        "high": 39600.83,
+        "low": 38738.29,
+        "close": 38880.12,
+        "change": 246.83,
+        "regular_turnover_twd_100m": 5825.1,
+        "up": 868,
+        "down": 153,
+        "flat": 85
+      },
+      "scope_note": "OHLC一致、家數不同分母不混用。"
+    },
+    {
+      "id": "udn_structure",
+      "provider": "Economic Daily reporter Xie Hui-zhu",
+      "trading_date": "2026-12-10",
+      "url": "https://money.udn.com/money/story/5607/9932019?from=edn_maintab_index",
+      "published_at": "2026-12-10T13:45:43+08:00",
+      "fetched_at": "2026-12-10T07:22:28.094100+00:00",
+      "facts": {
+        "reported_structure": "聯發科走強，台積電/鴻海偏弱；CPI前觀望。"
+      },
+      "causal_limit": "新聞歸因非可識別因果；2330新聞跌幅基準不同於其除息精確參考，不用來重算raw TAIEX。"
+    }
+  ],
+  "missing_data": [
+    "無09:30固定普通股同步廣度、完整ordinary eligibility mapping、正式等權報酬、同日OTC正式核對及精確個股貢獻，不造值。"
+  ]
+}
