@@ -1,0 +1,1835 @@
+{
+  "evaluation_version": "legacy-daily-close-diagnostic-v1",
+  "trading_date": "2026-12-14",
+  "target_date": "2026-12-14",
+  "timezone": "Asia/Taipei",
+  "evaluated_at": "2026-12-14T15:13:22.345629+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261214",
+  "feature_version": "1.0-partial-verified-asof",
+  "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+  "status": "completed_late_reconstructed_diagnostic_only",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-14.json",
+    "trading_date": "2026-12-14",
+    "snapshot_hash": "0adf30cca0f5810d4ab803c5e14200ce9472ae293f2bcfcd00d84848f7c6a45f",
+    "git_blob_sha": "cdd9bbccc41c8ad029de8dd35898e5b38b7fdcbb",
+    "data_manifest_path": "data/manifests/2026-12-14.json",
+    "data_manifest_git_blob_sha": "3ff24f30de3c41536757ecc7da421d8a5aa1b341",
+    "data_manifest_hash": "5c9331df02968f60e97f0d72366d90b93d797b214ebea2a33db3c6ebe29728ac",
+    "generated_at": "2026-12-14T08:54:08+08:00",
+    "data_cutoff_at": "2026-12-14T08:50:00+08:00",
+    "persistence_commit_sha": "0f5a72c85d8941fac55034f24ec4f44996a4b292",
+    "persistence_commit_at": "2026-12-14T08:54:36+08:00",
+    "snapshot_hash_verified": true,
+    "manifest_hash_verified": true
+  },
+  "cohort": {
+    "name": "legacy_0850_reconstructed_analyst_scenario",
+    "reconstructed": true,
+    "late_generated": true,
+    "eligible_for_ex_ante_performance": false,
+    "eligible_for_on_time_premarket_evaluation": false,
+    "reason": "08:54:08 generation and08:54:36 GitHub persistence were before09:00 cash open but AFTER declared legacy08:50 cutoff, and AFTER current OHLC08:30 cutoff/08:40 persistence deadline. Respect manifest reconstruction/late flags; diagnostic cohort only.",
+    "legacy_cutoff": "08:50:00",
+    "current_ohlc_cutoff": "08:30:00",
+    "current_ohlc_persistence_deadline": "08:40:00",
+    "leakage_audit": "Manifest reports no same-day post-open information; this run verifies hashes and timing, not an exhaustive independent as-of audit. Hash integrity is not proof of earlier publication."
+  },
+  "trading_day_verification": {
+    "target_year": 2026,
+    "requested_queryYear": 115,
+    "returned_title": "116 年市場開休市日期",
+    "returned_date": "20270101",
+    "returned_data_years": [
+      2027
+    ],
+    "calendar_matches_target_year": false,
+    "calendar_rejected": true,
+    "is_trading_day": true,
+    "decision": "stat=ok but actual content ROC116/2027 rejected. Same-day official MI_INDEX, OHLC and complete5-second index establish actual2026-12-14 trading.",
+    "cross_validation_sources": [
+      "mi_index",
+      "intraday",
+      "ohlc"
+    ],
+    "temporary_closure_uncertainty_resolved_by_actual_exchange_data": true
+  },
+  "realization_path": "realizations/2026-12-14.json",
+  "realization": {
+    "trading_date": "2026-12-14",
+    "previous_close": 36814.39,
+    "open": 37321.96,
+    "high": 37811.58,
+    "low": 36908.37,
+    "close": 37028.17,
+    "turnover": 631460084604.0,
+    "breadth_up": null,
+    "breadth_down": null,
+    "otc_return_pct": null,
+    "heavyweight_contribution_points": {},
+    "evaluated_at": "2026-12-14T15:13:22.345629+08:00",
+    "model_version": "V1-legacy-analyst-reconstructed-20261214",
+    "prediction_snapshot": {
+      "path": "predictions/2026-12-14.json",
+      "trading_date": "2026-12-14",
+      "snapshot_hash": "0adf30cca0f5810d4ab803c5e14200ce9472ae293f2bcfcd00d84848f7c6a45f",
+      "git_blob_sha": "cdd9bbccc41c8ad029de8dd35898e5b38b7fdcbb",
+      "data_manifest_path": "data/manifests/2026-12-14.json",
+      "data_manifest_git_blob_sha": "3ff24f30de3c41536757ecc7da421d8a5aa1b341",
+      "data_manifest_hash": "5c9331df02968f60e97f0d72366d90b93d797b214ebea2a33db3c6ebe29728ac",
+      "generated_at": "2026-12-14T08:54:08+08:00",
+      "data_cutoff_at": "2026-12-14T08:50:00+08:00",
+      "persistence_commit_sha": "0f5a72c85d8941fac55034f24ec4f44996a4b292",
+      "persistence_commit_at": "2026-12-14T08:54:36+08:00",
+      "snapshot_hash_verified": true,
+      "manifest_hash_verified": true
+    },
+    "evaluation_cohort": "legacy_0850_reconstructed_analyst_scenario",
+    "eligible_for_ex_ante_performance": false,
+    "source_manifest": [
+      {
+        "id": "mi_index",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261214&type=ALLBUT0999",
+        "fetched_at": "2026-12-14T07:11:33.504896+00:00",
+        "sha256": "7701eb513f91de2f198035176ccda13b6999b1271ccabc95b83de2c1725bc643",
+        "stat": "OK",
+        "date": "20261214",
+        "title": null,
+        "role": "post_close_validation_only",
+        "available_at": null,
+        "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+      },
+      {
+        "id": "intraday",
+        "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261214&response=json",
+        "fetched_at": "2026-12-14T07:11:34.078963+00:00",
+        "sha256": "be10e117a05ea6783b4cb8d5f4c8e7d1ae86108880bda2cb1d96c152b5231d92",
+        "stat": "OK",
+        "date": "20261214",
+        "title": "115年12月14日 每5秒指數統計",
+        "role": "post_close_validation_only",
+        "available_at": null,
+        "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+      },
+      {
+        "id": "ohlc",
+        "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261214&response=json",
+        "fetched_at": "2026-12-14T07:11:32.792622+00:00",
+        "sha256": "d05557dd974973cf7e268be570d845d40ad0a9676632751a9194a662ec3b9ee2",
+        "stat": "OK",
+        "date": "20261214",
+        "title": "115年12月 發行量加權股價指數歷史資料",
+        "role": "post_close_validation_only",
+        "available_at": null,
+        "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+      },
+      {
+        "id": "fmtqik",
+        "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261214",
+        "fetched_at": "2026-12-14T07:11:33.303863+00:00",
+        "sha256": "99808438a4a4f7fb7b754fb4a019f0493caef08cdd674c03bddb3f0769340553",
+        "stat": "OK",
+        "date": "20261214",
+        "title": "115年12月市場成交資訊",
+        "role": "post_close_validation_only",
+        "available_at": null,
+        "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+      }
+    ],
+    "breadth_scope": "Exact fixedordinary targetunavailable; null counts. Official stockcolumn proxy is only in evaluation.",
+    "turnover_scope": "Official FMTQIK includes regular/oddlot/afterhours fixedprice, excludes block/auction/tender and foreigncurrency; MI_INDEX1~15 includes ETFs/warrants.",
+    "data_quality": {
+      "all_dates_match": true,
+      "ohlc_cross_validated": true,
+      "intraday_grid_complete": true,
+      "breadth_target_missing": true
+    }
+  },
+  "realization_canonical_sha256": "c76c060723a925b8d67997822b5785297964dbafcfb8bbd7b6f4fa949073cdec",
+  "source_manifest": [
+    {
+      "id": "mi_index",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261214&type=ALLBUT0999",
+      "fetched_at": "2026-12-14T07:11:33.504896+00:00",
+      "sha256": "7701eb513f91de2f198035176ccda13b6999b1271ccabc95b83de2c1725bc643",
+      "stat": "OK",
+      "date": "20261214",
+      "title": null,
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+    },
+    {
+      "id": "intraday",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261214&response=json",
+      "fetched_at": "2026-12-14T07:11:34.078963+00:00",
+      "sha256": "be10e117a05ea6783b4cb8d5f4c8e7d1ae86108880bda2cb1d96c152b5231d92",
+      "stat": "OK",
+      "date": "20261214",
+      "title": "115年12月14日 每5秒指數統計",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261214&response=json",
+      "fetched_at": "2026-12-14T07:11:32.792622+00:00",
+      "sha256": "d05557dd974973cf7e268be570d845d40ad0a9676632751a9194a662ec3b9ee2",
+      "stat": "OK",
+      "date": "20261214",
+      "title": "115年12月 發行量加權股價指數歷史資料",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+    },
+    {
+      "id": "holiday",
+      "url": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?queryYear=115&response=json",
+      "fetched_at": "2026-12-14T07:11:33.174022+00:00",
+      "sha256": "5e534be7086049d6cfaa8ea949f32265cc8c58d4745571569d734059c7d038c8",
+      "stat": "ok",
+      "date": "20270101",
+      "title": "116 年市場開休市日期",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+    },
+    {
+      "id": "fmtqik",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261214",
+      "fetched_at": "2026-12-14T07:11:33.303863+00:00",
+      "sha256": "99808438a4a4f7fb7b754fb4a019f0493caef08cdd674c03bddb3f0769340553",
+      "stat": "OK",
+      "date": "20261214",
+      "title": "115年12月市場成交資訊",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Fetched after close; download timestamp does not establish historic availability."
+    },
+    {
+      "id": "us_context",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670520",
+      "published_at": "2026-12-12T06:33:00+08:00",
+      "fetched_at": "2026-12-14T15:13:22.345629+08:00",
+      "access": "web_open",
+      "observation": {
+        "us_session": "2026-12-11",
+        "sox_pct": 4.24,
+        "nasdaq_pct": 1.09,
+        "tsm_adr_pct": 2.07
+      },
+      "role": "pre_open_context_rechecked_after_close"
+    },
+    {
+      "id": "cna_context",
+      "url": "https://money.udn.com/money/story/5612/9938195?from=edn_next_story",
+      "published_at": "2026-12-14T08:00:35+08:00",
+      "fetched_at": "2026-12-14T15:13:22.345629+08:00",
+      "access": "search_full_text_direct_open_failed",
+      "observation": {
+        "tx_night_last": 37301,
+        "reported_change_vs_settlement": 779,
+        "reported_return_pct": 2.13
+      },
+      "caveat": "No independent official TAIFEX download in this close run; retain manifest contract/last-vs-settlement distinction."
+    },
+    {
+      "id": "secondary_close_conflict",
+      "url": "https://money.udn.com/money/story/12509/9939103",
+      "published_at": "2026-12-14T14:11:40+08:00",
+      "fetched_at": "2026-12-14T15:13:22.345629+08:00",
+      "access": "search_full_text",
+      "observation": {
+        "ohlc_matches_official": true,
+        "reported_turnover_100million": 6154,
+        "reported_up": 431,
+        "reported_down": 683
+      },
+      "decision": "Reject differing breadth and turnover numbers for scoring. Official MI_INDEX/FMTQIK agree on631460084604TWD and stock column354up/656down; no unverified scope reconciliation asserted."
+    }
+  ],
+  "prediction_source_manifest": {
+    "path": "data/manifests/2026-12-14.json",
+    "hash": "5c9331df02968f60e97f0d72366d90b93d797b214ebea2a33db3c6ebe29728ac",
+    "sources": [
+      {
+        "id": "calendar",
+        "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=91&response=html",
+        "published_at": null,
+        "available_at": "2026-12-13T23:59:59+08:00",
+        "observation": {
+          "year": 115,
+          "date": "2026-12-14",
+          "scheduled_trading_day": true
+        },
+        "availability_basis": "TWSE115年度休市表完整索引早於本日，12月僅列12/25。available_at是保守上界非精確發布時刻；未全面排除臨時停市。",
+        "access": "official_search_index",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "tx_night",
+        "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?marketCode=1",
+        "published_at": null,
+        "available_at": "2026-12-14T07:45:26+08:00",
+        "observation": {
+          "exchange_trading_date": "2026-12-14",
+          "session_start": "2026-12-11T15:00:00+08:00",
+          "session_end": "2026-12-12T05:00:00+08:00",
+          "contract": "202612",
+          "last": 37301,
+          "high": 37499,
+          "low": 36180,
+          "change_vs_prior_settlement": 779,
+          "reported_pct": 2.13,
+          "volume": 45089
+        },
+        "availability_basis": "官方已完成夜盤表，07:45:26玩股網已具時戳列出同價/漲跌/高低及07:37擷取時間；08:00:35中央社亦報同價與漲幅。不使用12/14日盤。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "tx_prev",
+        "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?commodity_id=TX",
+        "published_at": null,
+        "available_at": "2026-12-14T07:45:26+08:00",
+        "observation": {
+          "date": "2026-12-11",
+          "session": "regular",
+          "contract": "202612",
+          "last": 36554,
+          "settlement": 36522,
+          "volume": 94863,
+          "open_interest": 106835
+        },
+        "availability_basis": "官方前日日盤表；last36554已於12/11 14:18:30日報公開，settlement36522在12/14 07:45:26報導交叉確認。不同來源成交量曾不同，採官方且不作相對量特徵。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "night_availability",
+        "url": "https://www.wantgoo.com/blog/8490/post/208",
+        "published_at": "2026-12-14T07:45:26+08:00",
+        "available_at": "2026-12-14T07:45:26+08:00",
+        "observation": {
+          "night_last": 37301,
+          "previous_day_settlement": 36522
+        },
+        "availability_basis": "僅交叉確認價格與時間證據，不採其市場預測或他人量化結果。",
+        "access": "search_full_text",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "prior_tx_availability",
+        "url": "https://money.udn.com/money/story/11112/9934402",
+        "published_at": "2026-12-11T14:18:30+08:00",
+        "available_at": "2026-12-11T14:18:30+08:00",
+        "observation": {
+          "tx_last": 36554
+        },
+        "availability_basis": "期交所前日日盤資料報導具時戳。",
+        "access": "search_full_text",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "us_close",
+        "url": "https://ec.ltn.com.tw/article/breakingnews/5670520",
+        "published_at": "2026-12-12T06:33:00+08:00",
+        "available_at": "2026-12-12T06:33:00+08:00",
+        "observation": {
+          "us_session_date": "2026-12-11",
+          "nasdaq_return_pct": 1.09,
+          "sox_return_pct": 4.24,
+          "sp500_return_pct": 0.28,
+          "tsm_adr_return_pct": 2.07,
+          "nvda_return_pct": 1.56,
+          "avgo_return_pct": 8.72,
+          "mu_return_pct": 6.62
+        },
+        "availability_basis": "具時間美股已完成收盤報導，中央社12/14 08:00:35交叉確認SOX/Nasdaq/ADR。最新完成美股為週五，不把週末當新增交易日。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "cna_crosscheck",
+        "url": "https://money.udn.com/money/story/5612/9938195?from=edn_search_tag_result",
+        "published_at": "2026-12-14T08:00:35+08:00",
+        "available_at": "2026-12-14T08:00:35+08:00",
+        "observation": {
+          "previous_cash_close": 36814.39,
+          "sox_close": 9167.84,
+          "sox_return_pct": 4.24,
+          "nasdaq_return_pct": 1.09,
+          "tsm_adr_return_pct": 2.07,
+          "night_last": 37301
+        },
+        "availability_basis": "中央社轉載完整搜尋全文具時戳；直接開啟失敗，不以其投顧看法充當模型輸出。",
+        "access": "search_full_text",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "fx",
+        "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+        "published_at": null,
+        "available_at": "2026-12-11T16:06:00+08:00",
+        "observation": {
+          "date": "2026-12-11",
+          "usd_twd": 33.096,
+          "previous_date": "2026-12-10",
+          "previous_usd_twd": 33.008
+        },
+        "availability_basis": "央行歷史銀行間收盤表；中央社16:06已報同收盤價及貶0.088。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "fx_publication",
+        "url": "https://www.cna.com.tw/news/afe/202612110165.aspx",
+        "published_at": "2026-12-11T16:06:00+08:00",
+        "available_at": "2026-12-11T16:06:00+08:00",
+        "observation": {
+          "usd_twd": 33.096,
+          "change_twd": 0.088
+        },
+        "availability_basis": "具時戳中央社全文。",
+        "access": "search_full_text",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "cash_structure",
+        "url": "https://www.cna.com.tw/news/afe/202612110213.aspx",
+        "published_at": "2026-12-11T17:48:00+08:00",
+        "available_at": "2026-12-11T17:56:00+08:00",
+        "observation": {
+          "date": "2026-12-11",
+          "cash_close": 36814.39,
+          "cash_change_points": -2065.73,
+          "cash_return_pct": -5.31,
+          "foreign_net_selling_twd_100million": 501.88,
+          "foreign_selling_streak_days": 6
+        },
+        "availability_basis": "前日中央社17:48發布/17:56更新；只採截止前已知前日資料，不讀前次prediction/evaluation。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "otc",
+        "url": "https://moneylink.com.tw/realtimenews/NewsContent.aspx?PU=2002&SN=6389017001",
+        "published_at": "2026-12-11T14:04:00+08:00",
+        "available_at": "2026-12-11T14:04:00+08:00",
+        "observation": {
+          "date": "2026-12-11",
+          "close": 290.7,
+          "change_points": -19.57
+        },
+        "availability_basis": "時報轉載TPEx資料具時戳；漲跌家數母體未核實，不轉成固定普通股廣度。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "oil",
+        "url": "https://www.cna.com.tw/news/afe/202612120009.aspx",
+        "published_at": "2026-12-12T06:11:00+08:00",
+        "available_at": "2026-12-12T07:11:00+08:00",
+        "observation": {
+          "us_session_date": "2026-12-11",
+          "wti_contract": "January delivery",
+          "wti_settlement_usd": 77.2,
+          "wti_reported_return_pct": -5.8,
+          "brent_contract": "February delivery",
+          "brent_settlement_usd": 84.77,
+          "brent_return_pct": -6
+        },
+        "availability_basis": "中央社具發布與更新時間，均截止前；WTI採指定1月期貨77.20/-5.8%報導，鉅亨06:30同價及精細-5.75%與四捨五入一致，不混用其他尾盤76.96/-6.04%。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "rates_conflict",
+        "url": "https://www.fxbrokertrust.com/zh-tw/insights/10474",
+        "published_at": "2026-12-12T07:02:00+08:00",
+        "available_at": "2026-12-12T07:02:00+08:00",
+        "observation": {
+          "reported_us10y_tail_yield_pct": 4.8971,
+          "reported_us10y_change_bps": -3.19,
+          "quote_status": "tail_quote_not_verified_official_close"
+        },
+        "availability_basis": "有日期的尾盤利率背景；另一鉅亨12/12表為4.882/-4.6bp，時間口徑不同，無已核實官方收盤對齊，因此us10y_delta_bps保持null。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "events",
+        "url": "https://money.udn.com/money/story/5607/9938166",
+        "published_at": "2026-12-14T07:00:52+08:00",
+        "available_at": "2026-12-14T07:00:52+08:00",
+        "observation": {
+          "calendar_only": [
+            "BOJ Tankan report",
+            "Oracle earnings after US cash session",
+            "Taiwan investor conferences including 瑞軒"
+          ],
+          "etf_ex_dividend": "主動摩根台灣鑫收"
+        },
+        "availability_basis": "只採具時戳盤前行事曆；未取得短觀官方結果，不宣稱數據內容；未來財報及法說實際結果未知。未採未核實峰會細節。",
+        "access": "opened",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      },
+      {
+        "id": "market_structure_event",
+        "url": "https://money.udn.com/money/story/11074/9937702",
+        "published_at": "2026-12-14T00:25:34+08:00",
+        "available_at": "2026-12-14T00:25:34+08:00",
+        "observation": {
+          "event": "new OTC electronic supply-chain momentum index scheduled first closing publication",
+          "index_code": "IX0246"
+        },
+        "availability_basis": "當日00:25:34已公開的市場結構日程，不使用本日收盤指數或推定相關資金流入。",
+        "access": "search_full_text",
+        "retrieval_window_utc": {
+          "start": "2026-12-14T00:51:12Z",
+          "end": "2026-12-14T00:54:08Z"
+        }
+      }
+    ],
+    "features": {
+      "us10y_delta_bps": {
+        "value": null,
+        "reason": "Dated tail quotes conflict in timestamp/basis; official completed-session close change not verified."
+      },
+      "tsmc_weight_proxy": {
+        "value": null,
+        "reason": "No timestamped official index weight verified."
+      },
+      "top10_weight_concentration": {
+        "value": null,
+        "reason": "No timestamped top10 weight universe verified."
+      },
+      "previous_day_breadth_ratio": {
+        "value": null,
+        "reason": "Available counts not reconciled to fixed ordinary-stock universe."
+      },
+      "macro_event_count_high_impact": {
+        "value": null,
+        "reason": "No exhaustive predeclared impact taxonomy/calendar count verified."
+      },
+      "tsmc_event_flag": {
+        "value": null,
+        "reason": "No exhaustive current company-calendar verification; not assumed zero."
+      },
+      "major_company_event_count": {
+        "value": null,
+        "reason": "Partial scheduled events, not exhaustive defined company universe count."
+      },
+      "ex_dividend_weight_points": {
+        "value": null,
+        "reason": "No official weighted price-index point impact verified; named ETF ex-dividend not a cash-index constituent deduction."
+      },
+      "catalyst_age_hours": {
+        "value": null,
+        "reason": "Mixed catalysts; no single predeclared aggregation age executed."
+      },
+      "previous_day_stock_return_pct": {
+        "value": null,
+        "reason": "Stock-level universe aggregation undefined for index target."
+      },
+      "previous_day_relative_volume": {
+        "value": null,
+        "reason": "Comparable stock-level denominator history not available."
+      },
+      "taifex_night_return_pct": {
+        "value": 2.0435520052525025,
+        "source_ids": [
+          "tx_night",
+          "tx_prev"
+        ],
+        "formula": "(same-contract night last / prior regular last -1)*100"
+      },
+      "sox_return_pct": {
+        "value": 4.24,
+        "source_ids": [
+          "us_close",
+          "cna_crosscheck"
+        ]
+      },
+      "nasdaq_return_pct": {
+        "value": 1.09,
+        "source_ids": [
+          "us_close",
+          "cna_crosscheck"
+        ]
+      },
+      "tsmc_adr_return_pct": {
+        "value": 2.07,
+        "source_ids": [
+          "us_close",
+          "cna_crosscheck"
+        ]
+      },
+      "usd_twd_return_pct": {
+        "value": 0.26660203587007825,
+        "source_ids": [
+          "fx",
+          "fx_publication"
+        ],
+        "meaning": "positive=NTD depreciation"
+      },
+      "oil_return_pct": {
+        "value": -5.8,
+        "source_ids": [
+          "oil"
+        ],
+        "instrument": "WTI January futures reported settlement; rounded reported percent"
+      },
+      "previous_day_otc_return_pct": {
+        "value": -6.307409675443969,
+        "source_ids": [
+          "otc"
+        ],
+        "quality": "secondary report quoting TPEx"
+      }
+    },
+    "feature_non_null_count": 7,
+    "feature_total_count": 18,
+    "scenario_design": {
+      "weights": {
+        "bull": 0.3,
+        "base": 0.5,
+        "bear": 0.2
+      },
+      "representative_anchors_bps": {
+        "bull": {
+          "open": 200,
+          "close": 260
+        },
+        "base": {
+          "open": 120,
+          "close": 70
+        },
+        "bear": {
+          "open": 20,
+          "close": -150
+        }
+      },
+      "expected_open_gap_bps": 124,
+      "expected_close_return_bps": 83,
+      "formula": "sum(probability * representative scenario anchor); both weights and anchors are uncalibrated judgement, not backtest-fitted expectations",
+      "reference_cash_previous_close": 36814.39,
+      "price_return_basis": "raw TAIEX level / previous official cash close -1, not total return",
+      "night_basis_warning": "779 is against36522 settlement; last-to-last rise747. Futures night/cash previous ratio is +1.322%, not a guaranteed cash gap or calibrated forecast.",
+      "weekend_alignment": {
+        "latest_us_session": "2026-12-11",
+        "night_end": "2026-12-12T05:00:00+08:00",
+        "exchange_trading_date": "2026-12-14",
+        "night_staleness_hours_at_cutoff": 51.833333333333336,
+        "meaning": "Weekends are not new US/TX completed sessions; no claim of Monday live futures coverage."
+      },
+      "neutral_band_bps": 10,
+      "breadth_definition": "fixed eligible TWSE ordinary stocks; up_count/(up_count+down_count) vs0.5; exchange ex-right/dividend reference prices; exclude ETFs/warrants/preferred",
+      "path_definition": "gap_fade candidate: positive opening gap, close below open but above previous close; full intraday timestamped bars needed to establish path order",
+      "confidence": "low; seven numeric configured features verified, structure/rates incomplete",
+      "not_trading_order_or_position_advice": true
+    }
+  },
+  "market_evidence": {
+    "official_ohlc_row": [
+      "115/12/14",
+      "37,321.96",
+      "37,811.58",
+      "36,908.37",
+      "37,028.17"
+    ],
+    "ohlc_matches_full_intraday": true,
+    "close_matches_mi_index": true,
+    "previous_close_matches_090000_baseline_and_manifest": true,
+    "intraday": {
+      "interval_seconds": 5,
+      "baseline": [
+        "09:00:00",
+        36814.39
+      ],
+      "baseline_is_not_open": true,
+      "regular_grid": "09:00:05..13:30:00 inclusive",
+      "regular_rows": 3240,
+      "grid_complete": true,
+      "high_times": [
+        "09:04:55"
+      ],
+      "low_times": [
+        "13:23:40"
+      ],
+      "all_completed_5minute_closes": [
+        [
+          "09:05:00",
+          37768.28
+        ],
+        [
+          "09:10:00",
+          37590.98
+        ],
+        [
+          "09:15:00",
+          37598.96
+        ],
+        [
+          "09:20:00",
+          37624.75
+        ],
+        [
+          "09:25:00",
+          37657.88
+        ],
+        [
+          "09:30:00",
+          37647.16
+        ],
+        [
+          "09:35:00",
+          37587.44
+        ],
+        [
+          "09:40:00",
+          37549.89
+        ],
+        [
+          "09:45:00",
+          37359.48
+        ],
+        [
+          "09:50:00",
+          37190.26
+        ],
+        [
+          "09:55:00",
+          37359.25
+        ],
+        [
+          "10:00:00",
+          37127.67
+        ],
+        [
+          "10:05:00",
+          37119.17
+        ],
+        [
+          "10:10:00",
+          37045.55
+        ],
+        [
+          "10:15:00",
+          37060.72
+        ],
+        [
+          "10:20:00",
+          37091.8
+        ],
+        [
+          "10:25:00",
+          37179.54
+        ],
+        [
+          "10:30:00",
+          37134.56
+        ],
+        [
+          "10:35:00",
+          37267.59
+        ],
+        [
+          "10:40:00",
+          37204.89
+        ],
+        [
+          "10:45:00",
+          37095.41
+        ],
+        [
+          "10:50:00",
+          37104.93
+        ],
+        [
+          "10:55:00",
+          37193.18
+        ],
+        [
+          "11:00:00",
+          37025.08
+        ],
+        [
+          "11:05:00",
+          37042.68
+        ],
+        [
+          "11:10:00",
+          37157.85
+        ],
+        [
+          "11:15:00",
+          37134.9
+        ],
+        [
+          "11:20:00",
+          37242.95
+        ],
+        [
+          "11:25:00",
+          37065.17
+        ],
+        [
+          "11:30:00",
+          37053.05
+        ],
+        [
+          "11:35:00",
+          37054.14
+        ],
+        [
+          "11:40:00",
+          37047.73
+        ],
+        [
+          "11:45:00",
+          37126.64
+        ],
+        [
+          "11:50:00",
+          37143.95
+        ],
+        [
+          "11:55:00",
+          37117.05
+        ],
+        [
+          "12:00:00",
+          37118.73
+        ],
+        [
+          "12:05:00",
+          37181.31
+        ],
+        [
+          "12:10:00",
+          37171.34
+        ],
+        [
+          "12:15:00",
+          37136.76
+        ],
+        [
+          "12:20:00",
+          37107.21
+        ],
+        [
+          "12:25:00",
+          36999.21
+        ],
+        [
+          "12:30:00",
+          37136.66
+        ],
+        [
+          "12:35:00",
+          37068.51
+        ],
+        [
+          "12:40:00",
+          37060.62
+        ],
+        [
+          "12:45:00",
+          36958.59
+        ],
+        [
+          "12:50:00",
+          36939.1
+        ],
+        [
+          "12:55:00",
+          37083.38
+        ],
+        [
+          "13:00:00",
+          37096.83
+        ],
+        [
+          "13:05:00",
+          37128.14
+        ],
+        [
+          "13:10:00",
+          37042.79
+        ],
+        [
+          "13:15:00",
+          36991.14
+        ],
+        [
+          "13:20:00",
+          36961.59
+        ],
+        [
+          "13:25:00",
+          36954.25
+        ],
+        [
+          "13:30:00",
+          37028.17
+        ]
+      ],
+      "first30": [
+        [
+          "09:05:00",
+          37768.28
+        ],
+        [
+          "09:10:00",
+          37590.98
+        ],
+        [
+          "09:15:00",
+          37598.96
+        ],
+        [
+          "09:20:00",
+          37624.75
+        ],
+        [
+          "09:25:00",
+          37657.88
+        ],
+        [
+          "09:30:00",
+          37647.16
+        ]
+      ]
+    },
+    "stock_breadth_proxy": {
+      "up": 354,
+      "down": 656,
+      "flat": 70,
+      "raw": {
+        "title": "漲跌證券數合計",
+        "fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "data": [
+          [
+            "上漲(漲停)",
+            "4,246(24)",
+            "354(11)"
+          ],
+          [
+            "下跌(跌停)",
+            "4,585(227)",
+            "656(2)"
+          ],
+          [
+            "持平",
+            "715",
+            "70"
+          ],
+          [
+            "未成交",
+            "29,823",
+            "5"
+          ],
+          [
+            "無比價",
+            "3,327",
+            "1"
+          ]
+        ],
+        "notes": [
+          "\"漲跌價差\"為當日收盤價與前一日收盤價比較。",
+          "\"無比價\"含前一日無收盤價、當日除權、除息、新上市、恢復交易者。",
+          "不加計外幣交易證券交易金額。"
+        ]
+      },
+      "ratio": 0.3504950495049505
+    },
+    "exact_ordinary_breadth": {
+      "up": null,
+      "down": null,
+      "ratio": null,
+      "reason": "Fixed membership/exdivref alignment not verified; preferred/other class treatment and1noncomparable/5untraded require mapping. Do not substitute allsecurity or stockcolumn counts."
+    },
+    "selected_official_stock_rows": [
+      [
+        "1303",
+        "南亞",
+        "84,802,398",
+        "79,172",
+        "18,096,091,483",
+        "228.50",
+        "233.00",
+        "200.50",
+        "201.50",
+        "<p style= color:green>-</p>",
+        "21.00",
+        "201.00",
+        "347",
+        "201.50",
+        "346",
+        "18.85"
+      ],
+      [
+        "2308",
+        "台達電",
+        "13,035,972",
+        "41,572",
+        "12,513,284,850",
+        "979.00",
+        "999.00",
+        "931.00",
+        "940.00",
+        "<p style= color:green>-</p>",
+        "15.00",
+        "940.00",
+        "92",
+        "941.00",
+        "4",
+        "28.23"
+      ],
+      [
+        "2317",
+        "鴻海",
+        "23,207,060",
+        "18,294",
+        "4,844,304,786",
+        "209.00",
+        "211.00",
+        "206.50",
+        "209.00",
+        "<p style= color:red>+</p>",
+        "3.00",
+        "208.50",
+        "238",
+        "209.00",
+        "146",
+        "12.64"
+      ],
+      [
+        "2330",
+        "台積電",
+        "28,001,867",
+        "79,976",
+        "57,467,336,920",
+        "2,045.00",
+        "2,080.00",
+        "2,030.00",
+        "2,050.00",
+        "<p style= color:red>+</p>",
+        "40.00",
+        "2,050.00",
+        "111",
+        "2,055.00",
+        "923",
+        "20.87"
+      ],
+      [
+        "2454",
+        "聯發科",
+        "8,988,111",
+        "51,954",
+        "31,669,483,170",
+        "3,560.00",
+        "3,635.00",
+        "3,450.00",
+        "3,450.00",
+        "<p style= color:green>-</p>",
+        "35.00",
+        "3,450.00",
+        "143",
+        "3,455.00",
+        "1",
+        "55.49"
+      ],
+      [
+        "3711",
+        "日月光投控",
+        "17,194,775",
+        "19,841",
+        "8,739,754,227",
+        "513.00",
+        "520.00",
+        "499.50",
+        "504.00",
+        "<p style= color:red>+</p>",
+        "14.00",
+        "504.00",
+        "49",
+        "505.00",
+        "181",
+        "28.93"
+      ]
+    ],
+    "turnover": {
+      "unit": "TWD",
+      "mi_index_total_1_to_15": 631460084604.0,
+      "fmtqik_same_day_row": [
+        "115/12/14",
+        "8,793,362,316",
+        "631,460,084,604",
+        "3,493,229",
+        "37,028.17",
+        "213.78"
+      ],
+      "fmtqik_fields": [
+        "日期",
+        "成交股數",
+        "成交金額",
+        "成交筆數",
+        "發行量加權股價指數",
+        "漲跌點數"
+      ],
+      "fmtqik_notes": [
+        "當日統計資訊含一般、零股、盤後定價，不含鉅額、拍賣、標購。",
+        "不加計外幣交易證券交易金額。"
+      ],
+      "scope": "Official FMTQIK includes regular/oddlot/afterhours fixedprice, excludes block/auction/tender and foreigncurrency; MI_INDEX1~15 includes ETFs/warrants.",
+      "raw_mi_index_table": {
+        "title": "115年12月14日 大盤統計資訊",
+        "fields": [
+          "成交統計",
+          "成交金額(元)",
+          "成交股數(股)",
+          "成交筆數"
+        ],
+        "data": [
+          [
+            "1.一般股票",
+            "556,117,710,882",
+            "3,258,018,116",
+            "2,492,581"
+          ],
+          [
+            "2.台灣存託憑證",
+            "42,599,914",
+            "8,280,951",
+            "2,498"
+          ],
+          [
+            "3.受益憑證",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "4.ETF",
+            "72,802,796,135",
+            "3,869,739,592",
+            "936,094"
+          ],
+          [
+            "5.受益證券",
+            "2,757,041",
+            "275,047",
+            "132"
+          ],
+          [
+            "6.變更交易股票",
+            "11,141,467",
+            "1,292,828",
+            "581"
+          ],
+          [
+            "7.認購(售)權證",
+            "1,304,295,410",
+            "1,646,396,000",
+            "53,506"
+          ],
+          [
+            "8.轉換公司債",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "9.附認股權特別股",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "10.附認股權公司債",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "11.認股權憑證",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "12.公司債",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "13.ETN",
+            "14,692,970",
+            "256,000",
+            "82"
+          ],
+          [
+            "14.創新板股票",
+            "1,164,090,785",
+            "9,103,782",
+            "7,755"
+          ],
+          [
+            "15.創新板-變更交易方法股票",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "證券合計(1+6+14+15)",
+            "557,292,943,134",
+            "3,268,414,726",
+            "2,500,917"
+          ],
+          [
+            "總計(1~15)",
+            "631,460,084,604",
+            "8,793,362,316",
+            "3,493,229"
+          ]
+        ],
+        "hints": "單位：元、股"
+      },
+      "secondary_conflict": "6153.70/6154億元 and431up/683down reported elsewhere differ. No unverified reconciliation; use agreeing official data."
+    },
+    "heavyweight_contribution_points": null,
+    "heavyweight_caveat": "Individual pricechanges verified, no official index contribution/divisor data; no point attribution invented."
+  },
+  "metrics": {
+    "trading_date": "2026-12-14",
+    "open_direction_realized": "up",
+    "open_direction_hit": 1.0,
+    "close_direction_realized": "up",
+    "close_direction_hit": 1.0,
+    "open_gap_bps_realized": 137.87271770630883,
+    "open_gap_mae_bps": 13.872717706308833,
+    "close_return_bps_realized": 58.06968416426361,
+    "close_return_mae_bps": 24.930315835736387,
+    "mfe_bps": 270.86962462232964,
+    "mae_bps": 25.528061173905048,
+    "scenario_outcome": "bull",
+    "brier_score": 0.25999999999999995
+  },
+  "quantitative_evaluation": {
+    "period": [
+      "2026-12-14",
+      "2026-12-14"
+    ],
+    "sample_count": 1,
+    "diagnostic_only": true,
+    "primary_neutral_threshold_bps": 10,
+    "open_close_hits": 2,
+    "open_close_scored": 2,
+    "open_close_accuracy": 1.0,
+    "exact_breadth_hit": null,
+    "stock_proxy_breadth_hit": 0,
+    "stock_proxy_breadth_direction": "down",
+    "formal_regime_accuracy": null,
+    "candidate_path_matches": true,
+    "signed_errors_pred_minus_actual_bps": {
+      "open": -13.872717706308833,
+      "close": 24.930315835736387
+    },
+    "point_forecasts": {
+      "open": 37270.888436,
+      "close": 37119.949436999996
+    },
+    "absolute_errors_points": {
+      "open": 51.07156399999589,
+      "close": 91.77943699999753
+    },
+    "close_vs_open_bps": -78.71773079441758,
+    "range_bps": 245.34156344842305,
+    "close_location_in_daily_range": 0.13263803545133,
+    "gain_retracement_from_high_fraction": 0.7856175854150179,
+    "scenario_evaluation": {
+      "probabilities": {
+        "bull": 0.3,
+        "base": 0.5,
+        "bear": 0.2
+      },
+      "highest_probability_class": "base",
+      "best_supported_narrative": "base",
+      "repo_terminal_return_outcome": "bull",
+      "repo_rule": "bull if rawclose>+50bp,bear if<-50bp,elsebase",
+      "repo_brier_mean_3": 0.25999999999999995,
+      "repo_brier_sum_3": 0.7799999999999998,
+      "uniform_brier_mean_3": 0.2222222222222222,
+      "improvement_vs_uniform": -0.037777777777777743,
+      "log_loss_nats": 1.2039728043259361,
+      "narrative_scenario_probability_score": null,
+      "calibration_error": null,
+      "caveat": "Terminal +58.07bp labels bull by repo rule although actualpath fits Base narrative. No predeclared exclusive narrative class map; do not call original Base probability wrong or claim one-day calibration.",
+      "anchor_errors_bps": {
+        "bull": {
+          "open": 200,
+          "close": 260,
+          "open_absolute_error_bps": 62.12728229369117,
+          "close_absolute_error_bps": 201.9303158357364
+        },
+        "base": {
+          "open": 120,
+          "close": 70,
+          "open_absolute_error_bps": 17.872717706308833,
+          "close_absolute_error_bps": 11.930315835736387
+        },
+        "bear": {
+          "open": 20,
+          "close": -150,
+          "open_absolute_error_bps": 117.87271770630883,
+          "close_absolute_error_bps": 208.0696841642636
+        }
+      }
+    },
+    "baseline_comparisons": {
+      "always_up": {
+        "open_hit": 1,
+        "close_hit": 1,
+        "V1_accuracy_lift": 0
+      },
+      "previous_day_continuation": {
+        "direction": "down",
+        "open_hit": 0,
+        "close_hit": 0,
+        "basis": "today manifest priorreturn-5.31%"
+      },
+      "taifex_night_sign": {
+        "direction": "up",
+        "open_hit": 1,
+        "close_hit": 1,
+        "V1_accuracy_lift": 0
+      },
+      "weighted_overnight": {
+        "score": null,
+        "reason": "No frozen baseline execution/model weights for thiscohort"
+      },
+      "simple_logistic": {
+        "score": null,
+        "reason": "No frozen fitted modelartifact for thiscohort"
+      }
+    },
+    "neutral_5bp_sensitivity": {
+      "open_direction": "up",
+      "close_direction": "up",
+      "hit_changes": false
+    },
+    "interval_coverage": null,
+    "interval_reason": "Representative anchors are not intervals; no numerical H/L forecasts in snapshot.",
+    "mae_field_warning": "Repo mae_bps=L/P return excursion; distinct from open_gap_mae_bps/close_return_mae_bps regression error."
+  },
+  "claim_evaluations": [
+    {
+      "field": "market_view",
+      "prediction": "【reconstructed / late_generated】2026-12-14為預定交易日；本份僅以台北08:50前已公開來源補建，非當時已存在的正式樣本。半導體及夜盤反彈支持修復，但前日股匯重挫、外資賣超與AI融資疑慮未消，偏向反彈而非已確認反轉。權重與錨點未校準，不是repo已訓練OHLC模型輸出。",
+      "verdict": "correct",
+      "evidence": "Positive gap and close, early rebound then reversal of most intraday gains fit repair-with-fragile-structure view. No confirmed trend reversal claimed.",
+      "error_types": [],
+      "note": null
+    },
+    {
+      "field": "open_hypothesis",
+      "prediction": "相對前收36814.39預期正跳空；三情境代表開盤報酬加權+124bp。TX202612夜盤37301較同月前日日盤last36554上漲747點約2.044%，新聞+779/+2.13%是對settlement36522。夜盤價較現貨前收約+1.322%，不直接照抄期貨漲幅為現貨預測。",
+      "verdict": "partially_correct",
+      "evidence": {
+        "actual_gap_bps": 137.87271770630883,
+        "expected_gap_bps": 124,
+        "absolute_error_bps": 13.872717706308833
+      },
+      "error_types": [
+        "magnitude_underestimate"
+      ],
+      "note": null
+    },
+    {
+      "field": "intraday_hypothesis",
+      "prediction": "主假說gap_fade：高開後反彈賣壓造成部分回吐，收低於開盤但仍高於前收。半導體領漲能否擴散是關鍵。此為未驗證路徑，不能由日OHLC推定先後；不使用今日盤後可見結果來修改。",
+      "verdict": "correct",
+      "evidence": "Full5sec sequence: high09:04:55 before low13:23:40, P<C<O. Early surge preceded later fade; no dailyOHLC-only inference.",
+      "error_types": [],
+      "note": "First30minutes stronger than fade tilt; do not claim immediate one-way selling."
+    },
+    {
+      "field": "close_hypothesis",
+      "prediction": "收盤偏上，代表情境加權報酬+83bp，相對原始加權前收，非含息報酬或保證區間。收復失土不等同恢復前週跌幅；若承接集中少數權值，回吐風險較大。",
+      "verdict": "partially_correct",
+      "evidence": {
+        "actual_return_bps": 58.06968416426361,
+        "expected_return_bps": 83,
+        "absolute_error_bps": 24.930315835736387
+      },
+      "error_types": [
+        "magnitude_overestimate"
+      ],
+      "note": null
+    },
+    {
+      "field": "breadth_hypothesis",
+      "prediction": "固定TWSE普通股上漲家數/(上漲+下跌家數)預期略高於0.5，但信心低。前日OTC約-6.307%與外資連6賣顯示結構脆弱，可能指數反彈強於普通股。按交易所除權息參考價判斷，排除ETF及權證。",
+      "verdict": "unassessable",
+      "evidence": "Exact fixed ordinary-stock universe and exchange reference-price labels not available. Official stock proxy35.05% is below0.5, contradicting upward breadth expectation; do not count as exact target.",
+      "error_types": [
+        "missing_information",
+        "breadth_vs_index_confusion"
+      ],
+      "note": null
+    },
+    {
+      "field": "bull_script",
+      "prediction": "Bull30%：科技反彈擴散、回撤承接，開高後續強；代表開盤+200bp、收盤+260bp。僅情境錨點，非統計區間。",
+      "verdict": "partially_correct",
+      "evidence": "Early advance to+270.87bp from P supported strength, but gains faded to+58.07bp and C<O; sustained continuation did not occur.",
+      "error_types": [
+        "regime_misclassification",
+        "magnitude_overestimate"
+      ],
+      "note": "Alternative scenario realization review;30% probability is not itself a deterministic false claim."
+    },
+    {
+      "field": "base_script",
+      "prediction": "Base50%：半導體利多反映在開盤，解套及週末消息不確定性壓抑追價，高開回吐但守前收；代表開盤+120bp、收盤+70bp。",
+      "verdict": "correct",
+      "evidence": "Positive gap, early high, later retracement, C below O but above P: closest narrative and close anchor+70bp vs actual+58.07bp.",
+      "error_types": [],
+      "note": "Base narrative is compatible with repo terminal-return bull bucket; preserve their distinct definitions."
+    },
+    {
+      "field": "bear_script",
+      "prediction": "Bear20%：反彈未獲資金擴散，外資匯出及成長疑慮再主導，開盤小漲後跌破前收；代表開盤+20bp、收盤-150bp。",
+      "verdict": "partially_correct",
+      "evidence": "Weak diffusion/proxy breadth and late selling observed, but entire index stayed above P; negativeclose/dip below P did not occur.",
+      "error_types": [
+        "wrong_direction"
+      ],
+      "note": "Alternative scenario did not fully realize, not a measured causal probability error."
+    },
+    {
+      "field": "open_direction",
+      "prediction": "up",
+      "verdict": "correct",
+      "evidence": {
+        "actual": "up",
+        "neutral_band_bps": 10,
+        "hit": 1
+      },
+      "error_types": [],
+      "note": null
+    },
+    {
+      "field": "close_direction",
+      "prediction": "up",
+      "verdict": "correct",
+      "evidence": {
+        "actual": "up",
+        "neutral_band_bps": 10,
+        "hit": 1
+      },
+      "error_types": [],
+      "note": null
+    },
+    {
+      "field": "intraday_regime",
+      "prediction": "gap_fade",
+      "verdict": "correct",
+      "evidence": "Declared gap_fade candidate P<C<O and time order confirmed; formal multiclass accuracy null because no locked quantitative regime classifier.",
+      "error_types": [],
+      "note": "Qualitative verdict only."
+    },
+    {
+      "field": "breadth_direction",
+      "prediction": "up",
+      "verdict": "unassessable",
+      "evidence": "Exact ordinary target missing. Separate official stock proxy down, inconsistent with up forecast.",
+      "error_types": [
+        "missing_information",
+        "breadth_vs_index_confusion"
+      ],
+      "note": null
+    },
+    {
+      "field": "expected_open_gap_bps",
+      "prediction": 124.0,
+      "verdict": "partially_correct",
+      "evidence": {
+        "predicted": 124,
+        "actual": 137.87271770630883,
+        "signed_error_pred_minus_actual_bps": -13.872717706308833,
+        "absolute_error_bps": 13.872717706308833
+      },
+      "error_types": [
+        "magnitude_underestimate"
+      ],
+      "note": "Continuous error; no arbitrary correctness tolerance invented."
+    },
+    {
+      "field": "expected_close_return_bps",
+      "prediction": 83.0,
+      "verdict": "partially_correct",
+      "evidence": {
+        "predicted": 83,
+        "actual": 58.06968416426361,
+        "signed_error_pred_minus_actual_bps": 24.930315835736387,
+        "absolute_error_bps": 24.930315835736387
+      },
+      "error_types": [
+        "magnitude_overestimate"
+      ],
+      "note": "Continuous error; no arbitrary correctness tolerance invented."
+    }
+  ],
+  "key_driver_evaluations": [
+    {
+      "index": 1,
+      "prediction": "12/11完成美股SOX+4.24%、Nasdaq+1.09%、TSM ADR+2.07%；博通+8.72%、美光+6.62%為科技反彈背景，不把同源相關訊號當獨立證據重複放大。",
+      "verdict": "correct",
+      "evidence": "Completed12/11US session SOX+4.24/Nasdaq+1.09/ADR+2.07 rechecked in12/12 06:33 report. Supports positiveopening context, not additive causal contributions.",
+      "error_types": [],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 2,
+      "prediction": "週五夜盤37301歸屬週一12/14；完成於12/12 05:00，距截止51小時50分，並非週日或週一新增收盤。",
+      "verdict": "partially_correct",
+      "evidence": "Manifest nightend12/12 05:00 and Monday exchange date retained;51h50m age correctly distinguished from fresh Monday quote. PreopenCNA corroborates37301/+779 vs settlement; samecontractlast36554 held in manifest, not independent TAIFEX recertification.",
+      "error_types": [
+        "missing_information"
+      ],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 3,
+      "prediction": "前日加權36814.39/-5.31%、OTC290.70約-6.307%，外資賣超501.88億元且連6賣，反彈仍受脆弱結構制約。",
+      "verdict": "partially_correct",
+      "evidence": "Prior cash36814.39 verified by official baseline/currentchange. Prior foreign/OTC observations retain manifest provenance; current broadstock weakness consistent with fragility, not proof of exact foreign-sale cause.",
+      "error_types": [],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 4,
+      "prediction": "前日台幣33.096相對33.008貶約0.267%；匯出壓力未因美科技反彈自動消失。",
+      "verdict": "unassessable",
+      "evidence": "Prior FX depreciation observation retained with manifest sources; no verified currentdayflow data to quantify impact.",
+      "error_types": [
+        "missing_information"
+      ],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 5,
+      "prediction": "指定1月WTI期貨報77.20/-5.8%，2月Brent84.77/-6%；可能緩和成本壓力，也可能反映需求疑慮，不單向推論利多。",
+      "verdict": "unassessable",
+      "evidence": "Specified oil contracts/rounded returns retained from manifest. Cannot identify net cost-vs-demand contribution from oneindexday.",
+      "error_types": [
+        "missing_information"
+      ],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 6,
+      "prediction": "美債尾盤報價與其他表口徑不同，最終收盤變動未核實，保留null。",
+      "verdict": "correct",
+      "evidence": "Unresolved finalUS10ychange remainsnull; fresh article secondaryyield does not repair official-close basis.",
+      "error_types": [
+        "missing_information"
+      ],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 7,
+      "prediction": "日銀短觀、甲骨文美股盤後財報及台灣法說僅使用07:00:52既有日程，不宣稱未核實的實際數據/指引。",
+      "verdict": "unassessable",
+      "evidence": "Calendar-only Oracle/BOJ/companyevents retained; no outcomes backfilled, no causal attribution without results/timing.",
+      "error_types": [
+        "missing_information"
+      ],
+      "causal_contribution_points": null
+    },
+    {
+      "index": 8,
+      "prediction": "上櫃新電子供應鏈動能指數今日預定首次發布收盤值，僅市場結構背景，無證據推定相關買盤。",
+      "verdict": "unassessable",
+      "evidence": "New OTCindex scheduled publication is context; no verified flow supports impact claim, consistent with original caveat.",
+      "error_types": [
+        "missing_information"
+      ],
+      "causal_contribution_points": null
+    }
+  ],
+  "invalidation_evaluations": [
+    {
+      "index": 1,
+      "status": "not_triggered",
+      "actual_gap_bps": 137.87271770630883,
+      "prediction": "開盤偏上：正式現貨開盤相對36814.39若低於-10bp則失效；±10bp歸flat，為本legacy cohort預先候選規則非最佳化門檻。"
+    },
+    {
+      "index": 2,
+      "status": "not_triggered",
+      "price_leg": false,
+      "breadth_leg": null,
+      "reason": "No pair of completed5minute closes below P; conjunction false even without09:30ordinarybreadth.",
+      "prediction": "偏多承接：09:00–09:30連續兩根完成5分鐘加權K線收於前收36814.39以下，且09:30固定普通股上漲比率<0.5，視為Bull/Base支撐假說失效。"
+    },
+    {
+      "index": 3,
+      "status": "unassessable",
+      "price_leg": true,
+      "breadth_leg": null,
+      "reason": "09:05/09:10 and subsequent closes above O, so price challenge present.09:30fixedordinary ratio unknown; cannot confirm full jointtrigger or substitute closingproxy. Full-dayfade still holds.",
+      "prediction": "gap_fade早盤傾向：09:30前若連續兩根完成5分鐘線收於現貨開盤價以上，且09:30普通股上漲比率>=0.6，視為回吐假說受到挑戰；完整路徑仍需全日分K。"
+    },
+    {
+      "index": 4,
+      "status": "not_triggered",
+      "actual_close_bps": 58.06968416426361,
+      "close_above_open": false,
+      "prediction": "收盤偏上：正式收盤報酬<-10bp則失效；收盤高於開盤則gap_fade的收低於開盤子命題失效，但不否定收盤偏多。"
+    },
+    {
+      "index": 5,
+      "status": "unassessable",
+      "ordinary_ratio": null,
+      "stock_proxy_ratio": 0.3504950495049505,
+      "reason": "Proxy below0.5 challenges forecast; exact fixedordinary definition not established.",
+      "prediction": "廣度偏上：固定普通股母體收盤上漲比率<0.5則失效；母體資料不足記不可評估，不能用全證券家數替代。"
+    },
+    {
+      "index": 6,
+      "status": "complied",
+      "reason": "New same-day realized/evaluation files only; original prediction, manifest, models, V0 and schedules untouched.",
+      "prediction": "僅供後續獨立評估；候選條件不是交易下單/止損，且不得觸發覆寫本快照或以08:50後資訊重作本日盤前樣本。"
+    }
+  ],
+  "error_analysis": [
+    {
+      "type": "magnitude_underestimate",
+      "finding": "Opening gap underestimated13.8727bp."
+    },
+    {
+      "type": "magnitude_overestimate",
+      "finding": "Closinggain overestimated24.9303bp."
+    },
+    {
+      "type": "breadth_vs_index_confusion",
+      "finding": "Positiveindex didnotimply broadstockstrength; proxybreadthpredictionwrong, exacttargetunassessable."
+    },
+    {
+      "type": "missing_information",
+      "finding": "7/18numericfeatures, fixedordinaryuniverse and09:30breadthmissing; no officialweights/pointattribution."
+    },
+    {
+      "type": "weight_misspecification",
+      "status": "not_established",
+      "finding": "Singlelate day cannot separate probabilityweights, anchors, or omittedfeatures. Repo terminalbucket and narrativeBase disagree structurally."
+    },
+    {
+      "type": "regime_misclassification",
+      "status": "full_day_mainclaim_not_wrong",
+      "finding": "Gapfadeconfirmed; earlystrength challenges immediatefadepriceleg, jointbreadthtriggerunknown."
+    },
+    {
+      "type": "reasoning_error",
+      "status": "possible_diffusion_overestimate",
+      "finding": "Breadthupassumption contradictedby proxy; causalinference and exactordinaryscore remainlimited."
+    },
+    {
+      "type": "source_conflict",
+      "finding": "Secondary closingbreadth/turnover differ fromofficial; officialchosen, discrepancypreserved."
+    },
+    {
+      "type": "late_generation",
+      "finding": "Generated/savedafter08:50 butbefore09:00; excludedfromontimeperformance."
+    }
+  ],
+  "actual_market_drivers": {
+    "verified_preopen_context": "LatestcompletedUS12/11semiconductor rebound +4.24%, Nasdaq+1.09%, TSMADR+2.07% published12/12 06:33; positive openingcontext. Night37301CNAcorroborated, contractbasisretained frommanifest. Weekendnotnewsession.",
+    "realized_transmission": "Official2330C2050/+40 and2317C209/+3 vs2454C3450/-35,2308C940/-15,1303C201.5/-21; unevenstrength. Stockproxy354up/656down and high09:04:55 before late low show limiteddiffusion and profit-taking-compatible fade.",
+    "inference": "Observed price/dispersion facts are consistent with semiconductor-led repair followed by selling. Exact motives/foreignflow/causal weights are not identified by prices alone.",
+    "prohibited_attribution_avoided": "No later news used as morningfeature; no unverified Oracle/BOJ/eventresult attribution, and no Dec7/Dec10-specific numerical example reused."
+  },
+  "model_change_needed": {
+    "process_data_evaluation_contract_improvements": true,
+    "production_logic_or_weight_change_justified": false,
+    "reason": "Documented timeliness/data/label gaps, but one late day does not justify modelparameterchanges."
+  },
+  "proposed_model_changes": [
+    {
+      "proposal": "Enforce cutoff/persistence with trustedcommittime; segregate late reconstruction.",
+      "basis": "08:54 generation/persistence",
+      "change_kind": "process",
+      "implemented": false
+    },
+    {
+      "proposal": "Freeze ordinary-stock universe/reference prices and intraday09:30breadth for target/trigger validation.",
+      "basis": "Exactbreadthmissing, proxyweak despiteindexgain",
+      "change_kind": "data_contract",
+      "implemented": false
+    },
+    {
+      "proposal": "Predeclare narrativeclass mapping separately from terminal-return buckets; do not equate Base narrative with ±50bp close.",
+      "basis": "Basepath fits but repooutcome=bull",
+      "change_kind": "evaluation_contract",
+      "implemented": false
+    },
+    {
+      "proposal": "Test breadth-vs-heavyweight diffusion and terminalgain anchors on chronological validation; do not adjust probabilities from one late day.",
+      "basis": "Closegain overestimate/proxybreadthmiss",
+      "change_kind": "research_only",
+      "gate": "Repeatedpattern orwalkforward improvement",
+      "implemented": false
+    }
+  ],
+  "repo_contract": {
+    "evaluation_path": "reports/evaluations/2026-12-14.json",
+    "dedicated_evaluation_schema_found": false,
+    "dedicated_correction_structure_found": false,
+    "decision": "Use existing evaluationpath; proposals only, no modelcodewrites.",
+    "source_file_provenance": {
+      "AGENTS.md": {
+        "path": "AGENTS.md",
+        "blob_sha": "ee10da2f44adc69268c7f7e66dd8931d95c93628"
+      },
+      "README.md": {
+        "path": "README.md",
+        "blob_sha": "bb8a631f0b5e41ed66e4db08bfc3c89e00c3ac61"
+      },
+      "CODEX_HANDOFF.md": {
+        "path": "CODEX_HANDOFF.md",
+        "blob_sha": "07d703d3b307cd0d0eb358df2ce39142b9b1ae13"
+      },
+      "PROJECT_STATUS.md": {
+        "path": "PROJECT_STATUS.md",
+        "blob_sha": "8ef47c0e2b37a7bdff2a89373dd627d541276991"
+      },
+      "predictions/2026-12-14.json": {
+        "path": "predictions/2026-12-14.json",
+        "blob_sha": "cdd9bbccc41c8ad029de8dd35898e5b38b7fdcbb"
+      },
+      "data/manifests/2026-12-14.json": {
+        "path": "data/manifests/2026-12-14.json",
+        "blob_sha": "3ff24f30de3c41536757ecc7da421d8a5aa1b341"
+      },
+      "config/features.yaml": {
+        "path": "config/features.yaml",
+        "blob_sha": "c9552c952e59cded043ada6eecea8773460988ef"
+      },
+      "config/targets.yaml": {
+        "path": "config/targets.yaml",
+        "blob_sha": "20fcb74502be89841c2dddfb55091160f39d8035"
+      },
+      "schemas/prediction_snapshot.schema.json": {
+        "path": "schemas/prediction_snapshot.schema.json",
+        "blob_sha": "77edf088921c9ae8556d707a7abb5f42c627935c"
+      },
+      "schemas/market_realization.schema.json": {
+        "path": "schemas/market_realization.schema.json",
+        "blob_sha": "914b5718cfdab4c6437c61989db631a0ead0a93f"
+      },
+      "docs/methodology/RESEARCH_DESIGN.md": {
+        "path": "docs/methodology/RESEARCH_DESIGN.md",
+        "blob_sha": "e9a84e2017233ff1506add30acd84ef6a085dde2"
+      },
+      "docs/methodology/KPI_FRAMEWORK.md": {
+        "path": "docs/methodology/KPI_FRAMEWORK.md",
+        "blob_sha": "456953eda9f9f8b57440087cadcaa142e3f322ad"
+      },
+      "docs/methodology/ERROR_TAXONOMY.md": {
+        "path": "docs/methodology/ERROR_TAXONOMY.md",
+        "blob_sha": "cc5236ef26a723ff8112aa36a74e48ec1814f072"
+      },
+      "src/tw_scenario/models.py": {
+        "path": "src/tw_scenario/models.py",
+        "blob_sha": "b512fc39335cba97c7f0cf76ee67e01b74fecbe1"
+      },
+      "src/tw_scenario/snapshot.py": {
+        "path": "src/tw_scenario/snapshot.py",
+        "blob_sha": "9a8f8c57d2da8c7b702420edc9c1ea7bd9f8830b"
+      },
+      "src/tw_scenario/metrics.py": {
+        "path": "src/tw_scenario/metrics.py",
+        "blob_sha": "cd798032b7da4dd7b2757f85367a486dd611e865"
+      }
+    },
+    "metrics_reproduced_with_repo_code": true,
+    "schema_validation": [
+      "prediction_snapshot.schema.json",
+      "market_realization.schema.json"
+    ]
+  },
+  "limitations": [
+    "Late/reconstructed sample; no on-time exanteperformance claim.",
+    "Exact fixedordinarybreadth and09:30joint breadthlegunavailable.",
+    "Qualitativecandidate gapfade verified with intradaydata; no lockedmulticlassclassifier.",
+    "Single-dayreturnbucket Brier isnot originalnarrative calibration.",
+    "No officialcausal indexpointcontributions, frozenTXday/H/Lforecasts orintervals in thissnapshot.",
+    "Calendarreturnedwrongyear rejected usingactualsame-daytradingcrosscheck.",
+    "Somepreopen driverinputs retainmanifest provenance, not all independentlyrefetched.",
+    "No V0consultation/writes, modelchange, schedulechange orhistoricalpredictionreads."
+  ],
+  "integrity_checks": {
+    "prediction_date_matches_target": true,
+    "manifest_date_matches_target": true,
+    "realization_date_matches_target": true,
+    "snapshot_hash_verified": true,
+    "manifest_hash_verified": true,
+    "claim_count": 14,
+    "driver_count": 8,
+    "invalidation_count": 6,
+    "immutable_prediction_preserved": true,
+    "existing_evaluation_absent_on_initial_read": true
+  }
+}
