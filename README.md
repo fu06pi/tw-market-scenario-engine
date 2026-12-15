@@ -28,6 +28,10 @@ TimesFM 3.0 小試驗使用 64 個歷史時間點預測下一個交易日。凍�
 
 ## 盤前到收盤
 
+![TimesFM 3 盤前四價預測、晨報與盤後驗證](docs/presentation/figures/timesfm3-ohlc-flow.svg)
+
+[下載可編輯的 draw.io 流程圖](docs/presentation/figures/timesfm3-ohlc-flow.drawio?raw=1)
+
 | 台北時間 | 系統作業 |
 |---|---|
 | 08:30 前 | 取得先前日盤、已完成的夜盤及符合時間條件的新聞。台指期報酬使用同一月份合約的前一日盤收盤價。 |

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="729" viewBox="24 18 912 729" role="img" aria-labelledby="title desc" xml:lang="zh-Hant">
+<title id="title">TimesFM 3 台股盤前四價預測與盤後驗證</title>
+<desc id="desc">日盤歷史四價與台指期夜盤資料經對齊後，以 64 日視窗進行歷史價格及夜盤殘差預測。兩組四價於 08:40 前保存，搭配新聞產出晨報，盤後再以實際四價比較 MAE 與 RMSE。</desc>
+<rect x="24" y="18" width="912" height="729" fill="#fff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="10" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#657A94"/></marker></defs>
+<g fill="none" stroke="#657A94" stroke-width="2" marker-end="url(#arrow)">
+<path d="M480 206V252"/>
+<path d="M335 100V146"/>
+<path d="M335 312V358"/>
+<path d="M335 418V464"/>
+<path d="M335 524V570"/>
+<path d="M625 100V146"/>
+<path d="M625 312V358"/>
+<path d="M625 418V464"/>
+<path d="M625 524V665"/>
+<path d="M117 524V592Q117 600 125 600H210"/>
+<path d="M842 625V687Q842 695 834 695H750"/>
+</g>
+<g font-family="Arial, 'Noto Sans CJK TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif" font-weight="700" text-anchor="middle">
+<rect x="210" y="40" width="250" height="60" rx="7" fill="#F4F6F9" stroke="#C1CCDA" stroke-width="1.4"/>
+<text x="335" y="77" font-size="20" fill="#23354C">日盤歷史四價</text>
+<rect x="500" y="40" width="250" height="60" rx="7" fill="#F4F6F9" stroke="#C1CCDA" stroke-width="1.4"/>
+<text x="625" y="77" font-size="20" fill="#23354C">台指期夜盤末價與前收</text>
+<rect x="210" y="146" width="540" height="60" rx="7" fill="#F4F6F9" stroke="#C1CCDA" stroke-width="1.4"/>
+<text x="480" y="183" font-size="20" fill="#23354C">對齊 08:30 前的盤前資料</text>
+<rect x="210" y="252" width="540" height="60" rx="7" fill="#E6F0FF" stroke="#719BE2" stroke-width="1.4"/>
+<text x="480" y="289" font-size="20" fill="#134993">TimesFM 3 推論（64 日視窗）</text>
+<rect x="210" y="358" width="250" height="60" rx="7" fill="#E6F0FF" stroke="#719BE2" stroke-width="1.4"/>
+<text x="335" y="395" font-size="20" fill="#134993">A　歷史價格預測</text>
+<rect x="500" y="358" width="250" height="60" rx="7" fill="#E6F0FF" stroke="#719BE2" stroke-width="1.4"/>
+<text x="625" y="395" font-size="20" fill="#134993">B　夜盤殘差預測</text>
+<rect x="210" y="464" width="540" height="60" rx="7" fill="#F4F6F9" stroke="#C1CCDA" stroke-width="1.4"/>
+<text x="480" y="501" font-size="20" fill="#23354C">還原並儲存兩組四價（08:40 前）</text>
+<rect x="46" y="464" width="142" height="60" rx="7" fill="#F4F6F9" stroke="#C1CCDA" stroke-width="1.4"/>
+<text x="117" y="501" font-size="18" fill="#23354C">08:30 前新聞</text>
+<rect x="210" y="570" width="250" height="60" rx="7" fill="#E3F5F2" stroke="#66AC9E" stroke-width="1.4"/>
+<text x="335" y="607" font-size="20" fill="#116856">盤前晨報</text>
+<rect x="500" y="665" width="250" height="60" rx="7" fill="#E3F5F2" stroke="#66AC9E" stroke-width="1.4"/>
+<text x="625" y="702" font-size="20" fill="#116856">MAE／RMSE 比較表</text>
+<rect x="771" y="565" width="142" height="60" rx="7" fill="#F4F6F9" stroke="#C1CCDA" stroke-width="1.4"/>
+<text x="842" y="602" font-size="18" fill="#23354C">盤後實際四價</text>
+</g>
+</svg>
