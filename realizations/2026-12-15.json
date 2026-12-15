@@ -1,0 +1,90 @@
+{
+  "trading_date": "2026-12-15",
+  "previous_close": 37028.17,
+  "open": 36560.97,
+  "high": 36694.53,
+  "low": 35980.87,
+  "close": 36102.06,
+  "turnover": 622553203688.0,
+  "breadth_up": null,
+  "breadth_down": null,
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "evaluated_at": "2026-12-15T15:15:14.493089+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261215",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-15.json",
+    "trading_date": "2026-12-15",
+    "snapshot_hash": "633340f1959c9722e39aba9d1aa35b57c022ded91254b5c4c2e909105410e508",
+    "git_blob_sha": "bc101ddabbf96b92e63cabec47f0b447604671ee",
+    "data_manifest_path": "data/manifests/2026-12-15.json",
+    "data_manifest_git_blob_sha": "557015e0ede252602c4ea4aefeb172a5c98cab17",
+    "data_manifest_hash": "fd73456bffde0121c010d3fce04d4d25d7b61c4cbaa34e7a8d650b7b288a2b92",
+    "generated_at": "2026-12-15T09:05:27+08:00",
+    "data_cutoff_at": "2026-12-15T08:50:00+08:00",
+    "persistence_commit_sha": "6f073e2740d6d12e60a108b2fc8b0ea2bec0f696",
+    "persistence_commit_at": "2026-12-15T09:06:05+08:00",
+    "snapshot_hash_verified": true,
+    "manifest_hash_verified": true
+  },
+  "evaluation_cohort": "legacy_0850_reconstructed_analyst_scenario",
+  "eligible_for_ex_ante_performance": false,
+  "source_manifest": [
+    {
+      "id": "mi_index",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261215&type=ALLBUT0999",
+      "fetched_at": "2026-12-15T07:13:25.225288+00:00",
+      "sha256": "ec182af6da394af1c4efa01fbe4e95a504a46c9d957e07bbbc5e0f20115a9ecb",
+      "stat": "OK",
+      "date": "20261215",
+      "title": null,
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Downloaded after close; fetched_at is not evidence of historical availability."
+    },
+    {
+      "id": "intraday",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261215&response=json",
+      "fetched_at": "2026-12-15T07:13:25.293047+00:00",
+      "sha256": "b2e434172b03a5c67a51a0b54672dc056452b8d09e18a510f67a7dc5f4702464",
+      "stat": "OK",
+      "date": "20261215",
+      "title": "115年12月15日 每5秒指數統計",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Downloaded after close; fetched_at is not evidence of historical availability."
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261215&response=json",
+      "fetched_at": "2026-12-15T07:13:24.916413+00:00",
+      "sha256": "36be1619b7a28bd74cffa7a7edacd7f8ee4a34606d67f15adf550e56ed5fbbbb",
+      "stat": "OK",
+      "date": "20261215",
+      "title": "115年12月 發行量加權股價指數歷史資料",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Downloaded after close; fetched_at is not evidence of historical availability."
+    },
+    {
+      "id": "fmtqik",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261215",
+      "fetched_at": "2026-12-15T07:13:23.972402+00:00",
+      "sha256": "1beafd6b6bb2e78d402635c8830619c38a265fb402e439474efb4f3be1978c49",
+      "stat": "OK",
+      "date": "20261215",
+      "title": "115年12月市場成交資訊",
+      "role": "post_close_validation_only",
+      "available_at": null,
+      "availability_basis": "Downloaded after close; fetched_at is not evidence of historical availability."
+    }
+  ],
+  "breadth_scope": "Exactordinarytargetmissing; up/down null; stockproxy onlyinevaluation.",
+  "turnover_scope": "Includes regular/oddlot/afterhoursfixedprice, excludesblock/auction/tender/foreigncurrency. MI_INDEX1..15 includes ETFs/warrants.",
+  "data_quality": {
+    "officialdatesmatch": true,
+    "full5secgridcomplete": true,
+    "ohlccrossvalidation": true,
+    "exactbreadthmissing": true
+  }
+}
