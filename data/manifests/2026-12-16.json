@@ -1,0 +1,518 @@
+{
+  "manifest_version": "1.0",
+  "trading_date": "2026-12-16",
+  "generated_at": "2026-12-16T09:03:25.000+08:00",
+  "data_cutoff_at": "2026-12-16T08:50:00+08:00",
+  "timezone": "Asia/Taipei",
+  "status": "reconstructed",
+  "reconstructed": true,
+  "late_generated": true,
+  "original_frozen_content_found": false,
+  "eligible_for_on_time_premarket_evaluation": false,
+  "evaluation_cohort": "legacy_0850_reconstructed_analyst_scenario",
+  "repo_contract_reconciliation": "User explicitly requests legacy08:50 scenario schema. Current repo08:30/08:40 OHLC contract unchanged. This is late legacy analyst synthesis, not TX daytime OHLC inference or an on-time model sample.",
+  "model_execution": "Uncalibrated judgement weights/representative scenario anchors, not empirical probabilities or trained TimesFM/Ridge/night-carry output. Current repository trained research acknowledged; no model execution or accuracy claim.",
+  "repo_provenance": [
+    {
+      "path": "README.md",
+      "blob_sha": "eaa33e134bb338645c30114d24a7b50344ded145"
+    },
+    {
+      "path": "AGENTS.md",
+      "blob_sha": "ee10da2f44adc69268c7f7e66dd8931d95c93628"
+    },
+    {
+      "path": "CODEX_HANDOFF.md",
+      "blob_sha": "07d703d3b307cd0d0eb358df2ce39142b9b1ae13"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "blob_sha": "8ef47c0e2b37a7bdff2a89373dd627d541276991"
+    },
+    {
+      "path": "config/features.yaml",
+      "blob_sha": "c9552c952e59cded043ada6eecea8773460988ef"
+    },
+    {
+      "path": "schemas/prediction_snapshot.schema.json",
+      "blob_sha": "77edf088921c9ae8556d707a7abb5f42c627935c"
+    },
+    {
+      "path": "src/tw_scenario/models.py",
+      "blob_sha": "b512fc39335cba97c7f0cf76ee67e01b74fecbe1"
+    },
+    {
+      "path": "src/tw_scenario/snapshot.py",
+      "blob_sha": "9a8f8c57d2da8c7b702420edc9c1ea7bd9f8830b"
+    },
+    {
+      "path": "docs/methodology/RESEARCH_DESIGN.md",
+      "blob_sha": "e9a84e2017233ff1506add30acd84ef6a085dde2"
+    }
+  ],
+  "same_date_check": {
+    "path": "predictions/2026-12-16.json",
+    "exists": false,
+    "raw_error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "local_search": "rg date-specific filename patterns returned exit1, no matches",
+    "scope": "Only same-date requested GitHub snapshot and available local filenames checked; no exhaustive external archive search or prior prediction read."
+  },
+  "sources": [
+    {
+      "id": "calendar",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=91&response=html",
+      "published_at": null,
+      "available_at": "2026-12-15T23:59:59+08:00",
+      "observation": {
+        "year": 115,
+        "date": "2026-12-16",
+        "scheduled_trading_day": true
+      },
+      "availability_basis": "官方115年度休市表已被索引三個月，12月僅列12/25；available_at為保守公開上界，非精確發布時刻。未完整稽核臨時休市。",
+      "access": "official_search_index",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?marketCode=1",
+      "published_at": null,
+      "available_at": "2026-12-16T05:19:44+08:00",
+      "observation": {
+        "exchange_trading_date": "2026-12-16",
+        "session_start": "2026-12-15T15:00:00+08:00",
+        "session_end": "2026-12-16T05:00:00+08:00",
+        "contract": "202612",
+        "last": 35788,
+        "high": 36448,
+        "low": 35730,
+        "change_vs_previous_settlement": -196,
+        "reported_return_pct": -0.54,
+        "volume": 31487
+      },
+      "availability_basis": "官方已完成夜盤；05:19:44經濟日報同價與跌196，07:58/08:05中央社再確認。僅完成夜盤，無今日日盤。",
+      "access": "opened",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "night_publication",
+      "url": "https://money.udn.com/money/story/11112/9942555?from=edn_related_storybottom",
+      "published_at": "2026-12-16T05:19:44+08:00",
+      "available_at": "2026-12-16T05:19:44+08:00",
+      "observation": {
+        "night_last": 35788,
+        "change_vs_reference": -196
+      },
+      "availability_basis": "日期及發布時間明列的收盤報導。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "tx_previous",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel",
+      "published_at": null,
+      "available_at": "2026-12-16T05:19:44+08:00",
+      "observation": {
+        "date": "2026-12-15",
+        "session": "regular",
+        "contract": "202612",
+        "last": 35967,
+        "settlement": 35984
+      },
+      "availability_basis": "官方索引完整前日日盤表；last已由CNA12/15 14:02公開，35984與夜盤35788+196相同。commodity_id=TX直接開啟失敗，改用官方不帶查詢參數的前日表索引。",
+      "access": "official_search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "cash_tx_publication",
+      "url": "https://www.cna.com.tw/news/afe/202612150150.aspx",
+      "published_at": "2026-12-15T14:02:00+08:00",
+      "available_at": "2026-12-15T14:02:00+08:00",
+      "observation": {
+        "cash_date": "2026-12-15",
+        "cash_close": 36102.06,
+        "cash_change_points": -926.11,
+        "tx_last": 35967
+      },
+      "availability_basis": "前日中央社同合約日盤收盤報導；不採不同成交量。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "us_close",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5673953",
+      "published_at": "2026-12-16T06:28:00+08:00",
+      "available_at": "2026-12-16T06:28:00+08:00",
+      "observation": {
+        "us_session_date": "2026-12-15",
+        "tsm_adr_return_pct": -1.79
+      },
+      "availability_basis": "具時間美股收盤報導，和06:13民視、07:22:50經濟日報、08:05中央社交叉驗證。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "us_numbers",
+      "url": "https://money.udn.com/money/story/123398/9942613?from=edn_related_storybottom",
+      "published_at": "2026-12-16T07:22:50+08:00",
+      "available_at": "2026-12-16T07:22:50+08:00",
+      "observation": {
+        "us_session_date": "2026-12-15",
+        "dow_close": 47713.51,
+        "dow_return_pct": -1.62,
+        "sp500_close": 6893.46,
+        "sp500_return_pct": -1.3,
+        "nasdaq_close": 23106.43,
+        "nasdaq_return_pct": -0.87,
+        "sox_close": 8840.19,
+        "sox_return_pct": -0.52,
+        "tsm_adr_close_usd": 317.41,
+        "tsm_adr_return_pct": -1.79
+      },
+      "availability_basis": "具07:22:50時戳全文，06:13:02民視亦報指數相同幅度。不用後續亞洲股價。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "us_crosscheck",
+      "url": "https://finance.ftvnews.com.tw/news/detail/2026C16W0071",
+      "published_at": "2026-12-16T06:13:02+08:00",
+      "available_at": "2026-12-16T06:13:02+08:00",
+      "observation": {
+        "nasdaq_return_pct": -0.87,
+        "sox_return_pct": -0.52,
+        "tsm_adr_return_pct": -1.79
+      },
+      "availability_basis": "發布與更新均06:13:02，完整收盤而非盤中。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "ppi",
+      "url": "https://www.bls.gov/news.release/ppi.htm",
+      "published_at": "2026-12-15T08:30:00-05:00",
+      "available_at": "2026-12-15T21:30:00+08:00",
+      "observation": {
+        "reference_month": "2026-11",
+        "headline_mom_sa_pct": -0.1,
+        "headline_yoy_nsa_pct": 5.7,
+        "less_foods_energy_trade_services_mom_pct": 0.4,
+        "less_foods_energy_trade_services_yoy_pct": 4.9
+      },
+      "availability_basis": "BLS官方聲明明列禁令解除時間與實際數值；0.4%/4.9%此處精確指排除食品、能源及貿易服務，不混稱只扣食品能源，也不把新聞共識差異當官方值。",
+      "access": "opened",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "fx",
+      "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+      "published_at": null,
+      "available_at": "2026-12-15T16:05:00+08:00",
+      "observation": {
+        "date": "2026-12-15",
+        "usd_twd": 33.118,
+        "previous_date": "2026-12-14",
+        "previous_usd_twd": 33.04
+      },
+      "availability_basis": "央行歷史銀行間收盤表，中央社前日16:05已公開同價與貶0.078。",
+      "access": "opened",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "fx_publication",
+      "url": "https://www.cna.com.tw/news/afe/202612150201.aspx",
+      "published_at": "2026-12-15T16:05:00+08:00",
+      "available_at": "2026-12-15T16:05:00+08:00",
+      "observation": {
+        "usd_twd": 33.118,
+        "change_twd": 0.078
+      },
+      "availability_basis": "具時戳中央社全文，另16:13:29轉載同資料。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "otc_official",
+      "url": "https://www.twse.com.tw/zh/?fr=cg11213C0301C0201M02",
+      "published_at": null,
+      "available_at": "2026-12-15T15:14:00+08:00",
+      "observation": {
+        "data_date": "2026-12-15",
+        "otc_close": 280.77,
+        "change_points": -6.21,
+        "reported_return_pct": -2.16
+      },
+      "availability_basis": "官方首頁索引明列115/12/15 13:30的既成收盤，另15:14財訊報導同指數；不採今日即時母體家數。",
+      "access": "official_search_index",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "otc_publication",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0010&SN=2458751002",
+      "published_at": "2026-12-15T15:14:00+08:00",
+      "available_at": "2026-12-15T15:14:00+08:00",
+      "observation": {
+        "otc_close_20261215": 280.77,
+        "otc_close_20261214": 286.98,
+        "foreign_otc_net_buy_twd_100million": 56.1401
+      },
+      "availability_basis": "具時戳引述TPEx資料，兩日指數支援報酬計算。上櫃外資買超不等同上市外資買超。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "oil",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881698-20261216.htm?archive_date=2026-12-16",
+      "published_at": "2026-12-16T05:55:00+08:00",
+      "available_at": "2026-12-16T05:55:00+08:00",
+      "observation": {
+        "us_session_date": "2026-12-15",
+        "wti_contract": "January",
+        "wti_close_usd": 76.08,
+        "wti_return_pct": -1.86,
+        "brent_contract": "February",
+        "brent_close_usd": 83.17,
+        "brent_return_pct": -1.9
+      },
+      "availability_basis": "香港電台具05:55時戳的指定月份收市報告；MoneyDJ06:14:59同收價、WTI報-1.9為四捨五入，不混用現貨。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "settlement_company_calendar",
+      "url": "https://www.cna.com.tw/news/afe/202612160021.aspx",
+      "published_at": "2026-12-16T07:58:00+08:00",
+      "available_at": "2026-12-16T08:05:00+08:00",
+      "observation": {
+        "settlement_date": "2026-12-16",
+        "oracle_previous_us_return_pct": 9.8,
+        "nvda_previous_us_return_pct": -3.56,
+        "tsm_adr_return_pct": -1.79,
+        "foreign_tx_net_short_prior_day": 93429,
+        "upcoming_events": [
+          "Taiwan central bank decision12/17",
+          "Micron earnings US12/17 afterhours"
+        ]
+      },
+      "availability_basis": "中央社07:58發/08:05更新；用當日已知結算日程與前日市場，不採作者未來價位預測。未來央行/美光結果未知。",
+      "access": "opened",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    },
+    {
+      "id": "events",
+      "url": "https://money.udn.com/money/story/5607/9942593",
+      "published_at": "2026-12-16T06:40:39+08:00",
+      "available_at": "2026-12-16T06:40:39+08:00",
+      "observation": {
+        "scheduled_events": [
+          "Taiwan investment and unpaid-leave statistics",
+          "US November retail sales",
+          "Japan November trade balance"
+        ],
+        "investor_conference_examples": [
+          "神隆",
+          "能率",
+          "南良",
+          "鈺齊-KY"
+        ],
+        "ex_dividend_scope": "listed ETFs in reported calendar"
+      },
+      "availability_basis": "僅06:40:39行事曆；未採稍後發布的actual，ETF除息不直接扣加權指數點數。",
+      "access": "search_full_text",
+      "retrieval_window_utc": {
+        "start": "2026-12-16T01:00:05Z",
+        "end": "2026-12-16T01:03:25Z"
+      }
+    }
+  ],
+  "features": {
+    "us10y_delta_bps": {
+      "value": null,
+      "reason": "Search yielded mismatched/non-timestamped yields; official same-basis completed-session daily change not verified."
+    },
+    "tsmc_weight_proxy": {
+      "value": null,
+      "reason": "Timestamped official index weight not verified."
+    },
+    "top10_weight_concentration": {
+      "value": null,
+      "reason": "Timestamped top10 weights not verified."
+    },
+    "previous_day_breadth_ratio": {
+      "value": null,
+      "reason": "Counts not reconciled to fixed eligible TWSE ordinary-stock universe."
+    },
+    "macro_event_count_high_impact": {
+      "value": null,
+      "reason": "Partial calendar; exhaustive predeclared impact taxonomy not verified."
+    },
+    "tsmc_event_flag": {
+      "value": null,
+      "reason": "No exhaustive fresh TSM company calendar; absence not assigned0."
+    },
+    "major_company_event_count": {
+      "value": null,
+      "reason": "Partial news, not exhaustive company-event universe count."
+    },
+    "ex_dividend_weight_points": {
+      "value": null,
+      "reason": "Official weighted constituent ex-dividend point impact unavailable; ETF distributions not a direct TAIEX constituent subtraction."
+    },
+    "catalyst_age_hours": {
+      "value": null,
+      "reason": "Mixed catalysts, no predeclared aggregate-age rule executed."
+    },
+    "previous_day_stock_return_pct": {
+      "value": null,
+      "reason": "Stock aggregation undefined for cash-index target."
+    },
+    "previous_day_relative_volume": {
+      "value": null,
+      "reason": "Comparable stock history/denominator unavailable."
+    },
+    "taifex_night_return_pct": {
+      "value": -0.4976784274473789,
+      "source_ids": [
+        "night",
+        "tx_previous"
+      ],
+      "formula": "(202612 night last / same-contract prior regular last -1)*100"
+    },
+    "sox_return_pct": {
+      "value": -0.52,
+      "source_ids": [
+        "us_numbers",
+        "us_crosscheck"
+      ]
+    },
+    "nasdaq_return_pct": {
+      "value": -0.87,
+      "source_ids": [
+        "us_numbers",
+        "us_crosscheck"
+      ]
+    },
+    "tsmc_adr_return_pct": {
+      "value": -1.79,
+      "source_ids": [
+        "us_numbers",
+        "settlement_company_calendar"
+      ]
+    },
+    "usd_twd_return_pct": {
+      "value": 0.23607748184020227,
+      "source_ids": [
+        "fx",
+        "fx_publication"
+      ],
+      "interpretation": "positive=NTD depreciation"
+    },
+    "oil_return_pct": {
+      "value": -1.86,
+      "source_ids": [
+        "oil"
+      ],
+      "instrument": "WTI January futures reported settlement"
+    },
+    "previous_day_otc_return_pct": {
+      "value": -2.1639138615931586,
+      "source_ids": [
+        "otc_official",
+        "otc_publication"
+      ]
+    }
+  },
+  "feature_non_null_count": 7,
+  "scenario_design": {
+    "weights": {
+      "bull": 0.2,
+      "base": 0.45,
+      "bear": 0.35
+    },
+    "representative_anchors_bps": {
+      "bull": {
+        "open": -20,
+        "close": 130
+      },
+      "base": {
+        "open": -70,
+        "close": -40
+      },
+      "bear": {
+        "open": -130,
+        "close": -230
+      }
+    },
+    "expected_open_gap_bps": -81,
+    "expected_close_return_bps": -72.5,
+    "formula": "sum(weight * representative scenario anchor); both weights and anchors uncalibrated judgement, not fitted conditional expectations",
+    "reference_previous_cash_close": 36102.06,
+    "return_basis": "raw cash TAIEX vs previous official cash close, not total return",
+    "neutral_band_bps": 10,
+    "contract_policy": "Use202612 for latest completed night and prior regular session only; no automatic switch to202701 or future-adjusted series. Today's settlement final value is unknown. No inferred TX daytime OHLC.",
+    "breadth_definition": "fixed eligible TWSE ordinary stocks; advancing/(advancing+declining) vs0.5, exchange ex-right/dividend reference prices; exclude ETFs/warrants/preferred",
+    "path_definition": "range candidate: negative gap followed by alternating rebounds/pullbacks and partial gap repair; timestamped intraday bars needed, dailyOHLC cannot establish sequence",
+    "confidence": "low,7/18 numeric configured features verified; settlement adds path uncertainty",
+    "not_order_or_position_advice": true
+  },
+  "v0": {
+    "consulted": false,
+    "writes_performed": false,
+    "references": [],
+    "spreadsheet_id": "19hnXUjtgDQzZpwEa9-bf4jZNmVupSt8gpq4YFkLXVhQ"
+  },
+  "limitations": [
+    "All retrieval after09:00; historical availability uses published timestamps and conservative source-backed upper bounds, not fetched_at.",
+    "No12/16 regular-session cash/TX prices, settlement results or news after08:50 used to create/change this record.",
+    "Only7/18 configured numeric features verified;11null, not zero. Bond daily change, index weights and fixed-universe breadth missing; global-market coverage not exhaustive.",
+    "Prior TX commodity_id=TX direct-open failed; official bare-URL indexed12/15 table used, last crosschecked with datedCNA. Night-derived35984 equals official prior settlement.",
+    "PPI+0.4/+4.9 here is final demand excluding foods, energy AND trade services; do not substitute two-exclusion core definition or unverified consensus surprise.",
+    "Today's ETF ex-dividend list not treated as mechanical TAIEX index deduction; exact constituent weighted points unavailable.",
+    "Separate reconstructed/late-generated cohort, excluded from on-time legacy and OHLC model metrics; no previous-day prediction quantitative results reused.",
+    "SHA proves consistency not timely creation; retain actual GitHub commit time. V0, code, models and schedules unchanged."
+  ]
+}
