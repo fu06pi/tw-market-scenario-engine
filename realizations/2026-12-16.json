@@ -1,0 +1,91 @@
+{
+  "trading_date": "2026-12-16",
+  "previous_close": 36102.06,
+  "open": 35875.92,
+  "high": 36947.41,
+  "low": 34847.88,
+  "close": 36866.52,
+  "turnover": 891508543259,
+  "breadth_up": null,
+  "breadth_down": null,
+  "otc_return_pct": 3.62,
+  "heavyweight_contribution_points": {},
+  "otc_source_id": "cna_close",
+  "model_version": "V1-legacy-analyst-reconstructed-20261216",
+  "evaluated_at": "2026-12-16T15:20:41.000+08:00",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-16.json",
+    "trading_date": "2026-12-16",
+    "snapshot_hash": "3e0fa266de7e5b9711add3e96fa630826d5336c64d86d6fad4ab64913929b924",
+    "git_blob_sha": "e5685ad0f53860a5840a9cf8b67e06a7886a1d01",
+    "data_manifest_path": "data/manifests/2026-12-16.json",
+    "data_manifest_git_blob_sha": "d53118f7e20467d7393f6f526fdaaeabdf2b7516",
+    "data_manifest_hash": "07ec05f3a9075cb248fc1fb5b4dc63ef47c8c5a487a5e96030b7f39dbdd1564a",
+    "generated_at": "2026-12-16T09:03:25+08:00",
+    "data_cutoff_at": "2026-12-16T08:50:00+08:00",
+    "persistence_commit_sha": "e1291634054154932f8b6cb7c4fa44d3f4ee30fa",
+    "persistence_commit_at": "2026-12-16T09:03:54+08:00",
+    "snapshot_hash_verified": true,
+    "manifest_hash_verified": true
+  },
+  "evaluation_cohort": "legacy_0850_reconstructed_analyst_scenario",
+  "eligible_for_ex_ante_performance": false,
+  "source_manifest": [
+    {
+      "id": "daily",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261216&type=ALLBUT0999",
+      "fetched_at": "2026-12-16T07:18:42.490544+00:00",
+      "sha256": "1da13db2d3b5f71318a972088a308d853abbf97b70aabea86f7a429784fec619",
+      "date": "20261216",
+      "title": null,
+      "stat": "OK",
+      "role": "post_close_validation"
+    },
+    {
+      "id": "tape",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261216&response=json",
+      "fetched_at": "2026-12-16T07:18:42.656662+00:00",
+      "sha256": "cddbe50ad85c8a63b0daed964c2c381b94d212e189bff1dfbd38debd4aa86320",
+      "date": "20261216",
+      "title": "115年12月16日 每5秒指數統計",
+      "stat": "OK",
+      "role": "post_close_validation"
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261216&response=json",
+      "fetched_at": "2026-12-16T07:18:41.361937+00:00",
+      "sha256": "ff5015cbbe08885270faafa79bf9253450e709bd25d881675b3a6d9a5adef4d3",
+      "date": "20261216",
+      "title": "115年12月 發行量加權股價指數歷史資料",
+      "stat": "OK",
+      "role": "post_close_validation"
+    },
+    {
+      "id": "turnover",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261216",
+      "fetched_at": "2026-12-16T07:18:42.860889+00:00",
+      "sha256": "3af3458446984d96e8c482628ca28d372d6791af92f2dc729be80a8ee74850fd",
+      "date": "20261216",
+      "title": "115年12月市場成交資訊",
+      "stat": "OK",
+      "role": "post_close_validation"
+    },
+    {
+      "id": "cna_close",
+      "url": "https://www.cna.com.tw/news/afe/202612160173.aspx",
+      "observation": {
+        "access": "search_index_full_text",
+        "updated_at": "2026-12-16T14:57:00+08:00",
+        "otc_return_pct": 3.62,
+        "turnover_100million": 8646.17,
+        "context": "報導盤中美股期指及日韓股市回升，與電子權值股同步反彈。各市場精確時間先後與結算交易流未核實。"
+      },
+      "published_at": "2026-12-16T14:48:00+08:00",
+      "fetched_at": "2026-12-16T15:20:41.000+08:00",
+      "role": "validation"
+    }
+  ],
+  "turnover_scope": "TWSE 含一般、零股、盤後定價，排除鉅額、拍賣、標購及外幣交易證券。",
+  "breadth_scope": "精確固定普通股母體不足，代理數列保留在 evaluation。"
+}
