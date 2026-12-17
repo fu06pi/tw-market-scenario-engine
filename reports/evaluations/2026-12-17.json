@@ -1,0 +1,1290 @@
+{
+  "evaluation_version": "legacy-daily-close-diagnostic-v1",
+  "trading_date": "2026-12-17",
+  "target_date": "2026-12-17",
+  "timezone": "Asia/Taipei",
+  "evaluated_at": "2026-12-17T15:13:32.000+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261217",
+  "feature_version": "1.0-partial-verified-asof",
+  "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+  "status": "completed_late_reconstruction_diagnostic_only",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-17.json",
+    "trading_date": "2026-12-17",
+    "snapshot_hash": "a355de6316bd9c63ab63bc161572b9a13dae0000c4de89fc673e02d2ffc9c437",
+    "git_blob_sha": "fecabd8272bc843bed296779d5ffe78e18d420eb",
+    "data_manifest_path": "data/manifests/2026-12-17.json",
+    "data_manifest_hash": "16da93e94c89775261059379e43c7be3307418d6a0f807bc871bfaff91b249dd",
+    "data_manifest_git_blob_sha": "38bd94dbf2f2ab258541f4871409709d12ecfbd2",
+    "generated_at": "2026-12-17T08:55:18+08:00",
+    "data_cutoff_at": "2026-12-17T08:50:00+08:00",
+    "persistence_commit_sha": "e7e1c6508c320b80d632ca62f5b9c625a23db539",
+    "persistence_commit_at": "2026-12-17T08:55:31+08:00"
+  },
+  "cohort": {
+    "name": "legacy_0850_reconstructed_analyst_scenario",
+    "reconstructed": true,
+    "late_generated": true,
+    "eligible_for_on_time_premarket_evaluation": false,
+    "eligible_for_ex_ante_performance": false,
+    "reason": "08:55:18 產出，08:55:31 保存，早於 09:00 現貨開盤，但晚於聲明的 08:50 截點與 repo OHLC 的 08:40 保存時限。manifest 標為重建、遲到樣本。驗證時間和內容完整性，未完整獨立稽核所有盤前資訊可用時間。"
+  },
+  "trading_day_verification": {
+    "is_trading_day": true,
+    "requested_query_year": 115,
+    "returned_roc_year": 116,
+    "returned_year": 2027,
+    "returned_title": "116 年市場開休市日期",
+    "decision": "休市表日期與標題均屬 2027 年，採 2026-12-17 同日官方收盤、成交與 5 秒序列確認交易。"
+  },
+  "realization_path": "realizations/2026-12-17.json",
+  "realization": {
+    "trading_date": "2026-12-17",
+    "previous_close": 36866.52,
+    "open": 37487.85,
+    "high": 38411.45,
+    "low": 37487.85,
+    "close": 38267.23,
+    "turnover": 756672790300,
+    "breadth_up": null,
+    "breadth_down": null,
+    "otc_return_pct": 4.37,
+    "heavyweight_contribution_points": {},
+    "otc_source_id": "cna_close",
+    "evaluated_at": "2026-12-17T15:13:32.000+08:00",
+    "model_version": "V1-legacy-analyst-reconstructed-20261217",
+    "prediction_snapshot": {
+      "path": "predictions/2026-12-17.json",
+      "trading_date": "2026-12-17",
+      "snapshot_hash": "a355de6316bd9c63ab63bc161572b9a13dae0000c4de89fc673e02d2ffc9c437",
+      "git_blob_sha": "fecabd8272bc843bed296779d5ffe78e18d420eb",
+      "data_manifest_path": "data/manifests/2026-12-17.json",
+      "data_manifest_hash": "16da93e94c89775261059379e43c7be3307418d6a0f807bc871bfaff91b249dd",
+      "data_manifest_git_blob_sha": "38bd94dbf2f2ab258541f4871409709d12ecfbd2",
+      "generated_at": "2026-12-17T08:55:18+08:00",
+      "data_cutoff_at": "2026-12-17T08:50:00+08:00",
+      "persistence_commit_sha": "e7e1c6508c320b80d632ca62f5b9c625a23db539",
+      "persistence_commit_at": "2026-12-17T08:55:31+08:00"
+    },
+    "evaluation_cohort": "legacy_0850_reconstructed_analyst_scenario",
+    "eligible_for_ex_ante_performance": false,
+    "source_manifest": [
+      {
+        "id": "daily",
+        "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261217&type=ALLBUT0999",
+        "sha256": "35f4c322eafc610a1662e8c1d3fb4f67ea9d767587c9d86a8ec3ba1d146f0861",
+        "date": "20261217",
+        "title": null,
+        "stat": "OK",
+        "fetched_at": "2026-12-17T07:12:00.701871+00:00",
+        "role": "official_same_date_actual"
+      },
+      {
+        "id": "tape",
+        "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261217&response=json",
+        "sha256": "e4e71c0335a5c93fb1a6acb6365f4a6b815ccc94b91ae03b724093efe57e9e28",
+        "date": "20261217",
+        "title": "115年12月17日 每5秒指數統計",
+        "stat": "OK",
+        "fetched_at": "2026-12-17T07:12:03.085021+00:00",
+        "role": "official_same_date_actual"
+      },
+      {
+        "id": "ohlc",
+        "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261217&response=json",
+        "sha256": "ff3259f08e13ca6f2dac740b359725e4ab41eb9343704a4078eb2f6449b2b235",
+        "date": "20261217",
+        "title": "115年12月 發行量加權股價指數歷史資料",
+        "stat": "OK",
+        "fetched_at": "2026-12-17T07:12:00.988615+00:00",
+        "role": "official_same_date_actual"
+      },
+      {
+        "id": "turnover",
+        "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261217",
+        "sha256": "661817b902c38f7a5d7f69064bf749497f7c549269cd0550e026216c25200fa9",
+        "date": "20261217",
+        "title": "115年12月市場成交資訊",
+        "stat": "OK",
+        "fetched_at": "2026-12-17T07:12:03.084075+00:00",
+        "role": "official_same_date_actual"
+      },
+      {
+        "id": "cna_close",
+        "url": "https://www.cna.com.tw/news/afe/202612170159.aspx",
+        "published_at": "2026-12-17T14:27:00+08:00",
+        "observation": {
+          "updated_at": "2026-12-17T14:40:00+08:00",
+          "otc_return_pct": 4.37,
+          "electronics_return_pct": 4.02,
+          "semiconductor_return_pct": 3.7,
+          "plastics_return_pct": 7.9,
+          "shipping_return_pct": 3.33,
+          "reported_turnover_100million": 7366.66,
+          "decision": "收盤與權值股相符。成交額採 TWSE FMTQIK 與 MI_INDEX 一致值 7,566.727903 億元，保留新聞差異，未核實精確差額構成。"
+        },
+        "fetched_at": "2026-12-17T15:13:32.000+08:00",
+        "access": "search_index",
+        "role": "validation_context"
+      }
+    ],
+    "breadth_scope": "固定上市普通股及適用除權息參考價未完整驗證。股票代理單列於評估。",
+    "turnover_scope": [
+      "當日統計資訊含一般、零股、盤後定價，不含鉅額、拍賣、標購。",
+      "不加計外幣交易證券交易金額。"
+    ]
+  },
+  "source_manifest": [
+    {
+      "id": "daily",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261217&type=ALLBUT0999",
+      "sha256": "35f4c322eafc610a1662e8c1d3fb4f67ea9d767587c9d86a8ec3ba1d146f0861",
+      "date": "20261217",
+      "title": null,
+      "stat": "OK",
+      "fetched_at": "2026-12-17T07:12:00.701871+00:00",
+      "role": "official_same_date_actual"
+    },
+    {
+      "id": "tape",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261217&response=json",
+      "sha256": "e4e71c0335a5c93fb1a6acb6365f4a6b815ccc94b91ae03b724093efe57e9e28",
+      "date": "20261217",
+      "title": "115年12月17日 每5秒指數統計",
+      "stat": "OK",
+      "fetched_at": "2026-12-17T07:12:03.085021+00:00",
+      "role": "official_same_date_actual"
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261217&response=json",
+      "sha256": "ff3259f08e13ca6f2dac740b359725e4ab41eb9343704a4078eb2f6449b2b235",
+      "date": "20261217",
+      "title": "115年12月 發行量加權股價指數歷史資料",
+      "stat": "OK",
+      "fetched_at": "2026-12-17T07:12:00.988615+00:00",
+      "role": "official_same_date_actual"
+    },
+    {
+      "id": "calendar",
+      "url": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?queryYear=115&response=json",
+      "sha256": "5e534be7086049d6cfaa8ea949f32265cc8c58d4745571569d734059c7d038c8",
+      "date": "20270101",
+      "title": "116 年市場開休市日期",
+      "stat": "ok",
+      "fetched_at": "2026-12-17T07:12:02.724394+00:00",
+      "role": "calendar_rejected"
+    },
+    {
+      "id": "turnover",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261217",
+      "sha256": "661817b902c38f7a5d7f69064bf749497f7c549269cd0550e026216c25200fa9",
+      "date": "20261217",
+      "title": "115年12月市場成交資訊",
+      "stat": "OK",
+      "fetched_at": "2026-12-17T07:12:03.084075+00:00",
+      "role": "official_same_date_actual"
+    },
+    {
+      "id": "cna_close",
+      "url": "https://www.cna.com.tw/news/afe/202612170159.aspx",
+      "published_at": "2026-12-17T14:27:00+08:00",
+      "observation": {
+        "updated_at": "2026-12-17T14:40:00+08:00",
+        "otc_return_pct": 4.37,
+        "electronics_return_pct": 4.02,
+        "semiconductor_return_pct": 3.7,
+        "plastics_return_pct": 7.9,
+        "shipping_return_pct": 3.33,
+        "reported_turnover_100million": 7366.66,
+        "decision": "收盤與權值股相符。成交額採 TWSE FMTQIK 與 MI_INDEX 一致值 7,566.727903 億元，保留新聞差異，未核實精確差額構成。"
+      },
+      "fetched_at": "2026-12-17T15:13:32.000+08:00",
+      "access": "search_index",
+      "role": "validation_context"
+    },
+    {
+      "id": "taifex_night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketReport",
+      "published_at": null,
+      "observation": {
+        "exchange_trading_date": "2026-12-17",
+        "contract": "202701",
+        "last": 37849,
+        "night_change_vs_settlement": 935,
+        "volume": 41066
+      },
+      "fetched_at": "2026-12-17T15:13:32.000+08:00",
+      "access": "search_index",
+      "role": "validation_context"
+    },
+    {
+      "id": "us_close",
+      "url": "https://news.cnyes.com/news/id/6695090",
+      "published_at": "2026-12-17T06:02:59+08:00",
+      "observation": {
+        "session_date": "2026-12-16",
+        "sox_return_pct": 5.99,
+        "tsm_adr_return_pct": 5.04,
+        "nasdaq_return_pct": 1.48,
+        "interpretation": "已完成美股正規盤。美光合作消息屬報導背景，不等於美光財報或可量化的單一因果。"
+      },
+      "fetched_at": "2026-12-17T15:13:32.000+08:00",
+      "access": "search_index",
+      "role": "validation_context"
+    },
+    {
+      "id": "premarket",
+      "url": "https://money.udn.com/money/story/5607/9945235?from=udnamp-referralnews_ch1001artbottom",
+      "published_at": "2026-12-17T08:24:36+08:00",
+      "observation": {
+        "context": "盤前已報導科技股反彈、晶片出口訊號及美光合作消息。後續政策結果不回填。"
+      },
+      "fetched_at": "2026-12-17T15:13:32.000+08:00",
+      "access": "search_index",
+      "role": "validation_context"
+    }
+  ],
+  "prediction_source_manifest": {
+    "path": "data/manifests/2026-12-17.json",
+    "hash": "16da93e94c89775261059379e43c7be3307418d6a0f807bc871bfaff91b249dd",
+    "sources": [
+      {
+        "id": "calendar",
+        "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=91&response=html",
+        "published_at": null,
+        "available_at": "2026-12-16T23:59:59+08:00",
+        "observation": {
+          "year": 115,
+          "scheduled_trading_day": true
+        },
+        "availability_basis": "官方歷史索引為115年，12月休市僅列12/25；此前已公開。queryYear=115 另一路徑索引回傳116年，未採；未全面稽核臨時停市。"
+      },
+      {
+        "id": "night",
+        "url": "https://www.taifex.com.tw/cht/3/futDailyMarketReport",
+        "published_at": null,
+        "available_at": "2026-12-17T06:50:53+08:00",
+        "observation": {
+          "exchange_trading_date": "2026-12-17",
+          "contract": "202701",
+          "start": "2026-12-16T15:00:00+08:00",
+          "end": "2026-12-17T05:00:00+08:00",
+          "last": 37849,
+          "high": 37894,
+          "low": 36779,
+          "volume": 41066,
+          "change_vs_previous_settlement": 935
+        },
+        "availability_basis": "期交所依交易歸屬日標示已完成夜盤；民視06:50:53及經濟日報07:23:56已報導終值，無今日日盤輸入。"
+      },
+      {
+        "id": "night_publication",
+        "url": "https://finance.ftvnews.com.tw/news/detail/2026C17W0080",
+        "published_at": "2026-12-17T06:50:53+08:00",
+        "available_at": "2026-12-17T06:50:53+08:00",
+        "observation": {
+          "last": 37849,
+          "delta_vs_previous_settlement": 935
+        },
+        "availability_basis": "具發布及更新時間，夜盤收盤交叉核對。"
+      },
+      {
+        "id": "previous_tx",
+        "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel",
+        "published_at": null,
+        "available_at": "2026-12-17T06:50:53+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "session": "regular",
+          "contract": "202701",
+          "last": 36915,
+          "settlement": 36914
+        },
+        "availability_basis": "官方索引明列12/16一般交易時段同合約最後成交價與結算價；夜盤報導的參考價由37,849減935反證36,914。表列日盤完成在前日；以隔晨報導作保守可用上界，不宣稱是官網精確發布秒。"
+      },
+      {
+        "id": "us_equity",
+        "url": "https://news.cnyes.com/news/id/6695090",
+        "published_at": null,
+        "available_at": "2026-12-17T06:02:59+08:00",
+        "observation": {
+          "session_date": "2026-12-16",
+          "nasdaq_close": 23448.5,
+          "nasdaq_return_pct": 1.48,
+          "sox_close": 9369.93,
+          "sox_return_pct": 5.99,
+          "tsm_adr_return_pct": 5.04,
+          "sp500_close": 6974.08,
+          "sp500_return_pct": 1.17,
+          "dow_close": 47916.42,
+          "dow_return_pct": 0.43,
+          "micron_return_pct": 7.87,
+          "usd_direction": "up",
+          "treasury_price_direction": "down",
+          "apple_micron_deal_reported_usd": 8500000000
+        },
+        "availability_basis": "具06:02發布分鐘的美股完整定盤報導；可用時間填該分鐘上界。公司合作為媒體消息，不當作財報結果。"
+      },
+      {
+        "id": "us_crosscheck",
+        "url": "https://money.udn.com/money/story/123398/9945102?from=edn_newest_index",
+        "published_at": "2026-12-17T07:23:56+08:00",
+        "available_at": "2026-12-17T07:23:56+08:00",
+        "observation": {
+          "session_date": "2026-12-16",
+          "tsm_adr_close_usd": 333.4,
+          "nasdaq_return_pct": 1.48,
+          "sp500_return_pct": 1.17
+        },
+        "availability_basis": "具秒級時戳，僅取12/16美股完成收盤；不採頁上前日台股星期及漲點的文字歧異。"
+      },
+      {
+        "id": "taiwan_cash",
+        "url": "https://www.twse.com.tw/en/exchangeReport/FMTQIK?date=&response=html",
+        "published_at": null,
+        "available_at": "2026-12-16T13:52:59+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "close": 36866.52,
+          "change_points": 764.46,
+          "return_pct": 2.12,
+          "fmtqik_turnover_twd": 895544782252
+        },
+        "availability_basis": "官方交易日列已核對點數；中央社13:46發布、13:52更新確認收盤，報導的成交統計口徑不同，不用於數值特徵。只用12/16列。"
+      },
+      {
+        "id": "prior_structure",
+        "url": "https://www.cna.com.tw/news/afe/202612160173.aspx",
+        "published_at": null,
+        "available_at": "2026-12-16T14:57:59+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "cash_close": 36866.52,
+          "otc_return_pct": 3.62,
+          "prior_cash_intraday_range_points_rounded": 2099
+        },
+        "availability_basis": "12/16 14:48 發布、14:57更新。上櫃指數僅作不同市場風險偏好，不視為上市普通股廣度。"
+      },
+      {
+        "id": "prior_foreign",
+        "url": "https://www.cna.com.tw/news/afe/202612160302.aspx",
+        "published_at": null,
+        "available_at": "2026-12-16T23:59:59+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "foreign_twse_net_buy_twd_100m": 0.56,
+          "foreign_tx_net_short_contracts": 99571,
+          "change_in_short_contracts": 6142
+        },
+        "availability_basis": "前一交易日收盤報導引用交易所；採前日終點為可用上界，不推論總部位代表單一策略。"
+      },
+      {
+        "id": "fx",
+        "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+        "published_at": null,
+        "available_at": "2026-12-16T16:05:59+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "usd_twd_close": 33.098,
+          "usd_twd_previous_close": 33.118
+        },
+        "availability_basis": "央行同口徑；中央社12/16 16:05確認收33.098及新台幣升2分。不用不同時區即期報價。"
+      },
+      {
+        "id": "fx_publication",
+        "url": "https://www.cna.com.tw/news/afe/202612160204.aspx",
+        "published_at": null,
+        "available_at": "2026-12-16T16:05:59+08:00",
+        "observation": {
+          "usd_twd": 33.098,
+          "twd_appreciation_twd": 0.02
+        },
+        "availability_basis": "12/16 16:05發布分鐘上界。"
+      },
+      {
+        "id": "rates",
+        "url": "https://stocknews.ai/zh-tw/tw-premarket/2026-12-17",
+        "published_at": null,
+        "available_at": "2026-12-17T06:00:59+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "us10y_market_yield_pct_approx": 4.894,
+          "us10y_market_change_bps": 5.6
+        },
+        "availability_basis": "06:00台北版列市場殖利率；06:02鉅亨交叉驗證債價走弱。另歷史行情列4.895%及+5.6bp；視為市場報價，不當成 Treasury 官方CMT。"
+      },
+      {
+        "id": "oil",
+        "url": "https://5850web.moneydj.com/z/zf/zufzVIP_E868618C-2882-4DEE-9705-1323362E56A5_E_.djhtm",
+        "published_at": "2026-12-17T06:16:13+08:00",
+        "available_at": "2026-12-17T06:16:13+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "wti_contract": "202701",
+          "wti_usd": 78.34,
+          "wti_change_usd": 2.26,
+          "brent_contract": "202702",
+          "brent_usd": 86.18,
+          "brent_change_usd": 3.01
+        },
+        "availability_basis": "MoneyDJ定盤報導；香港電台05:46、鉅亨05:30及中央社同值。漲幅以同合約價差計算。"
+      },
+      {
+        "id": "tsmc_event",
+        "url": "https://www.cna.com.tw/news/afe/202612160040.aspx",
+        "published_at": null,
+        "available_at": "2026-12-16T09:55:59+08:00",
+        "observation": {
+          "date": "2026-12-16",
+          "event": "德州布拉左斯郡投資規劃，州政府公開說明"
+        },
+        "availability_basis": "12/16 09:37發布、09:55更新；只使用該稿，台積公司12/17官網稿無可核實發布時刻，未納入。"
+      },
+      {
+        "id": "events",
+        "url": "https://money.udn.com/money/story/5607/9945083",
+        "published_at": "2026-12-17T06:39:10+08:00",
+        "available_at": "2026-12-17T06:39:10+08:00",
+        "observation": {
+          "date": "2026-12-17",
+          "scheduled": [
+            "台灣央行理監事會",
+            "英國央行利率決策",
+            "歐洲央行利率決策",
+            "美光財報（美股盤後）"
+          ]
+        },
+        "availability_basis": "同日早間行事曆，僅事件已知、不使用決議或財報實際。除權息名單無官方點數，數值缺漏。"
+      },
+      {
+        "id": "micron_ir",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/",
+        "published_at": null,
+        "available_at": "2026-11-20T23:59:59+08:00",
+        "observation": {
+          "release_calendar_date": "2026-11-19",
+          "call_taipei": "2026-12-18T05:30:00+08:00"
+        },
+        "availability_basis": "11/19官方公告，會議時刻為美國山區12/17 14:30（MST）。可用上界不是公告精確時間。"
+      }
+    ],
+    "feature_values": {
+      "taifex_night_return_pct": 2.530136800758509,
+      "sox_return_pct": 5.99,
+      "nasdaq_return_pct": 1.48,
+      "tsmc_adr_return_pct": 5.04,
+      "usd_twd_return_pct": -0.06039012017634571,
+      "us10y_delta_bps": 5.6,
+      "oil_return_pct": 2.97055730809674,
+      "tsmc_weight_proxy": null,
+      "top10_weight_concentration": null,
+      "previous_day_breadth_ratio": null,
+      "previous_day_otc_return_pct": 3.62,
+      "macro_event_count_high_impact": null,
+      "tsmc_event_flag": 1,
+      "major_company_event_count": null,
+      "ex_dividend_weight_points": null,
+      "catalyst_age_hours": null,
+      "previous_day_stock_return_pct": null,
+      "previous_day_relative_volume": null
+    },
+    "feature_notes": {
+      "missing_not_zero": true,
+      "oil_return_pct": "NYMEX WTI 2027-01 change / preceding same-contract settlement",
+      "us10y_delta_bps": "same-venue market close pair, not Treasury official CMT",
+      "tsmc_event_flag": "prior-day public Texas plan is relevant to D",
+      "breadth": "固定上市普通股，不以全證券或跨市場廣度充數；缺精確前日母體。"
+    },
+    "quantification": {
+      "scenario_probabilities": {
+        "bull": 0.35,
+        "base": 0.5,
+        "bear": 0.15
+      },
+      "scenario_anchors_bps": {
+        "bull": {
+          "open_gap_bps": 250,
+          "close_return_bps": 340
+        },
+        "base": {
+          "open_gap_bps": 190,
+          "close_return_bps": 45
+        },
+        "bear": {
+          "open_gap_bps": 110,
+          "close_return_bps": -110
+        }
+      },
+      "direction_flat_threshold_bps": 5,
+      "close_scenario_definitions": "Bull＞+50 bp；Base −50 至 +50 bp；Bear＜−50 bp",
+      "weighted_mean_method": "機率 × 代表性情境錨點之和；不同於眾數情境。回吐型態是主情境的路徑假說。"
+    },
+    "feature_count": 9,
+    "limitations": [
+      "無已凍結的同日樣本；generated_at為實際補建時間，資料全部經已知公開時間檢查。保守時間上界非原始發布秒。",
+      "未使用今日日盤行情、日後結果或截止後才發布的內容；網頁可更新，僅擷取已被具時間來源支持的指定觀測。",
+      "官方美債CMT不混入市場殖利率；亞洲市場不使用截止後行情；缺精確權重、廣度和除息點數。",
+      "高度相關的科技股、ADR、夜盤不是獨立證據。"
+    ]
+  },
+  "market_evidence": {
+    "intraday": {
+      "interval_seconds": 5,
+      "regular_rows": 3240,
+      "baseline_090000": 36866.52,
+      "high_times": [
+        "13:19:35",
+        "13:19:55"
+      ],
+      "low_times": [
+        "09:00:05"
+      ],
+      "five_minute_closes": [
+        [
+          "09:05:00",
+          37908.81
+        ],
+        [
+          "09:10:00",
+          37999.12
+        ],
+        [
+          "09:15:00",
+          38068.07
+        ],
+        [
+          "09:20:00",
+          37960.32
+        ],
+        [
+          "09:25:00",
+          38037.22
+        ],
+        [
+          "09:30:00",
+          38067.1
+        ],
+        [
+          "09:35:00",
+          38129.63
+        ],
+        [
+          "09:40:00",
+          38125.05
+        ],
+        [
+          "09:45:00",
+          38241.38
+        ],
+        [
+          "09:50:00",
+          38195.24
+        ],
+        [
+          "09:55:00",
+          38263.74
+        ],
+        [
+          "10:00:00",
+          38286.68
+        ],
+        [
+          "10:05:00",
+          38238.75
+        ],
+        [
+          "10:10:00",
+          38191.51
+        ],
+        [
+          "10:15:00",
+          38094.74
+        ],
+        [
+          "10:20:00",
+          38042.57
+        ],
+        [
+          "10:25:00",
+          38040.67
+        ],
+        [
+          "10:30:00",
+          38078.66
+        ],
+        [
+          "10:35:00",
+          38019.2
+        ],
+        [
+          "10:40:00",
+          38154.31
+        ],
+        [
+          "10:45:00",
+          38205.82
+        ],
+        [
+          "10:50:00",
+          38139.17
+        ],
+        [
+          "10:55:00",
+          38090.45
+        ],
+        [
+          "11:00:00",
+          38102.57
+        ],
+        [
+          "11:05:00",
+          38153.15
+        ],
+        [
+          "11:10:00",
+          38127.76
+        ],
+        [
+          "11:15:00",
+          38213.08
+        ],
+        [
+          "11:20:00",
+          38159.28
+        ],
+        [
+          "11:25:00",
+          38110.7
+        ],
+        [
+          "11:30:00",
+          38125.1
+        ],
+        [
+          "11:35:00",
+          38141.53
+        ],
+        [
+          "11:40:00",
+          38167.93
+        ],
+        [
+          "11:45:00",
+          38216.97
+        ],
+        [
+          "11:50:00",
+          38122.86
+        ],
+        [
+          "11:55:00",
+          38124.78
+        ],
+        [
+          "12:00:00",
+          38176.49
+        ],
+        [
+          "12:05:00",
+          38188.98
+        ],
+        [
+          "12:10:00",
+          38231.79
+        ],
+        [
+          "12:15:00",
+          38190.82
+        ],
+        [
+          "12:20:00",
+          38273.28
+        ],
+        [
+          "12:25:00",
+          38269.12
+        ],
+        [
+          "12:30:00",
+          38292.5
+        ],
+        [
+          "12:35:00",
+          38298.26
+        ],
+        [
+          "12:40:00",
+          38328.1
+        ],
+        [
+          "12:45:00",
+          38345.88
+        ],
+        [
+          "12:50:00",
+          38294.58
+        ],
+        [
+          "12:55:00",
+          38281.32
+        ],
+        [
+          "13:00:00",
+          38226.95
+        ],
+        [
+          "13:05:00",
+          38231.08
+        ],
+        [
+          "13:10:00",
+          38312.7
+        ],
+        [
+          "13:15:00",
+          38310.38
+        ],
+        [
+          "13:20:00",
+          38404.43
+        ],
+        [
+          "13:25:00",
+          38366.72
+        ],
+        [
+          "13:30:00",
+          38267.23
+        ]
+      ]
+    },
+    "stock_breadth_proxy": {
+      "up": 841,
+      "down": 189,
+      "flat": 48,
+      "ratio": 0.816504854368932,
+      "raw": {
+        "title": "漲跌證券數合計",
+        "fields": [
+          "類型",
+          "整體市場",
+          "股票"
+        ],
+        "data": [
+          [
+            "上漲(漲停)",
+            "11,597(285)",
+            "841(66)"
+          ],
+          [
+            "下跌(跌停)",
+            "1,452(138)",
+            "189(2)"
+          ],
+          [
+            "持平",
+            "313",
+            "48"
+          ],
+          [
+            "未成交",
+            "25,653",
+            "5"
+          ],
+          [
+            "無比價",
+            "3,865",
+            "4"
+          ]
+        ],
+        "notes": [
+          "\"漲跌價差\"為當日收盤價與前一日收盤價比較。",
+          "\"無比價\"含前一日無收盤價、當日除權、除息、新上市、恢復交易者。",
+          "不加計外幣交易證券交易金額。"
+        ]
+      }
+    },
+    "exact_fixed_ordinary_breadth": null,
+    "turnover_row": [
+      "115/12/17",
+      "10,516,233,326",
+      "756,672,790,300",
+      "3,655,772",
+      "38,267.23",
+      "1,400.71"
+    ],
+    "turnover_notes": [
+      "當日統計資訊含一般、零股、盤後定價，不含鉅額、拍賣、標購。",
+      "不加計外幣交易證券交易金額。"
+    ],
+    "stock_rows": [
+      [
+        "2308",
+        "台達電",
+        "12,741,542",
+        "27,104",
+        "13,002,418,545",
+        "999.00",
+        "1,040.00",
+        "998.00",
+        "1,035.00",
+        "<p style= color:red>+</p>",
+        "64.00"
+      ],
+      [
+        "2317",
+        "鴻海",
+        "25,457,594",
+        "20,497",
+        "5,503,018,337",
+        "215.00",
+        "218.00",
+        "213.50",
+        "216.00",
+        "<p style= color:red>+</p>",
+        "4.00"
+      ],
+      [
+        "2330",
+        "台積電",
+        "32,037,689",
+        "81,067",
+        "66,838,407,655",
+        "2,080.00",
+        "2,105.00",
+        "2,060.00",
+        "2,090.00",
+        "<p style= color:red>+</p>",
+        "70.00"
+      ],
+      [
+        "2344",
+        "華邦電",
+        "120,457,792",
+        "66,090",
+        "12,955,466,359",
+        "107.50",
+        "112.50",
+        "102.50",
+        "112.50",
+        "<p style= color:red>+</p>",
+        "10.00"
+      ],
+      [
+        "2408",
+        "南亞科",
+        "53,617,991",
+        "55,603",
+        "16,849,113,765",
+        "314.00",
+        "322.00",
+        "303.50",
+        "317.50",
+        "<p style= color:red>+</p>",
+        "17.50"
+      ],
+      [
+        "2454",
+        "聯發科",
+        "9,993,774",
+        "44,425",
+        "36,143,677,090",
+        "3,600.00",
+        "3,655.00",
+        "3,570.00",
+        "3,610.00",
+        "<p style= color:red>+</p>",
+        "100.00"
+      ]
+    ],
+    "stock_row_fields": [
+      "code",
+      "name",
+      "shares",
+      "trades",
+      "turnover_twd",
+      "open",
+      "high",
+      "low",
+      "close",
+      "change_sign",
+      "change"
+    ],
+    "heavyweight_contribution_points": null
+  },
+  "metrics": {
+    "trading_date": "2026-12-17",
+    "open_direction_realized": "up",
+    "open_direction_hit": 1,
+    "close_direction_realized": "up",
+    "close_direction_hit": 1,
+    "open_gap_bps_realized": 168.5350285299503,
+    "open_gap_mae_bps": 30.464971470049704,
+    "close_return_bps_realized": 379.940932857239,
+    "close_return_mae_bps": 254.94093285723898,
+    "mfe_bps": 419.0604374917939,
+    "mae_bps": 168.5350285299503,
+    "scenario_outcome": "bull",
+    "brier_score": 0.2316666666666667
+  },
+  "quantitative_evaluation": {
+    "n": 1,
+    "diagnostic_only": true,
+    "flat_threshold_bps": 5,
+    "open_close_hits": 2,
+    "open_close_scored": 2,
+    "exact_breadth_hit": null,
+    "proxy_breadth_hit": 1,
+    "gap_fade_hit": 0,
+    "gap_fade_basis": "原快照的收盤低於開盤條件，未套用額外 regime 分類器",
+    "close_vs_open_bps": 207.90202692339,
+    "signed_error_pred_minus_actual_bps": {
+      "open": 30.464971470049704,
+      "close": -254.94093285723898
+    },
+    "absolute_error_points": {
+      "open": 112.31374800000168,
+      "close": 939.8785000000058
+    },
+    "range_bps": 250.5254089618436,
+    "scenario": {
+      "probabilities": {
+        "bull": 0.35,
+        "base": 0.5,
+        "bear": 0.15
+      },
+      "highest_probability": "base",
+      "realized_return_bucket": "bull",
+      "best_supported_narrative": "bull",
+      "brier_mean_3": 0.2316666666666667,
+      "brier_sum_3": 0.6950000000000001,
+      "uniform_brier_mean_3": 0.2222222222222222,
+      "log_loss_nats": 1.0498221244986778,
+      "calibration": null,
+      "reason": "單一晚建樣本可計損失，無法估計跨日校準。",
+      "anchor_errors_bps": {
+        "bull": {
+          "open_gap_bps": 250,
+          "close_return_bps": 340,
+          "open_abs_error": 81.4649714700497,
+          "close_abs_error": 39.94093285723898
+        },
+        "base": {
+          "open_gap_bps": 190,
+          "close_return_bps": 45,
+          "open_abs_error": 21.464971470049704,
+          "close_abs_error": 334.940932857239
+        },
+        "bear": {
+          "open_gap_bps": 110,
+          "close_return_bps": -110,
+          "open_abs_error": 58.535028529950296,
+          "close_abs_error": 489.940932857239
+        }
+      }
+    },
+    "baselines": {
+      "always_up": [
+        1,
+        1
+      ],
+      "previous_cash_continuation": [
+        1,
+        1
+      ],
+      "same_contract_night_sign": [
+        1,
+        1
+      ],
+      "order": [
+        "open_hit",
+        "close_hit"
+      ],
+      "weighted_overnight": null,
+      "logistic": null,
+      "reason": "此 cohort 無相同資訊集的凍結加權及模型輸出。"
+    }
+  },
+  "claim_evaluations": [
+    {
+      "field": "market_view",
+      "prediction": "補建樣本（reconstructed/late_generated）。科技股帶動風險偏好，明顯高開較有把握；前日急拉、利率及油價同升，使高開後回吐更可能，不把夜盤單一漲幅線性外推到收盤。",
+      "verdict": "partially_correct",
+      "evidence": "科技股盤前偏多及明顯高開成立。開盤後仍續漲，利率油價的抵銷推論未反映在主路徑。",
+      "error_types": [
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "open_hypothesis",
+      "prediction": "台積電與電子權值引領高開，預期相對前收36,866.52上漲。",
+      "verdict": "correct",
+      "evidence": "指數高開 621.33 點，台積電開 2,080 元，較前收漲 60 元，電子權值同向。",
+      "error_types": []
+    },
+    {
+      "field": "intraday_hypothesis",
+      "prediction": "主情境為跳空後回吐（gap_fade）；首段資金買電子，其後追價減弱，強弱分化。",
+      "verdict": "incorrect",
+      "evidence": "全日低點等於開盤，54 個完成五分鐘收盤均高於開盤。雖有拉回，收盤仍較開盤高 779.38 點，主路徑屬跳空續強。",
+      "error_types": [
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "close_hypothesis",
+      "prediction": "整體機率加權收盤仍高於前收，但低於開盤；主情境終局在前收附近小漲、漲幅不超過50bp。較高的預期均值受Bull尾部拉動。",
+      "verdict": "partially_correct",
+      "evidence": "收盤高於前收命中。收盤低於開盤與主情境不超過 +50 bp 均落空，實際 +379.94 bp。",
+      "error_types": [
+        "magnitude_underestimate",
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "breadth_hypothesis",
+      "prediction": "收盤固定上市普通股上漲比率>50%，信心低於開盤方向；不將ETF、權證、特別股或上櫃納入，依交易所除權息參考價。",
+      "verdict": "unassessable",
+      "evidence": "股票欄 841 漲、189 跌、48 平，代理比例 81.65% 支持偏多。固定普通股及參考價未完整配對。",
+      "error_types": [
+        "missing_information"
+      ]
+    },
+    {
+      "field": "bull_script",
+      "prediction": "半導體漲勢擴散至非權值股，收盤高於前收50bp，漲勢較接近高開幅度或再擴張。",
+      "verdict": "correct",
+      "evidence": "收漲超過 +50 bp，漲幅從開盤 +168.54 bp 擴張至 +379.94 bp，股票代理及櫃買支持漲勢擴散。",
+      "error_types": []
+    },
+    {
+      "field": "base_script",
+      "prediction": "高開之後科技權值承接不差、但追價轉弱，缺口大部分回吐，收盤在前收±50bp內，代表值小漲。",
+      "verdict": "incorrect",
+      "evidence": "開高成立，缺口大幅回吐與收盤落在 ±50 bp 皆不成立。",
+      "error_types": [
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "bear_script",
+      "prediction": "高開後買盤未擴散，利率、油價與政策不確定性壓縮追價，大盤回補缺口後收跌超過50bp。",
+      "verdict": "incorrect",
+      "evidence": "開高成立，但最低等於開盤，缺口未回補，且收盤超過 +50 bp。",
+      "error_types": [
+        "wrong_direction",
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "open_direction",
+      "prediction": "up",
+      "verdict": "correct",
+      "evidence": {
+        "actual": "up",
+        "hit": 1
+      },
+      "error_types": []
+    },
+    {
+      "field": "close_direction",
+      "prediction": "up",
+      "verdict": "correct",
+      "evidence": {
+        "actual": "up",
+        "hit": 1
+      },
+      "error_types": []
+    },
+    {
+      "field": "intraday_regime",
+      "prediction": "gap_fade",
+      "verdict": "incorrect",
+      "evidence": "收盤高於開盤，原先明訂的 gap_fade 失效條件成立。觀察路徑為跳空續強，未假設另有凍結的全類別分類器。",
+      "error_types": [
+        "regime_misclassification"
+      ]
+    },
+    {
+      "field": "breadth_direction",
+      "prediction": "up",
+      "verdict": "unassessable",
+      "evidence": {
+        "exact_hit": null,
+        "proxy": "up",
+        "proxy_hit": 1
+      },
+      "error_types": [
+        "missing_information"
+      ]
+    },
+    {
+      "field": "expected_open_gap_bps",
+      "prediction": 199,
+      "verdict": "partially_correct",
+      "evidence": {
+        "actual": 168.5350285299503,
+        "abs_error": 30.464971470049704,
+        "signed_error": 30.464971470049704
+      },
+      "error_types": [
+        "magnitude_overestimate"
+      ]
+    },
+    {
+      "field": "expected_close_return_bps",
+      "prediction": 125,
+      "verdict": "partially_correct",
+      "evidence": {
+        "actual": 379.940932857239,
+        "abs_error": 254.94093285723898,
+        "signed_error": -254.94093285723898
+      },
+      "error_types": [
+        "magnitude_underestimate"
+      ]
+    }
+  ],
+  "key_driver_evaluations": [
+    {
+      "index": 1,
+      "prediction": "TX202701 12/16 15:00–12/17 05:00夜盤收37,849；對前日日盤同合約最後成交36,915上漲934點（約2.53%）；官方+935點對結算36,914。",
+      "verdict": "correct",
+      "evidence": "期交所確認同日交易歸屬 TX202701 夜盤末筆 37,849、較前結算 +935 點。依 manifest 同月前日末筆 36,915 計得 +934 點，兩個分母對應兩種報酬。",
+      "causal_contribution_points": null
+    },
+    {
+      "index": 2,
+      "prediction": "美股12/16正規盤SOX +5.99%、Nasdaq +1.48%、台積電ADR +5.04%至333.40美元；S&P 500 +1.17%、道瓊+0.43%。",
+      "verdict": "correct",
+      "evidence": "完成的美股 12/16 正規盤費半 +5.99%、那指 +1.48%、台積電 ADR +5.04%，與現貨高開及電子領漲一致。共同訊號的獨立貢獻不可識別。",
+      "causal_contribution_points": null
+    },
+    {
+      "index": 3,
+      "prediction": "12/16加權36,866.52（+764.46），櫃買+3.62%，外資上市僅淨買0.56億元、台指期淨空增至99,571口，追價延續仍需廣度確認。",
+      "verdict": "partially_correct",
+      "evidence": "官方 09:00 基準及當日漲點驗證前收。昨日櫃買與法人籌碼保留 manifest 證據，今日股票代理與櫃買顯示擴散，無因果交易流證據。",
+      "causal_contribution_points": null
+    },
+    {
+      "index": 4,
+      "prediction": "USD/TWD 33.098對33.118、新台幣小幅升值；美國10年殖利率市場報價約4.89%（+5.6bp），油價WTI +2.97%及Brent +3.62%，利率與能源構成偏多訊號的抵銷因素。",
+      "verdict": "partially_correct",
+      "evidence": "匯率、指定月份原油、殖利率市場報價保留原始來源。今日漲勢擴大，無法從盤後價格量化這組抵銷因素。",
+      "causal_contribution_points": null
+    },
+    {
+      "index": 5,
+      "prediction": "德州投資消息已於12/16報導；美光合作消息已公開但財報在台灣12/18清晨；12/17央行和歐英利率會議僅納入日程。",
+      "verdict": "partially_correct",
+      "evidence": "德州投資與美光合作為當時公開背景，美光財報以及盤後公布的政策結果皆不能解釋今日開盤。利率會議僅按盤前日程處理。",
+      "causal_contribution_points": null
+    }
+  ],
+  "invalidation_evaluations": [
+    {
+      "index": 1,
+      "prediction": "若官方開盤報酬≤+5bp，開盤偏多假說失效；若官方收盤報酬≤+5bp，收盤偏多假說失效。",
+      "status": "not_triggered",
+      "open_gap_bps": 168.5350285299503,
+      "close_return_bps": 379.940932857239,
+      "threshold_bps": 5
+    },
+    {
+      "index": 2,
+      "prediction": "09:30前若連續兩根已完成5分鐘K線收高於實際開盤價且09:30固定上市普通股上漲比例≥60%，Base回吐假說受挑戰，偏Bull。",
+      "status": "unassessable",
+      "price_leg": true,
+      "breadth_leg": null,
+      "evidence": "09:05、09:10 已連續收高於開盤，缺 09:30 固定母體廣度，聯合條件不可確認。"
+    },
+    {
+      "index": 3,
+      "prediction": "09:30前若連續兩根已完成5分鐘K線收低於前收36,866.52且09:30同母體上漲比率<40%，延續與廣度假說受挑戰，偏Bear。",
+      "status": "not_triggered",
+      "price_leg": false,
+      "breadth_leg": null,
+      "evidence": "09:30 前無任何完整五分鐘線低於前收，聯合條件不成立。"
+    },
+    {
+      "index": 4,
+      "prediction": "若官方收盤不低於實際開盤價，主情境缺口回吐假說失效；若普通股上漲比例≤50%，廣度偏多失效。母體資料缺漏則不評分，不回寫快照。",
+      "status": "partially_triggered",
+      "gap_fade_invalidated": true,
+      "exact_breadth_invalidation": null,
+      "evidence": "收盤高於開盤，缺口回吐假說失效。股票代理上漲比率 81.65%，固定母體條件仍不可評估。"
+    }
+  ],
+  "actual_market_drivers": {
+    "opening": "隔夜美股半導體及 ADR 轉強，同月期指夜盤走揚，與台積電、電子權值高開一致。",
+    "continuation": "台積電收 2,090 元、聯發科 3,610 元、台達電 1,035 元，櫃買漲 4.37%，股票代理廣度偏多。中央社亦報導塑膠、航運上漲，漲勢超出部分權值股。",
+    "causal_limit": "合作與晶片出口消息是已報導背景。未取得可識別單一消息貢獻或個股指數點數的資料。"
+  },
+  "error_analysis": [
+    {
+      "type": "magnitude_overestimate",
+      "finding": "高開幅度高估 30.46 bp。"
+    },
+    {
+      "type": "magnitude_underestimate",
+      "finding": "收盤報酬低估 254.94 bp，且超過 Bull 錨點 39.94 bp。"
+    },
+    {
+      "type": "regime_misclassification",
+      "finding": "把開高後回吐列為主情境，但盤中續強，收盤高於開盤。"
+    },
+    {
+      "type": "reasoning_error",
+      "finding": "預期利率、油價及前日急拉抑制追價，當日沒有觀察到原先預期的整體回吐。"
+    },
+    {
+      "type": "weight_misspecification",
+      "status": "not_identified",
+      "finding": "Base 50% 為最高，Bull 35% 實現，亦有 Bull 錨點偏低，單日不足以識別權重問題。"
+    },
+    {
+      "type": "missing_information",
+      "finding": "欠固定普通股母體及 09:30 參考價廣度，無法執行聯合失效判定。"
+    }
+  ],
+  "proposed_model_changes": [
+    {
+      "proposal": "以可信保存時點判定凍結資格，累積準時前向樣本。"
+    },
+    {
+      "proposal": "保存固定普通股名單、除權息參考價和 09:30 廣度，驗證延續與回吐條件。"
+    },
+    {
+      "proposal": "在後續時序樣本驗證科技股、ADR、同合約夜盤同向時，開盤缺口與日內延續的增益，先辨識權重或價格錨點問題。"
+    }
+  ],
+  "model_change_needed": {
+    "process_and_research": true,
+    "production_weight_change_justified": false
+  },
+  "repo_contract": {
+    "evaluation_path": "reports/evaluations/2026-12-17.json",
+    "dedicated_evaluation_schema_found": false,
+    "correction_structure_found": false,
+    "reproduced_with_repo_metrics": true
+  },
+  "integrity_checks": {
+    "prediction_and_manifest_hash_verified": true,
+    "dates_verified": true,
+    "official_full_5s_grid_verified": true,
+    "source_file_shas": {
+      "README.md": "eaa33e134bb338645c30114d24a7b50344ded145",
+      "AGENTS.md": "ee10da2f44adc69268c7f7e66dd8931d95c93628",
+      "config/features.yaml": "c9552c952e59cded043ada6eecea8773460988ef",
+      "config/targets.yaml": "20fcb74502be89841c2dddfb55091160f39d8035",
+      "schemas/prediction_snapshot.schema.json": "77edf088921c9ae8556d707a7abb5f42c627935c",
+      "schemas/market_realization.schema.json": "914b5718cfdab4c6437c61989db631a0ead0a93f",
+      "docs/methodology/RESEARCH_DESIGN.md": "e9a84e2017233ff1506add30acd84ef6a085dde2",
+      "docs/methodology/KPI_FRAMEWORK.md": "456953eda9f9f8b57440087cadcaa142e3f322ad",
+      "docs/methodology/ERROR_TAXONOMY.md": "cc5236ef26a723ff8112aa36a74e48ec1814f072",
+      "src/tw_scenario/metrics.py": "cd798032b7da4dd7b2757f85367a486dd611e865"
+    }
+  }
+}
