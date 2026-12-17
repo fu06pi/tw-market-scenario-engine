@@ -1,0 +1,47 @@
+{
+  "trading_date": "2026-12-17",
+  "generated_at": "2026-12-17T08:55:18+08:00",
+  "data_cutoff_at": "2026-12-17T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261217",
+  "feature_version": "1.0-partial-verified-asof",
+  "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+  "data_manifest_hash": "16da93e94c89775261059379e43c7be3307418d6a0f807bc871bfaff91b249dd",
+  "scenarios": {
+    "bull": 0.35,
+    "base": 0.5,
+    "bear": 0.15
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "up",
+    "expected_open_gap_bps": 199.0,
+    "expected_close_return_bps": 125.0
+  },
+  "narrative": {
+    "market_view": "補建樣本（reconstructed/late_generated）。科技股帶動風險偏好，明顯高開較有把握；前日急拉、利率及油價同升，使高開後回吐更可能，不把夜盤單一漲幅線性外推到收盤。",
+    "open_hypothesis": "台積電與電子權值引領高開，預期相對前收36,866.52上漲。",
+    "intraday_hypothesis": "主情境為跳空後回吐（gap_fade）；首段資金買電子，其後追價減弱，強弱分化。",
+    "close_hypothesis": "整體機率加權收盤仍高於前收，但低於開盤；主情境終局在前收附近小漲、漲幅不超過50bp。較高的預期均值受Bull尾部拉動。",
+    "breadth_hypothesis": "收盤固定上市普通股上漲比率>50%，信心低於開盤方向；不將ETF、權證、特別股或上櫃納入，依交易所除權息參考價。",
+    "bull_script": "半導體漲勢擴散至非權值股，收盤高於前收50bp，漲勢較接近高開幅度或再擴張。",
+    "base_script": "高開之後科技權值承接不差、但追價轉弱，缺口大部分回吐，收盤在前收±50bp內，代表值小漲。",
+    "bear_script": "高開後買盤未擴散，利率、油價與政策不確定性壓縮追價，大盤回補缺口後收跌超過50bp。"
+  },
+  "key_drivers": [
+    "TX202701 12/16 15:00–12/17 05:00夜盤收37,849；對前日日盤同合約最後成交36,915上漲934點（約2.53%）；官方+935點對結算36,914。",
+    "美股12/16正規盤SOX +5.99%、Nasdaq +1.48%、台積電ADR +5.04%至333.40美元；S&P 500 +1.17%、道瓊+0.43%。",
+    "12/16加權36,866.52（+764.46），櫃買+3.62%，外資上市僅淨買0.56億元、台指期淨空增至99,571口，追價延續仍需廣度確認。",
+    "USD/TWD 33.098對33.118、新台幣小幅升值；美國10年殖利率市場報價約4.89%（+5.6bp），油價WTI +2.97%及Brent +3.62%，利率與能源構成偏多訊號的抵銷因素。",
+    "德州投資消息已於12/16報導；美光合作消息已公開但財報在台灣12/18清晨；12/17央行和歐英利率會議僅納入日程。"
+  ],
+  "invalidation_conditions": [
+    "若官方開盤報酬≤+5bp，開盤偏多假說失效；若官方收盤報酬≤+5bp，收盤偏多假說失效。",
+    "09:30前若連續兩根已完成5分鐘K線收高於實際開盤價且09:30固定上市普通股上漲比例≥60%，Base回吐假說受挑戰，偏Bull。",
+    "09:30前若連續兩根已完成5分鐘K線收低於前收36,866.52且09:30同母體上漲比率<40%，延續與廣度假說受挑戰，偏Bear。",
+    "若官方收盤不低於實際開盤價，主情境缺口回吐假說失效；若普通股上漲比例≤50%，廣度偏多失效。母體資料缺漏則不評分，不回寫快照。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "a355de6316bd9c63ab63bc161572b9a13dae0000c4de89fc673e02d2ffc9c437"
+}
