@@ -1,0 +1,47 @@
+{
+  "trading_date": "2026-12-21",
+  "generated_at": "2026-12-21T08:54:06+08:00",
+  "data_cutoff_at": "2026-12-21T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261221",
+  "feature_version": "1.0-partial-verified-asof",
+  "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+  "data_manifest_hash": "79a915fad7e03f048e3289a485bae78d94ff5891cfae3eb6bd4e0e4dc668b081",
+  "scenarios": {
+    "bull": 0.35,
+    "base": 0.5,
+    "bear": 0.15
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "flat",
+    "expected_open_gap_bps": 131.5,
+    "expected_close_return_bps": 73.5
+  },
+  "narrative": {
+    "market_view": "補建（reconstructed/late_generated）。週末前夜盤與美股大盤支持高開；ADR與記憶體未跟，基準情境為高開後回吐、收盤小漲，預測廣度中性。",
+    "open_hypothesis": "臺股加權相對12/18收盤38,437.38偏高開；同月夜盤+2.10%是方向訊號，不把期貨價格或百分比直接搬成現貨。",
+    "intraday_hypothesis": "預期跳空後回吐，不預設填滿缺口。39,000是接近開盤估值的觀察區，非必到價；需看買盤能否由權值擴及一般股票。",
+    "close_hypothesis": "加權期望值偏漲，但相對開盤回吐。Base收盤代表值+30bp；+73.5bp是三情境加權數字。",
+    "breadth_hypothesis": "固定上市普通股收盤上漲數／（上漲＋下跌）介於45%至55%，不含ETF、權證、特別股，用除權息參考價；上櫃不同市場不充作廣度。",
+    "bull_script": "開高後有效站穩39,000且漲勢擴至非權值股，收漲超過50bp。",
+    "base_script": "夜盤支持開高，ADR及記憶體分歧壓抑追價，漲幅收斂，收盤在前收±50bp內，代表值小漲。",
+    "bear_script": "權值與非權值同步失去承接，開盤缺口回補後轉跌，收盤低於前收50bp以上。"
+  },
+  "key_drivers": [
+    "12/21歸屬TX202701夜盤收39,571、前日日盤末筆38,757，差814點（約+2.10%）；官方+842點以結算38,729為分母。",
+    "12/18美股Nasdaq+1.92%、S&P500+1.46%、道瓊+1.23%，費半僅+0.14%；台積電ADR -0.56%至355.06美元，美光-6.22%。",
+    "台股12/18收38,437.38、+0.44%而上櫃-1.14%；外資上市淨買207.71億元但當日含富時調整，不能直接外推。",
+    "USD/TWD 33.105對33.120，新台幣微升；美10年市場報價約4.98%，WTI1月81.25（-0.32%）、Brent2月90.02（+0.40%）。",
+    "日銀12/18已升至1.5%；中國LPR今日09:00及台灣外銷訂單12/22只列日程，不使用結果。台積電德州廠公告為前期已知背景。"
+  ],
+  "invalidation_conditions": [
+    "官方開盤或收盤相對38,437.38報酬≤+5bp，對應的偏多方向假說失效。",
+    "09:30前連續兩根完成的5分鐘線收於39,000以上且高於實際開盤價，且09:30固定上市普通股上漲比例≥60%，主情境回吐受挑戰、偏向Bull。",
+    "09:30前連續兩根完成的5分鐘線低於38,437.38，且09:30同母體上漲比例<40%，偏多延續受挑戰、偏向Bear。",
+    "若官方收盤不低於實際開盤，收盤回吐子命題失效；固定母體收盤比例不在45%–55%，廣度中性失效。這些只供覆盤，不修改原快照。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "03ea6c9a874b960400363df209df2c1e1d620adb0abaa11be13d777fb1e8ebc0"
+}
