@@ -1,0 +1,364 @@
+{
+  "manifest_version": "1.0",
+  "trading_date": "2026-12-21",
+  "data_cutoff_at": "2026-12-21T08:50:00+08:00",
+  "timezone": "Asia/Taipei",
+  "status": "reconstructed",
+  "reconstructed": true,
+  "late_generated": true,
+  "original_frozen_content_found": false,
+  "eligible_for_on_time_premarket_evaluation": false,
+  "evaluation_cohort": "legacy_0850_reconstructed_analyst_scenario",
+  "repo_contract_reconciliation": "只執行明示舊版08:50情境快照；現行08:30/08:40 OHLC契約及原評估不變。",
+  "model_execution": "未校準情境機率與代表錨點，不是已訓練TimesFM、Ridge、TEJ模型推論。",
+  "repo_provenance": [
+    {
+      "path": "README.md",
+      "blob_sha": "eaa33e134bb338645c30114d24a7b50344ded145"
+    },
+    {
+      "path": "AGENTS.md",
+      "blob_sha": "ee10da2f44adc69268c7f7e66dd8931d95c93628"
+    },
+    {
+      "path": "CODEX_HANDOFF.md",
+      "blob_sha": "07d703d3b307cd0d0eb358df2ce39142b9b1ae13"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "blob_sha": "8ef47c0e2b37a7bdff2a89373dd627d541276991"
+    },
+    {
+      "path": "config/features.yaml",
+      "blob_sha": "c9552c952e59cded043ada6eecea8773460988ef"
+    },
+    {
+      "path": "config/targets.yaml",
+      "blob_sha": "20fcb74502be89841c2dddfb55091160f39d8035"
+    },
+    {
+      "path": "schemas/prediction_snapshot.schema.json",
+      "blob_sha": "77edf088921c9ae8556d707a7abb5f42c627935c"
+    },
+    {
+      "path": "src/tw_scenario/models.py",
+      "blob_sha": "b512fc39335cba97c7f0cf76ee67e01b74fecbe1"
+    },
+    {
+      "path": "src/tw_scenario/snapshot.py",
+      "blob_sha": "9a8f8c57d2da8c7b702420edc9c1ea7bd9f8830b"
+    },
+    {
+      "path": "docs/methodology/RESEARCH_DESIGN.md",
+      "blob_sha": "e9a84e2017233ff1506add30acd84ef6a085dde2"
+    }
+  ],
+  "same_date_check": {
+    "path": "predictions/2026-12-21.json",
+    "exists": false,
+    "raw_error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "local_search": "工作區同日檔名未找到",
+    "scope": "同日GitHub快照、manifest與工作區同日檔名。"
+  },
+  "sources": [
+    {
+      "id": "calendar",
+      "url": "https://accessibility.twse.com.tw/zh/trading/holiday.html",
+      "published_at": null,
+      "available_at": "2026-12-18T23:59:59+08:00",
+      "observation": {
+        "calendar_roc_year": 115,
+        "scheduled_trading_day": true,
+        "december_holiday": "2026-12-25"
+      },
+      "availability_basis": "年度官方日曆既有公開；12/21星期一未列休市，12/11證交所公告確認12/25。歷史開休市表須核對115年，不用預設116年。"
+    },
+    {
+      "id": "night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketReport",
+      "published_at": null,
+      "available_at": "2026-12-19T05:18:25+08:00",
+      "observation": {
+        "exchange_trading_date": "2026-12-21",
+        "contract": "202701",
+        "start": "2026-12-18T15:00:00+08:00",
+        "end": "2026-12-19T05:00:00+08:00",
+        "open": 38670,
+        "high": 39766,
+        "low": 38651,
+        "last": 39571,
+        "delta_vs_settlement": 842,
+        "volume": 35406
+      },
+      "availability_basis": "期交所標示12/21歸屬；周末前夜盤實際是12/18下午至12/19凌晨，不是周日晚。經濟日報05:18:25交叉證明夜盤已可取得。"
+    },
+    {
+      "id": "night_time",
+      "url": "https://money.udn.com/money/story/11112/9949695",
+      "published_at": "2026-12-19T05:18:25+08:00",
+      "available_at": "2026-12-19T05:18:25+08:00",
+      "observation": {
+        "last": 39571,
+        "delta_vs_settlement": 842
+      },
+      "availability_basis": "具日期秒級發布時間的已完成行情。"
+    },
+    {
+      "id": "tx_previous",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?commodity_id=TX",
+      "published_at": null,
+      "available_at": "2026-12-18T14:21:50+08:00",
+      "observation": {
+        "trading_date": "2026-12-18",
+        "contract": "202701",
+        "last": 38757,
+        "settlement": 38729
+      },
+      "availability_basis": "同月合約上個普通交易時段末筆與結算；經濟日報12/18 14:21:50同價證明末筆已可取得；結算由39,571−842獨立交叉確認。"
+    },
+    {
+      "id": "tx_previous_time",
+      "url": "https://money.udn.com/money/story/11112/9948529?from=udnamp-referralnews_ch1001artbottom",
+      "published_at": "2026-12-18T14:21:50+08:00",
+      "available_at": "2026-12-18T14:21:50+08:00",
+      "observation": {
+        "last": 38757
+      },
+      "availability_basis": "具日期時間的1月期指前日日盤報導。"
+    },
+    {
+      "id": "us_cash",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677464",
+      "published_at": "2026-12-19T05:43:00+08:00",
+      "available_at": "2026-12-19T05:43:59+08:00",
+      "observation": {
+        "session_date": "2026-12-18",
+        "nasdaq_close": 24888.18,
+        "nasdaq_return_pct": 1.92,
+        "sox_return_pct": 0.14,
+        "tsm_adr_close_usd": 355.06,
+        "tsm_adr_return_pct": -0.56,
+        "sp500_return_pct": 1.46,
+        "dow_return_pct": 1.23
+      },
+      "availability_basis": "台灣12/19 05:43已完成正規盤；民視06:33交叉核對，不用周一美股期指後來行情。"
+    },
+    {
+      "id": "micron_market",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C19W0068",
+      "published_at": "2026-12-19T06:33:00+08:00",
+      "available_at": "2026-12-19T06:33:59+08:00",
+      "observation": {
+        "session_date": "2026-12-18",
+        "micron_return_pct": -6.22
+      },
+      "availability_basis": "12/19 06:33已完成正規盤，不把12/17盤後同一事件再算一次，僅記本日新一輪定價。"
+    },
+    {
+      "id": "cash",
+      "url": "https://www.twse.com.tw/en/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
+      "published_at": null,
+      "available_at": "2026-12-18T14:00:59+08:00",
+      "observation": {
+        "trading_date": "2026-12-18",
+        "taiex_close": 38437.38,
+        "taiex_change_points": 170.15,
+        "taiex_return_pct": 0.44
+      },
+      "availability_basis": "TWSE官方日期列；中央社14:00發布同數，確立事前可用。"
+    },
+    {
+      "id": "structure",
+      "url": "https://www.cna.com.tw/news/afe/202612180162.aspx",
+      "published_at": "2026-12-18T14:41:00+08:00",
+      "available_at": "2026-12-18T14:47:59+08:00",
+      "observation": {
+        "trading_date": "2026-12-18",
+        "otc_return_pct": -1.14,
+        "taiex_intraday_high_above_39000": true,
+        "ftse_rebalance_at_close": true
+      },
+      "availability_basis": "12/18 14:41發布、14:47更新；上櫃非上市廣度；富時調整放大部分成交，不用成交金額直接當自然買盤。"
+    },
+    {
+      "id": "flows",
+      "url": "https://www.cna.com.tw/news/afe/202612180173.aspx",
+      "published_at": "2026-12-18T15:10:00+08:00",
+      "available_at": "2026-12-18T15:10:59+08:00",
+      "observation": {
+        "trading_date": "2026-12-18",
+        "listed_foreign_net_buy_twd_100m": 207.71
+      },
+      "availability_basis": "中央社15:10引證交所；只作前日背景，不推定今日資金流。"
+    },
+    {
+      "id": "fx",
+      "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+      "published_at": null,
+      "available_at": "2026-12-18T17:37:59+08:00",
+      "observation": {
+        "date": "2026-12-18",
+        "usd_twd_close": 33.105,
+        "usd_twd_previous_close": 33.12
+      },
+      "availability_basis": "央行同口徑銀行間收盤；中央社17:37證明33.105與升值1.5分。"
+    },
+    {
+      "id": "fx_time",
+      "url": "https://www.cna.com.tw/news/afe/202612180253.aspx",
+      "published_at": "2026-12-18T17:37:00+08:00",
+      "available_at": "2026-12-18T21:50:59+08:00",
+      "observation": {
+        "usd_twd_close": 33.105
+      },
+      "availability_basis": "12/18 17:37發布、21:50更新；不用當日盤中數字。"
+    },
+    {
+      "id": "us_rates_context",
+      "url": "https://stocknews.ai/zh-tw/tw-premarket/2026-12-21",
+      "published_at": null,
+      "available_at": "2026-12-21T08:15:59+08:00",
+      "observation": {
+        "us10y_market_level_pct_approx": 4.979
+      },
+      "availability_basis": "08:15版有明列市場報價水位，為背景。市場報價變動與次級來源的官方定盤變動不一致，model feature不填日變動；未採該頁的綜合判斷。"
+    },
+    {
+      "id": "oil",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882108-20261219.htm?spTabChangeable=0",
+      "published_at": "2026-12-19T05:46:00+08:00",
+      "available_at": "2026-12-19T05:46:59+08:00",
+      "observation": {
+        "session_date": "2026-12-18",
+        "wti_contract": "202701",
+        "wti_usd": 81.25,
+        "wti_change_usd": -0.26,
+        "wti_return_pct": -0.32,
+        "brent_contract": "202702",
+        "brent_usd": 90.02,
+        "brent_change_usd": 0.36,
+        "brent_return_pct": 0.4
+      },
+      "availability_basis": "12/19 05:46香港與台灣同區；用明列月份合約，不混入其他即時截點或轉倉。"
+    },
+    {
+      "id": "boj",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "published_at": null,
+      "available_at": "2026-12-18T11:26:59+08:00",
+      "observation": {
+        "announced": "2026-12-18",
+        "overnight_call_target_pct": 1.5
+      },
+      "availability_basis": "日銀官方12/18決議；中央社12/18 11:22發布、11:26更新已報1.5%。屬前一交易日已公布的風險背景。"
+    },
+    {
+      "id": "boj_time",
+      "url": "https://www.cna.com.tw/news/aopl/202612180065.aspx",
+      "published_at": "2026-12-18T11:22:00+08:00",
+      "available_at": "2026-12-18T11:26:59+08:00",
+      "observation": {
+        "policy_rate_pct": 1.5
+      },
+      "availability_basis": "政策公布時間交叉證據。"
+    },
+    {
+      "id": "tsmc_context",
+      "url": "https://pr.tsmc.com/chinese/news/3364",
+      "published_at": null,
+      "available_at": "2026-12-17T23:59:59+08:00",
+      "observation": {
+        "release_date": "2026-12-17",
+        "event": "台積電規劃於美國德州布拉索斯郡興建先進晶圓廠",
+        "new_target_day_catalyst": false
+      },
+      "availability_basis": "已公開公司公告：僅作結構背景，非週末新增訊號，不再納入今日事件旗標。"
+    },
+    {
+      "id": "moea_schedule",
+      "url": "https://www.moea.gov.tw/MNS/dos/home/Home.aspx",
+      "published_at": null,
+      "available_at": "2026-12-20T17:02:59+08:00",
+      "observation": {
+        "release_date": "2026-12-22",
+        "event": "台灣11月外銷訂單",
+        "result_used": false
+      },
+      "availability_basis": "經濟部首頁發布日表列22日，12/20 17:02事前報導佐證；部分媒體稱21日，捨棄。僅日程，不取結果。"
+    },
+    {
+      "id": "event_calendar",
+      "url": "https://cibo.hk/zh-HK/market-calendar.html?anchor=2026-12-20&tab=macrodata&view=week",
+      "published_at": null,
+      "available_at": "2026-12-20T23:59:59+08:00",
+      "observation": {
+        "event": "中國1年及5年期LPR",
+        "scheduled_at": "2026-12-21T09:00:00+08:00",
+        "result_used": false
+      },
+      "availability_basis": "先前已索引的預定時段，09:00屬截止後，不取數值。可用時刻是事前上界。"
+    }
+  ],
+  "feature_values": {
+    "taifex_night_return_pct": 2.1002657584436424,
+    "sox_return_pct": 0.14,
+    "nasdaq_return_pct": 1.92,
+    "tsmc_adr_return_pct": -0.56,
+    "usd_twd_return_pct": -0.045289855072461194,
+    "us10y_delta_bps": null,
+    "oil_return_pct": -0.3189792663476874,
+    "tsmc_weight_proxy": null,
+    "top10_weight_concentration": null,
+    "previous_day_breadth_ratio": null,
+    "previous_day_otc_return_pct": -1.14,
+    "macro_event_count_high_impact": null,
+    "tsmc_event_flag": null,
+    "major_company_event_count": null,
+    "ex_dividend_weight_points": null,
+    "catalyst_age_hours": null,
+    "previous_day_stock_return_pct": null,
+    "previous_day_relative_volume": null
+  },
+  "feature_notes": {
+    "missing_not_zero": true,
+    "taifex_night_return_pct": "同合約最後成交對最後成交；非官方結算對照漲幅。",
+    "oil_return_pct": "同月WTI期貨結算漲幅，依漲點及前結算計算。",
+    "us10y_delta_bps": "有水位報價，公開來源日變動口徑互異，不直接混用。",
+    "breadth": "固定上市普通股廣度無足夠輸入；中性是低信心情境預測。"
+  },
+  "quantification": {
+    "scenario_probabilities": {
+      "bull": 0.35,
+      "base": 0.5,
+      "bear": 0.15
+    },
+    "scenario_anchors_bps": {
+      "bull": {
+        "open_gap_bps": 180,
+        "close_return_bps": 225
+      },
+      "base": {
+        "open_gap_bps": 125,
+        "close_return_bps": 30
+      },
+      "bear": {
+        "open_gap_bps": 40,
+        "close_return_bps": -135
+      }
+    },
+    "direction_flat_threshold_bps": 5,
+    "close_scenario_definitions": "Bull＞+50 bp；Base −50至+50 bp；Bear＜−50 bp。",
+    "weighted_mean_method": "三個情境錨點乘權重之和；不等於Base眾數。"
+  },
+  "v0_references": [],
+  "limitations": [
+    "來源只擷取已知截止前可得觀測；available_at上界有些不是官方發布秒。",
+    "沒有使用12/21開盤後、日盤或收盤資料；沒有沿用先前預測。部分時間戳明顯錯置、動態網頁後續欄位及不同合約的油價均不採。",
+    "期現價差、ADR、科技指數不是獨立等權證據；外資與成交量可能反映富時再平衡，不推論今日指數被動流向。"
+  ],
+  "generated_at": "2026-12-21T08:54:06+08:00",
+  "retrieval_window_utc": {
+    "start": "2026-12-21T00:51:04Z",
+    "end": "2026-12-21T00:54:06+00:00"
+  }
+}
