@@ -1,0 +1,184 @@
+{
+  "trading_date": "2026-12-21",
+  "previous_close": 38437.38,
+  "open": 38879.71,
+  "high": 39621.2,
+  "low": 38759.42,
+  "close": 39520.69,
+  "turnover": 746253998637,
+  "breadth_up": 870,
+  "breadth_down": 157,
+  "realized_at": "2026-12-21T13:30:00+08:00",
+  "evaluated_at": "2026-12-21T15:20:38+08:00",
+  "timezone": "Asia/Taipei",
+  "model_version": "V1-legacy-analyst-reconstructed-20261221",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-21.json",
+    "trading_date": "2026-12-21",
+    "model_version": "V1-legacy-analyst-reconstructed-20261221",
+    "feature_version": "1.0-partial-verified-asof",
+    "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+    "snapshot_hash": "03ea6c9a874b960400363df209df2c1e1d620adb0abaa11be13d777fb1e8ebc0",
+    "git_blob_sha": "227d2b66f014360fe75d0360082710fcdd4467bd",
+    "data_manifest_hash": "79a915fad7e03f048e3289a485bae78d94ff5891cfae3eb6bd4e0e4dc668b081",
+    "data_manifest_path": "data/manifests/2026-12-21.json",
+    "data_manifest_git_blob_sha": "7b7f2e5bacae3abbbc07caaac16245c7dd2887fb",
+    "data_cutoff_at": "2026-12-21T08:50:00+08:00",
+    "generated_at": "2026-12-21T08:54:06+08:00",
+    "persistence_commit_sha": "6f9fa631973106be9237044e07a381980e58d851",
+    "persisted_at": "2026-12-21T08:54:17+08:00"
+  },
+  "source_manifest": [
+    {
+      "id": "daily",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261221&type=ALLBUT0999",
+      "date": "20261221",
+      "title": null,
+      "stat": "OK",
+      "sha256": "7b462eba8818916b126f8be52da6eb4947c006592cc9c33726b480e0a21e1545",
+      "fetched_at": "2026-12-21T15:15:39.406406+08:00"
+    },
+    {
+      "id": "tape",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261221&response=json",
+      "date": "20261221",
+      "title": "115年12月21日 每5秒指數統計",
+      "stat": "OK",
+      "sha256": "6bc52982823eebbd5c7d2ba4cc6ae8f111ce2dd832f253626095c68c352256c7",
+      "fetched_at": "2026-12-21T15:15:40.151379+08:00"
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261221&response=json",
+      "date": "20261221",
+      "title": "115年12月 發行量加權股價指數歷史資料",
+      "stat": "OK",
+      "sha256": "a7ec2ba5d94a54a5877a9f95d5b5fc223a5343570022ff52198eed4fc7287c77",
+      "fetched_at": "2026-12-21T15:15:38.762129+08:00"
+    },
+    {
+      "id": "turnover",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261221",
+      "date": "20261221",
+      "title": "115年12月市場成交資訊",
+      "stat": "OK",
+      "sha256": "ae93e77bd6892d1927eee6f6acf8078f6383fa3fa319190c47ef305432436545",
+      "fetched_at": "2026-12-21T15:15:39.774072+08:00"
+    },
+    {
+      "id": "officialprev",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261218&type=ALLBUT0999",
+      "content_type": "application/json;charset=UTF-8",
+      "sha256": "0b80f5759cc7e80d32140e1abf94e4d2fb11fb59b8d8982d40d979ef7bac2e8c",
+      "fetched_at": "2026-12-21T15:17:09.246947+08:00"
+    },
+    {
+      "id": "isin",
+      "url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
+      "content_type": "text/html;charset=MS950",
+      "sha256": "21b429c5c02865239f65449c3c28b24b974193f998a2f4ba8cbd1baae626e70d",
+      "fetched_at": "2026-12-21T15:17:17.261079+08:00"
+    },
+    {
+      "id": "ex_date_reference",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT49U?lang=en&response=html",
+      "date": "2026-12-21",
+      "method": "以官網報表實際日期與欄位驗證",
+      "observation": [
+        {
+          "code": "1817",
+          "reference": 39,
+          "close": 39.3
+        },
+        {
+          "code": "5306",
+          "reference": 82.85,
+          "close": 83.9
+        }
+      ],
+      "fetched_using": "web report"
+    }
+  ],
+  "market_breadth": {
+    "up": 870,
+    "down": 157,
+    "flat": 57,
+    "no_trade": 4,
+    "no_comparable_reference": 3,
+    "ratio": 0.8471275559883155,
+    "universe_size": 1091,
+    "excluding_tib": {
+      "up": 848,
+      "flat": 55,
+      "down": 151,
+      "no_comparable_reference": 3,
+      "no_trade": 3,
+      "ratio": 0.8488488488488488,
+      "universe_size": 1060
+    },
+    "universe_sha256": "fb9e7ee91ea33355219bfdf6c22525edc4a29ef8eff73dfc88b90feecbfc1e7b",
+    "registry_groups": {
+      "股票": 1060,
+      "創新板": 31
+    },
+    "excluded_observations": [
+      {
+        "code": "1418",
+        "name": "東華",
+        "status": "no_trade"
+      },
+      {
+        "code": "1516",
+        "name": "川飛",
+        "status": "no_trade"
+      },
+      {
+        "code": "1538",
+        "name": "正峰",
+        "status": "no_comparable_reference"
+      },
+      {
+        "code": "5906",
+        "name": "台南-KY",
+        "status": "no_trade"
+      },
+      {
+        "code": "6141",
+        "name": "柏承",
+        "status": "no_comparable_reference"
+      },
+      {
+        "code": "6641",
+        "name": "基士德-KY",
+        "status": "no_comparable_reference"
+      },
+      {
+        "code": "6921",
+        "name": "嘉雨思-創",
+        "status": "no_trade"
+      }
+    ],
+    "ex_dividend_adjustments": [
+      {
+        "code": "1817",
+        "reference": 39,
+        "close": 39.3
+      },
+      {
+        "code": "5306",
+        "reference": 82.85,
+        "close": 83.9
+      }
+    ],
+    "formula": "up/(up+down); flat excluded",
+    "construction": "TWSE ISIN post-close registry, ordinary equity CFI ES in stocks and TIB sections, listing date by target; compare MI_INDEX raw close against prior close, replacing relevant references with TWT49U ex-date values.",
+    "exact_freeze_roster_in_prediction": false,
+    "ratio_at_0930": null
+  },
+  "tape_summary": {
+    "first_open_at": "09:00:05",
+    "high_at": "11:11:30",
+    "low_at": "09:06:20",
+    "close_at": "13:30:00"
+  }
+}
