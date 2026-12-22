@@ -1,0 +1,46 @@
+{
+  "trading_date": "2026-12-22",
+  "generated_at": "2026-12-22T08:56:09+08:00",
+  "data_cutoff_at": "2026-12-22T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261222",
+  "feature_version": "1.0-partial-verified-asof",
+  "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+  "data_manifest_hash": "34a54a10ee7e9431fb59f62b7f0d8937f2207b32bfa604c34137ad62b8289f72",
+  "scenarios": {
+    "bull": 0.25,
+    "base": 0.5,
+    "bear": 0.25
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "flat",
+    "intraday_regime": "range",
+    "breadth_direction": "flat",
+    "expected_open_gap_bps": 7.75,
+    "expected_close_return_bps": 2.5
+  },
+  "narrative": {
+    "market_view": "補建（reconstructed/late_generated）。夜盤接近平盤、ADR與費半分歧。預期接近平盤略高開，盤中區間拉鋸、收盤方向中性；不把前日大漲或外資買超外推成續攻。",
+    "open_hypothesis": "以昨收39,520.69為基準，預期接近平盤略偏高。+7.75bp只略高於±5bp方向門檻，低信心。",
+    "intraday_hypothesis": "前日大漲後，電子與非電子買賣拉鋸；以區間震盪、不預設突破40,000為主情境。",
+    "close_hypothesis": "收盤期望+2.5bp，落在±5bp中性帶；Base代表值+10bp，與三情境加權值區分。",
+    "breadth_hypothesis": "固定上市普通股上漲占有漲跌家數約45%至55%，排除ETF、權證、特別股；除權息股票採交易所參考價。信心偏低。",
+    "bull_script": "權值與一般股票共同接棒，突破前日高點後站穩；收漲超過50bp。",
+    "base_script": "接近平盤開出，權值和其他族群拉鋸，區間盤後收在昨收±50bp內。",
+    "bear_script": "費半弱勢擴散、權值買盤撤退，失守昨收後跌幅擴大，收跌超過50bp。"
+  },
+  "key_drivers": [
+    "TX202701夜盤39,880，對前日日盤末筆39,873為+7點（約+0.018%），對結算39,892則為−12點（約−0.03%）。",
+    "12/21正規盤Nasdaq +0.52%、S&P500 +0.66%、道瓊+0.45%、SOX−0.67%、台積電ADR +0.84%，半導體與大盤不同步。",
+    "12/21台股收39,520.69、+2.82%，櫃買+1.55%，央行美元兌台幣33.032對33.105；前日晚間鴻海子公司投資公告僅作個別背景。",
+    "12/21紐約尾盤10年美債市場殖利率約5.01%、+3.83bp；WTI1月到期價81.94（+0.85%）、Brent2月90.61（+0.66%）。台灣外銷訂單與美國PCE皆只列日程。"
+  ],
+  "invalidation_conditions": [
+    "加權正式開盤報酬≤+5bp則略高開方向未成立；正式收盤報酬超出±5bp則收盤方向中性失效（與Base情境±50bp不是同一門檻）。",
+    "09:30前連續兩根完成的5分鐘K線收於39,621.20以上，且09:30固定上市普通股上漲占比≥60%，偏向Bull。",
+    "09:30前連續兩根完成的5分鐘K線收在39,520.69以下，且09:30同母體上漲占比<40%，偏向Bear。",
+    "收盤同母體上漲占比不在45%–55%則廣度中性失效；母體不足不評分。這些條件只供覆盤，不改寫快照."
+  ],
+  "v0_references": [],
+  "snapshot_hash": "1a080e59dd9981b2c3e5ceea36a25e260a4282402cd1953bc56c2e963d21f929"
+}
