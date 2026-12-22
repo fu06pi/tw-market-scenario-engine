@@ -1,0 +1,226 @@
+{
+  "trading_date": "2026-12-22",
+  "previous_close": 39520.69,
+  "open": 39224.14,
+  "high": 39538.62,
+  "low": 38549.58,
+  "close": 38667.49,
+  "turnover": 726005393616,
+  "breadth_up": 454,
+  "breadth_down": 524,
+  "otc_return_pct": -0.26,
+  "realized_at": "2026-12-22T13:30:00+08:00",
+  "evaluated_at": "2026-12-22T15:14:51+08:00",
+  "timezone": "Asia/Taipei",
+  "model_version": "V1-legacy-analyst-reconstructed-20261222",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-22.json",
+    "trading_date": "2026-12-22",
+    "model_version": "V1-legacy-analyst-reconstructed-20261222",
+    "feature_version": "1.0-partial-verified-asof",
+    "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+    "snapshot_hash": "1a080e59dd9981b2c3e5ceea36a25e260a4282402cd1953bc56c2e963d21f929",
+    "git_blob_sha": "b0097499b7a1ea1d6ebfe0dcb7b42c925a0585e8",
+    "data_manifest_hash": "34a54a10ee7e9431fb59f62b7f0d8937f2207b32bfa604c34137ad62b8289f72",
+    "data_manifest_path": "data/manifests/2026-12-22.json",
+    "data_manifest_git_blob_sha": "6faa324adc948ac3d6db7fcae9e228e2033d2366",
+    "generated_at": "2026-12-22T08:56:09+08:00",
+    "data_cutoff_at": "2026-12-22T08:50:00+08:00",
+    "persistence_commit_sha": "4689a1ddb3e0807ccaedbe5fa747ada58ad2e15d",
+    "persisted_at": "2026-12-22T08:56:11+08:00"
+  },
+  "source_manifest": [
+    {
+      "id": "daily",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261222&type=ALLBUT0999",
+      "sha256": "741f7657011808c7a9de974d36015f1474b6f049e9880a387e0860550f7b8609",
+      "fetched_at": "2026-12-22T15:12:09.042227+08:00",
+      "date": "20261222",
+      "stat": "OK",
+      "title": null
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261222&response=json",
+      "sha256": "ac4ea6dffcf1dc59ff588e2220b81fced7dd867558c137fee27fa51bbe838213",
+      "fetched_at": "2026-12-22T15:12:08.032782+08:00",
+      "date": "20261222",
+      "stat": "OK",
+      "title": "115年12月 發行量加權股價指數歷史資料"
+    },
+    {
+      "id": "tape",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261222&response=json",
+      "sha256": "c96bfa57c687bed322f9bfdc3ebef4162536a8cafd3c94e173893e604d9e1316",
+      "fetched_at": "2026-12-22T15:12:09.487346+08:00",
+      "date": "20261222",
+      "stat": "OK",
+      "title": "115年12月22日 每5秒指數統計"
+    },
+    {
+      "id": "turnover",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261222",
+      "sha256": "888794a617aa1f3a6639519e6cad84b8a6a48ac0cb5be823f2b75f1dec863ef0",
+      "fetched_at": "2026-12-22T15:12:08.565251+08:00",
+      "date": "20261222",
+      "stat": "OK",
+      "title": "115年12月市場成交資訊"
+    },
+    {
+      "id": "officialprev",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261221&type=ALLBUT0999",
+      "sha256": "c46f82b090375beb302d9b1e813b86debe95221a3f9955e367aa709fe920f7aa",
+      "fetched_at": "2026-12-22T15:12:08.620748+08:00",
+      "date": "20261221",
+      "stat": "OK",
+      "title": null
+    },
+    {
+      "id": "isin",
+      "url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
+      "sha256": "af78d40070d8fc63f2b7d58010d2285323f9218cc024ae68eca4a4d71777a9c2",
+      "fetched_at": "2026-12-22T15:12:12.895872+08:00"
+    },
+    {
+      "id": "ex",
+      "url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?endDate=20261222&response=json&startDate=20261222",
+      "sha256": "532aa44034166dfea42b623c91807ccb9f430dbf0dd2e987d5abd51339b7afde",
+      "fetched_at": "2026-12-22T15:12:36.662170+08:00"
+    },
+    {
+      "id": "cna_close",
+      "url": "https://www.cna.com.tw/news/afe/202612220122.aspx",
+      "published_at": "2026-12-22T13:59:00+08:00",
+      "use": "權值、類股、局部強勢族群和櫃買。成交採證交所正式全日口徑。"
+    }
+  ],
+  "market_breadth": {
+    "down": 524,
+    "up": 454,
+    "flat": 101,
+    "no_trade": 8,
+    "no_comparable_reference": 5,
+    "ratio": 0.46421267893660534,
+    "universe_size": 1092,
+    "excluding_tib": {
+      "down": 509,
+      "up": 440,
+      "flat": 100,
+      "no_comparable_reference": 4,
+      "no_trade": 8,
+      "ratio": 0.4636459430979979,
+      "universe_size": 1061
+    },
+    "registry_sha256": "b7773abd4b89be73b9a0b4add5c03227474cb1ceaadcee0b2d8b1d6e61d36f44",
+    "sources": [
+      "isin",
+      "daily",
+      "officialprev",
+      "ex"
+    ],
+    "registry_groups": {
+      "股票": 1061,
+      "創新板": 31
+    },
+    "excluded_observations": [
+      {
+        "code": "1413",
+        "status": "no_trade",
+        "name": "宏洲"
+      },
+      {
+        "code": "1418",
+        "status": "no_comparable_reference",
+        "name": "東華"
+      },
+      {
+        "code": "1423",
+        "status": "no_trade",
+        "name": "利華"
+      },
+      {
+        "code": "1435",
+        "status": "no_trade",
+        "name": "中福"
+      },
+      {
+        "code": "1516",
+        "status": "no_comparable_reference",
+        "name": "川飛"
+      },
+      {
+        "code": "1525",
+        "status": "no_trade",
+        "name": "江申"
+      },
+      {
+        "code": "1538",
+        "status": "no_trade",
+        "name": "正峰"
+      },
+      {
+        "code": "1583",
+        "status": "no_trade",
+        "name": "程泰"
+      },
+      {
+        "code": "5906",
+        "status": "no_comparable_reference",
+        "name": "台南-KY"
+      },
+      {
+        "code": "6921",
+        "status": "no_comparable_reference",
+        "name": "嘉雨思-創"
+      },
+      {
+        "code": "7760",
+        "status": "no_trade",
+        "name": "享溫馨"
+      },
+      {
+        "code": "7874",
+        "status": "no_comparable_reference",
+        "name": "禾碩康-KY"
+      },
+      {
+        "code": "8467",
+        "status": "no_trade",
+        "name": "波力-KY"
+      }
+    ],
+    "adjustments": [
+      {
+        "code": "1727",
+        "official_ex_reference": 60.99,
+        "close": 60.1,
+        "direction": "down"
+      },
+      {
+        "code": "4562",
+        "official_ex_reference": 26.7,
+        "close": 28.15,
+        "direction": "up"
+      },
+      {
+        "code": "6924",
+        "official_ex_reference": 117.33,
+        "close": 113,
+        "direction": "down"
+      }
+    ],
+    "ratio_at_0930": null,
+    "has_frozen_roster": false,
+    "method": "依當日 TWSE ISIN 上市股票與創新板普通股（CFI ES）重建固定名冊。以官方收盤價對前收，除權息三檔採當日 TWT49U 除權息參考價。排除無成交或無可比價；上漲／（上漲＋下跌）。"
+  },
+  "tape_summary": {
+    "first_open_at": "09:00:05",
+    "high_times": [
+      "09:54:05"
+    ],
+    "low_times": [
+      "12:20:00"
+    ],
+    "close_at": "13:30:00"
+  }
+}
