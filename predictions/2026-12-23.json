@@ -1,0 +1,47 @@
+{
+  "trading_date": "2026-12-23",
+  "generated_at": "2026-12-23T08:54:38+08:00",
+  "data_cutoff_at": "2026-12-23T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-reconstructed-20261223",
+  "feature_version": "1.0-partial-verified-asof",
+  "prompt_version": "legacy-scenario-0850-reconstruction-v1",
+  "data_manifest_hash": "2c9221e475381b744cb90de46c648cbb030b3eefed83048fe3ce27c549a15115",
+  "scenarios": {
+    "bull": 0.2,
+    "base": 0.45,
+    "bear": 0.35
+  },
+  "targets": {
+    "open_direction": "down",
+    "close_direction": "down",
+    "intraday_regime": "range",
+    "breadth_direction": "down",
+    "expected_open_gap_bps": -55.75,
+    "expected_close_return_bps": -47.25
+  },
+  "narrative": {
+    "market_view": "補建（reconstructed/late_generated）。隔夜晶片股急跌與夜盤偏空，但截止前美股期指小幅反彈、前日盤後外銷訂單強，可緩和低開與恐慌外推。主情境低開後震盪修復，收盤仍略弱。",
+    "open_hypothesis": "預期相對前收38,667.49低開，幅度不照搬費半或ADR跌幅；以已知07:40美期指反彈約0.1%–0.2%抑制單向追空判斷。",
+    "intraday_hypothesis": "低開後區間拉鋸，技術承接與政策消息交互作用；不預設低開一定走低，也不以單日日線推定盤中高低順序。",
+    "close_hypothesis": "期望收盤相對前收負報酬，但高於期望開盤；Base收在前收±50bp，代表−30bp，三情境加權為−47.25bp。",
+    "breadth_hypothesis": "固定上市普通股上漲占上漲加下跌低於45%，信心偏低；排除ETF、權證、特別股，以交易所除權息參考價判定。",
+    "bull_script": "政策疑慮緩和及出口訂單帶動買盤擴散，回補缺口後收漲逾50bp。",
+    "base_script": "低開後有承接但上檔仍有賣壓，收盤回到前收±50bp內，代表值小跌。",
+    "bear_script": "半導體賣壓延伸、政策反彈不足，跌勢擴大，收跌超過50bp。"
+  },
+  "key_drivers": [
+    "TX202701夜盤38,592，對同月前日日盤最後成交38,952跌360點（約−0.924%）；官方−334點對結算38,926。",
+    "完成12/22美股Nasdaq−1.08%、SOX−4.57%、台積電ADR−3.06%至347.09美元；輝達−4.60%、美光−3.26%。降評與管制消息為報導背景，無法識別各自因果點數。",
+    "截止前經濟日報08:09:36（新聞列08:31）報導，川普對法案有疑慮，07:40標普期指+0.12%、那指100期指+0.22%；不推定已否決。",
+    "12/22現貨38,667.49（−2.16%）、OTC−0.26%、三大法人賣超191.27億元；台幣33.120對33.032走貶。外銷訂單於收盤後公布1309.8億美元、年增79.4%，為部分支撐。",
+    "WTI2月84.34（+3.27%）、Brent2月93.90（+3.63%），美債午後10年水位約5%；今晚21:30 PCE/GDP結果未知。"
+  ],
+  "invalidation_conditions": [
+    "正式開盤報酬≥−5bp，開盤偏低失效；正式收盤報酬≥−5bp，收盤偏低失效（±5bp內是flat）。",
+    "09:30前連續兩根完成5分鐘K線收於38,667.49以上，且09:30固定上市普通股上漲占比≥60%，Base/Bear受挑戰、偏向Bull。",
+    "09:30前連續兩根完成5分鐘線收低於實際開盤價且09:30同母體上漲占比<40%，部分修復受挑戰、偏向Bear。",
+    "若官方收盤低於實際開盤，Base低開修復子命題失效；收盤同母體上漲占比≥45%，廣度偏弱失效。資料缺母體不評分，不回寫快照。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "a2e66eab12456ef2ee42c13394675f06d0435a3942ececc238f25a8e5a78bb91"
+}
