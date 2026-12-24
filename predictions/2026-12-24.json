@@ -1,0 +1,50 @@
+{
+  "trading_date": "2026-12-24",
+  "generated_at": "2026-12-24T08:57:37+08:00",
+  "data_cutoff_at": "2026-12-24T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-scenario-reconstructed-late-20261224",
+  "feature_version": "1.0-asof-0850-partial-7of18",
+  "prompt_version": "tw-v1-explicit-legacy-0850-reconstruction-v1",
+  "data_manifest_hash": "8ec44e4f683371929260c627fa95b0cb61060d22ff92d107d098c1e760bad5be",
+  "scenarios": {
+    "bull": 0.4,
+    "base": 0.45,
+    "bear": 0.15
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "flat",
+    "expected_open_gap_bps": 170.5,
+    "expected_close_return_bps": 87.0
+  },
+  "narrative": {
+    "market_view": "【reconstructed / late_generated】依 2026-12-24 08:50 前可驗證公開資料晚建；未找到同日原始凍結內容。台股預期高開後部分回吐，收盤相對前收仍偏漲。屬舊版 V1 未校準主觀情境，不是新版 08:30 截止之 OHLC／TimesFM 模型正式準時樣本，評估須獨立標記。",
+    "open_hypothesis": "開盤方向 up，機率加權預期跳空 +170.5bp（+1.705%，相對12/23加權收盤37271.13）。TX202701夜盤38162對同合約前日盤最後成交37391上漲約2.062%，支撐反彈；不能用前結算37364代替前收。",
+    "intraday_hypothesis": "intraday_regime=gap_fade：主要假說為高開後部分回吐，不預測高低點順序。前日櫃買重挫與殖利率高檔使追價承接待驗證；這是未經盤中資料校準的情境，不是OHLC模型推導出的路徑。",
+    "close_hypothesis": "收盤方向 up；機率加權相對前收預期 +87bp（+0.87%）。Base收盤落在±50bp，Bull/Bear尾部使期望值仍為正；期望值不是最可能單一情境，也不是獲利保證。",
+    "breadth_hypothesis": "breadth_direction=flat，低信心；操作定義為上市上漲家數／(上漲+下跌家數)介於45%至55%，平盤排除。指數修復未必等於全面反彈，前日櫃買-4.63%僅作風險背景，並非已取得家數廣度。",
+    "bull_script": "Bull 40%：半導體反彈擴散、開高缺口大致守穩，收盤漲幅超過+50bp；情境錨點開盤+220bp、收盤+240bp。09:30後連續兩根完成5分鐘K守在當日實際開盤之上且廣度≥60%，上調對此路徑的觀察支持度，但不改寫已凍結機率。",
+    "base_script": "Base 45%：高開後消化前日急跌留下的賣壓，反彈部分回吐，收盤落在-50至+50bp；錨點開盤+160bp、收盤+30bp。為三情境中權重最高者，不代表單一情境有過半機率。",
+    "bear_script": "Bear 15%：外部反彈未轉成現貨承接，缺口回補、收盤低於-50bp；錨點開盤+70bp、收盤-150bp。若連續兩根完成5分鐘K跌破前收37271.13且廣度<40%，視為空方路徑取得支持。"
+  },
+  "key_drivers": [
+    "TX202701已完成夜盤最後成交38162，對同合約12/23日盤最後成交37391為+771點（約+2.062%）；新聞+798點使用前結算基準，不混用。",
+    "12/23完成美股：Nasdaq+1.14%、SOX+1.75%、台積電ADR+0.80%；半導體提供修復背景。貿易休戰延長為媒體報導，未獨立驗證法規落地。",
+    "BEA11月PCE及Q3 GDP已於12/23 21:30台北時間公布；headline PCE年增3.8%、core3.4%，Q3實質GDP季增年率4.3%。不是今天尚待公布事件。",
+    "12/23美元／台幣收33.096，較33.120下降；WTI2027/02結算81.29美元、跌3.6%，有利成本壓力緩和。",
+    "12/23台股-3.61%、櫃買-4.63%；外資買超不等於市場全面轉強。美10年債殖利率約5.02%，缺乏同口徑前值，不捏造變動bp。",
+    "12/25台股休市；假日前風險部位與流動性為待觀察風險，不當作已驗證必然方向。"
+  ],
+  "invalidation_conditions": [
+    "若實際開盤相對前收≤+5bp，open_direction=up假說失效。",
+    "若實際收盤相對前收≤+5bp，close_direction=up假說失效；±5bp為中性帶。",
+    "若收盤≥當日實際開盤，主要gap_fade假說失效；此簡化操作定義須獨立於完整盤中路徑評分。",
+    "09:30後連續兩根已完成5分鐘K高於當日實際開盤且上市廣度≥60%，挑戰回吐主劇本，支持Bull；僅作未來觀察條件，不是本次輸入。",
+    "若連續兩根已完成5分鐘K低於前收37271.13且上市廣度<40%，支持Bear並否定穩定修復假說；不改寫凍結內容。",
+    "上市廣度落於45%以下或55%以上，breadth_direction=flat失效。若家數資料缺漏，標記無法評估而非補零。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "c958069099666e328251ffc26568a7fb8a1a270c17a45f0fa6ec929d98e29ea7"
+}
