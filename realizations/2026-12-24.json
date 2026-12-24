@@ -1,0 +1,87 @@
+{
+  "trading_date": "2026-12-24",
+  "previous_close": 37271.13,
+  "open": 37460.48,
+  "high": 38215.63,
+  "low": 37460.48,
+  "close": 38040.02,
+  "turnover": 586489142533,
+  "breadth_up": 651,
+  "breadth_down": 321,
+  "model_version": "V1-legacy-analyst-scenario-reconstructed-late-20261224",
+  "realized_at": "2026-12-24T13:30:00+08:00",
+  "evaluated_at": "2026-12-24T15:20:53+08:00",
+  "timezone": "Asia/Taipei",
+  "prediction_snapshot": {
+    "path": "predictions/2026-12-24.json",
+    "trading_date": "2026-12-24",
+    "snapshot_hash": "c958069099666e328251ffc26568a7fb8a1a270c17a45f0fa6ec929d98e29ea7",
+    "git_blob_sha": "0852d7ac06bd94e3aff159ba1d2525448d73992e",
+    "data_manifest_hash": "8ec44e4f683371929260c627fa95b0cb61060d22ff92d107d098c1e760bad5be",
+    "data_manifest_path": "data/manifests/2026-12-24.json",
+    "data_manifest_git_blob_sha": "eca6883784e980c30c2aa365782c090e9b9bf9c2",
+    "generated_at": "2026-12-24T08:57:37+08:00",
+    "data_cutoff_at": "2026-12-24T08:50:00+08:00",
+    "persisted_at": "2026-12-24T08:58:02+08:00",
+    "persistence_commit_sha": "8ab30df55c25752da88a5688a6c71ff10215c9c8"
+  },
+  "source_manifest": [
+    {
+      "id": "daily",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261224&type=ALLBUT0999",
+      "sha256": "e6e73a44e5723f59112c14d398da13ebc959b6b75c5a78fb7a2a4cb83672c0e1",
+      "fetched_at": "2026-12-24T15:18:26.083679+08:00",
+      "date": "20261224",
+      "stat": "OK",
+      "title": null
+    },
+    {
+      "id": "ohlc",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261224&response=json",
+      "sha256": "9ebb75b9a0022bb92908c21d8add26d884f900f9ac3ae01004edb5e06b4d33f5",
+      "fetched_at": "2026-12-24T15:18:26.981484+08:00",
+      "date": "20261224",
+      "stat": "OK",
+      "title": "115年12月 發行量加權股價指數歷史資料"
+    },
+    {
+      "id": "tape",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?date=20261224&response=json",
+      "sha256": "3b6b75679badebd2500deaad7f35f852acb88964b819f37bc1955b59a8cfdf59",
+      "fetched_at": "2026-12-24T15:18:26.732019+08:00",
+      "date": "20261224",
+      "stat": "OK",
+      "title": "115年12月24日 每5秒指數統計"
+    },
+    {
+      "id": "turnover",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261224",
+      "sha256": "4b802b4b7b5efb53d971e8787f50bf9123300805fe592e4401026a14ac5987a0",
+      "fetched_at": "2026-12-24T15:18:26.849251+08:00",
+      "date": "20261224",
+      "stat": "OK",
+      "title": "115年12月市場成交資訊"
+    },
+    {
+      "id": "officialprev",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261223&type=ALLBUT0999",
+      "sha256": "a770d7e61e1f5d60e4966cc52ae938055cc8fcb73179061b35180a364390b608",
+      "fetched_at": "2026-12-24T15:18:27.445585+08:00",
+      "date": "20261223",
+      "stat": "OK",
+      "title": null
+    }
+  ],
+  "market_breadth": {
+    "up": 651,
+    "down": 321,
+    "flat": 105,
+    "no_trade": 7,
+    "no_comparable": 7,
+    "ratio": 0.6697530864197531,
+    "observation_at": "2026-12-24T13:30:00+08:00",
+    "source_table": "MI_INDEX tables[7], column 股票",
+    "method": "上市股票官方漲跌家數。上漲/(上漲+下跌)，排除平盤；與快照當日所寫上市家數操作定義對照。",
+    "intraday_ratio_available": false
+  }
+}
