@@ -1,0 +1,378 @@
+{
+  "trading_date": "2026-12-24",
+  "timezone": "Asia/Taipei",
+  "data_cutoff_at": "2026-12-24T08:50:00+08:00",
+  "status": "reconstructed",
+  "reconstructed": true,
+  "late_generated": true,
+  "original_same_day_frozen_content_found": false,
+  "evaluation_cohort": "legacy_scenario_reconstructed_late_0850",
+  "eligible_for_on_time_preopen_evaluation": false,
+  "contract_scope": "Legacy V1 TAIEX scenario targets, not new OHLC model output",
+  "generation_policy": {
+    "actual_generated_at_required": true,
+    "do_not_backdate": true,
+    "daytime_20261224_data_used": false,
+    "post_cutoff_news_used": false,
+    "previous_prediction_reused": false,
+    "news_adjusted_trained_output": false,
+    "conflict_resolution": "Explicit current user request uses legacy 08:50 cutoff and legacy scenario schema; current repo OHLC 08:30 cutoff/08:40 persistence remains unchanged. This late reconstructed legacy sample is excluded from new OHLC/on-time metrics."
+  },
+  "sources": [
+    {
+      "id": "calendar",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?queryYear=112&response=html",
+      "available_at": "2026-12-23T23:59:59+08:00",
+      "availability_basis": "Search-indexed official 115-year holiday table; date-level upper bound, not an exact publication timestamp. Direct open now returns 116-year table and was not used as 115-year evidence.",
+      "observations": {
+        "target_date_scheduled_trading_day": true,
+        "next_holiday": "2026-12-25",
+        "evidence_source_ref": "turn705785372search2"
+      }
+    },
+    {
+      "id": "holiday_notice",
+      "url": "https://www.twse.com.tw/zh/announcement/announcement/detail.html?1406F680F50611F19A80005056BE3760=",
+      "available_at": "2026-12-11T23:59:59+08:00",
+      "availability_basis": "Dated TWSE announcement in indexed result; direct HTML was empty. Announcement date is bounded to end of that day.",
+      "observations": {
+        "notice_date": "2026-12-11",
+        "holiday": "2026-12-25",
+        "notice_number": "1150207467",
+        "evidence_source_ref": "turn705785372search0"
+      }
+    },
+    {
+      "id": "tx_night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?commodity_id=TX&marketCode=1",
+      "available_at": "2026-12-24T05:12:36+08:00",
+      "availability_basis": "Official completed-session table cross-checked with timestamped 05:12:36 news; current fetch time is not historical availability evidence.",
+      "observations": {
+        "exchange_trading_date": "2026-12-24",
+        "contract": "202701",
+        "session_start": "2026-12-23T15:00:00+08:00",
+        "session_end": "2026-12-24T05:00:00+08:00",
+        "open": 37450,
+        "high": 38203,
+        "low": 37272,
+        "last": 38162,
+        "volume": 36025,
+        "delta_vs_previous_settlement": 798
+      },
+      "availability_evidence_url": "https://money.udn.com/money/story/11112/9959196?from=edn_hotestlist_storybottom"
+    },
+    {
+      "id": "tx_previous_day",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel",
+      "available_at": "2026-12-23T14:25:00+08:00",
+      "availability_basis": "Official regular session table and timestamped CNA report. Compare same 202701 contract last trade with last trade, not with settlement.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "contract": "202701",
+        "open": 38926,
+        "high": 39094,
+        "low": 37305,
+        "last": 37391,
+        "settlement": 37364,
+        "volume": 102626
+      },
+      "availability_evidence_url": "https://www.cna.com.tw/news/afe/202612230164.aspx"
+    },
+    {
+      "id": "us_markets",
+      "url": "https://m.cnyes.com/news/id/6703128",
+      "available_at": "2026-12-24T05:43:00+08:00",
+      "availability_basis": "Visible article publication time, describing completed US December 23 session; secondary source, not exchange feed.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "nasdaq_close": 25028.96,
+        "nasdaq_return_pct": 1.14,
+        "sox_close": 9831.27,
+        "sox_return_pct": 1.75,
+        "tsmc_adr_return_pct": 0.8,
+        "us10y_yield_pct_approx": 5.02,
+        "nvidia_return_pct": 4.36,
+        "broadcom_return_pct": 2.75,
+        "reported_trade_truce_extension_end": "2027-07-10",
+        "policy_implementation_independently_verified": false
+      }
+    },
+    {
+      "id": "us_indices_crosscheck",
+      "url": "https://money.udn.com/money/story/123398/9959208",
+      "available_at": "2026-12-24T05:45:25+08:00",
+      "availability_basis": "Visible article publication time",
+      "observations": {
+        "nasdaq_close": 25028.96,
+        "sp500_close": 7378.44,
+        "dow_close": 50106.46
+      }
+    },
+    {
+      "id": "previous_taiex",
+      "url": "https://www.cna.com.tw/news/afe/202612230151.aspx",
+      "available_at": "2026-12-23T13:59:00+08:00",
+      "availability_basis": "Visible publication time; previous completed cash session only.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "close": 37271.13,
+        "change_points": -1396.36,
+        "return_pct": -3.61
+      }
+    },
+    {
+      "id": "previous_otc",
+      "url": "https://tw.stock.yahoo.com/news/%E6%AB%83%E8%B2%B7%E7%9B%A4%E5%BE%8C-%E8%B7%8C14-07%E9%BB%9E-055544100.html",
+      "available_at": "2026-12-23T23:59:59+08:00",
+      "availability_basis": "Dated December 23 CNA republication; conservative end-of-publication-day upper bound, not asserted exact timestamp.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "close": 289.94,
+        "return_pct": -4.63,
+        "note": "OTC index return is not the count-based listed-market breadth ratio."
+      }
+    },
+    {
+      "id": "previous_flows",
+      "url": "https://www.cna.com.tw/news/afe/202612230183.aspx",
+      "available_at": "2026-12-23T23:59:59+08:00",
+      "availability_basis": "Dated previous-day report, conservative date upper bound.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "three_institutions_net_twd_100million": -32.03
+      }
+    },
+    {
+      "id": "previous_foreign_flows",
+      "url": "https://www.cna.com.tw/news/afe/202612230265.aspx",
+      "available_at": "2026-12-23T23:59:59+08:00",
+      "availability_basis": "Dated previous-day report, conservative date upper bound.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "foreign_net_twd_100million": 103.9,
+        "note": "Prior-day flows do not establish today's flow."
+      }
+    },
+    {
+      "id": "fx",
+      "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+      "available_at": "2026-12-23T23:59:59+08:00",
+      "availability_basis": "Official dated December 23 close, conservatively available by end of previous day; corroborated by same-date CNA.",
+      "observations": {
+        "session_date": "2026-12-23",
+        "usd_twd": 33.096,
+        "previous_usd_twd": 33.12
+      },
+      "availability_evidence_url": "https://www.cna.com.tw/news/afe/202612230302.aspx"
+    },
+    {
+      "id": "oil",
+      "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
+      "available_at": "2026-12-24T05:24:00+08:00",
+      "availability_basis": "Visible CNA publication time for completed US December 23 settlement",
+      "observations": {
+        "session_date": "2026-12-23",
+        "wti_contract": "2027-02",
+        "wti_usd": 81.29,
+        "wti_return_pct": -3.6,
+        "brent_contract": "2027-02",
+        "brent_usd": 90.65,
+        "brent_return_pct": -3.5
+      }
+    },
+    {
+      "id": "pce",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=2",
+      "available_at": "2026-12-23T21:30:00+08:00",
+      "availability_basis": "BEA PDF embargo/release at December 23 08:30 EST =21:30 Taipei, not retrieval time.",
+      "observations": {
+        "reference_month": "2026-11",
+        "headline_mom_pct": 0.1,
+        "headline_yoy_pct": 3.8,
+        "core_mom_pct": 0.2,
+        "core_yoy_pct": 3.4,
+        "real_pce_mom_pct": 0.3,
+        "status": "already_released"
+      }
+    },
+    {
+      "id": "gdp",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=1",
+      "available_at": "2026-12-23T21:30:00+08:00",
+      "availability_basis": "BEA PDF embargo/release at December 23 08:30 EST",
+      "observations": {
+        "reference_quarter": "2026Q3",
+        "estimate": "third",
+        "real_growth_annualized_pct": 4.3,
+        "unchanged_from_second_estimate": true,
+        "status": "already_released",
+        "note": "Quarterly annualized GDP is not monthly PCE inflation."
+      }
+    }
+  ],
+  "features": {
+    "taifex_night_return_pct": 2.0619935278543,
+    "sox_return_pct": 1.75,
+    "nasdaq_return_pct": 1.14,
+    "tsmc_adr_return_pct": 0.8,
+    "usd_twd_return_pct": -0.07246376811594901,
+    "us10y_delta_bps": null,
+    "oil_return_pct": -3.6,
+    "tsmc_weight_proxy": null,
+    "top10_weight_concentration": null,
+    "previous_day_breadth_ratio": null,
+    "previous_day_otc_return_pct": -4.63,
+    "macro_event_count_high_impact": null,
+    "tsmc_event_flag": null,
+    "major_company_event_count": null,
+    "ex_dividend_weight_points": null,
+    "catalyst_age_hours": null,
+    "previous_day_stock_return_pct": null,
+    "previous_day_relative_volume": null
+  },
+  "feature_coverage": {
+    "verified": 7,
+    "total": 18,
+    "missing": 11
+  },
+  "feature_derivations": {
+    "taifex_night_return_pct": {
+      "formula": "(38162 / 37391 - 1) * 100",
+      "last_trade_change_points": 771,
+      "settlement_based_change_points": 798,
+      "same_contract": "202701",
+      "denominator": "2026-12-23 regular session last trade"
+    },
+    "usd_twd_return_pct": {
+      "formula": "(33.096 / 33.120 - 1) * 100",
+      "interpretation": "negative USD/TWD change means TWD appreciated"
+    },
+    "oil_return_pct": {
+      "basis": "reported same-contract February 2027 WTI settlement return; no continuous-contract splicing"
+    }
+  },
+  "missing_information": [
+    "US10Y consistent prior/current yield pair; delta is null, not zero.",
+    "Exact previous-day listed advance/decline breadth; OTC proxy kept separate.",
+    "TSMC weight, top10 concentration, ex-dividend weighted points and complete company-event census.",
+    "Europe and Japan complete index closes were not independently verified; no fabricated values.",
+    "Complete upcoming high-impact event calendar and MOPS/company event sweep were not verified; event counts/flags remain null.",
+    "Individual stock return, relative volume and catalyst age not available.",
+    "No trained model inference, TEJ retrieval or probability calibration executed."
+  ],
+  "failures_and_exclusions": [
+    {
+      "operation": "open BEA PCE HTML",
+      "raw_error": "Internal Error ()",
+      "recovery": "Verified official pi1126.pdf instead; no values inferred from failed HTML."
+    },
+    {
+      "operation": "open official holiday table",
+      "observed": "Direct open returned 116-year (2027) table, whereas indexed result contains 115-year (2026).",
+      "recovery": "Use explicitly identified indexed 115-year table plus dated December 11 closure notice. Do not interpret 2027-12-24 holiday as 2026-12-24."
+    }
+  ],
+  "scenario_method": {
+    "type": "uncalibrated_analyst_judgment",
+    "trained_model": false,
+    "rationale": "Completed same-contract night rebound, SOX/Nasdaq/ADR repair and oil decline support positive gap; prior broad Taiwan selloff and high yields support partial gap fade. Breadth is uncertain, not inferred mechanically from daily OHLC.",
+    "scenario_anchors_bps": {
+      "bull": {
+        "open": 220,
+        "close": 240
+      },
+      "base": {
+        "open": 160,
+        "close": 30
+      },
+      "bear": {
+        "open": 70,
+        "close": -150
+      }
+    },
+    "weights": {
+      "bull": 0.4,
+      "base": 0.45,
+      "bear": 0.15
+    },
+    "expected_value_formula": "sum(scenario probability * scenario anchor)",
+    "breadth_flat_band": {
+      "lower": 0.45,
+      "upper": 0.55,
+      "definition": "advancers/(advancers+decliners), unchanged excluded"
+    },
+    "thresholds_bps": {
+      "direction_flat": 5,
+      "bull_close_gt": 50,
+      "bear_close_lt": -50
+    },
+    "path_and_breadth_validated": false
+  },
+  "v0": {
+    "spreadsheet_id": "19hnXUjtgDQzZpwEa9-bf4jZNmVupSt8gpq4YFkLXVhQ",
+    "references": [],
+    "read": false,
+    "modified": false,
+    "reason": "Optional source not consulted; no frozen V0 export used, no prior-day quantitative prediction reused."
+  },
+  "repo_provenance": [
+    {
+      "path": "README.md",
+      "blob_sha": "eaa33e134bb338645c30114d24a7b50344ded145"
+    },
+    {
+      "path": "AGENTS.md",
+      "blob_sha": "ee10da2f44adc69268c7f7e66dd8931d95c93628"
+    },
+    {
+      "path": "CODEX_HANDOFF.md",
+      "blob_sha": "07d703d3b307cd0d0eb358df2ce39142b9b1ae13"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "blob_sha": "8ef47c0e2b37a7bdff2a89373dd627d541276991"
+    },
+    {
+      "path": "config/features.yaml",
+      "blob_sha": "c9552c952e59cded043ada6eecea8773460988ef"
+    },
+    {
+      "path": "config/targets.yaml",
+      "blob_sha": "20fcb74502be89841c2dddfb55091160f39d8035"
+    },
+    {
+      "path": "schemas/prediction_snapshot.schema.json",
+      "blob_sha": "77edf088921c9ae8556d707a7abb5f42c627935c"
+    },
+    {
+      "path": "src/tw_scenario/models.py",
+      "blob_sha": "b512fc39335cba97c7f0cf76ee67e01b74fecbe1"
+    },
+    {
+      "path": "src/tw_scenario/snapshot.py",
+      "blob_sha": "9a8f8c57d2da8c7b702420edc9c1ea7bd9f8830b"
+    },
+    {
+      "path": "docs/methodology/RESEARCH_DESIGN.md",
+      "blob_sha": "e9a84e2017233ff1506add30acd84ef6a085dde2"
+    }
+  ],
+  "snapshot_contract": {
+    "schema": "schemas/prediction_snapshot.schema.json",
+    "canonicalization": "Pydantic model_dump(mode=json), remove snapshot_hash, UTF-8 JSON ensure_ascii=false sort_keys=true compact comma/colon separators; SHA-256.",
+    "manifest_canonicalization": "UTF-8 JSON ensure_ascii=false sort_keys=true compact comma/colon separators; SHA-256 of complete manifest, with no embedded self hash.",
+    "github_write_mode": "create-only",
+    "date_path": "predictions/2026-12-24.json"
+  },
+  "existence_check": {
+    "path": "predictions/2026-12-24.json",
+    "result": "not_found",
+    "raw_error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  },
+  "generated_at": "2026-12-24T08:57:37+08:00",
+  "retrieval_window": {
+    "start": "2026-12-24T08:52:00+08:00",
+    "end": "2026-12-24T08:57:37+08:00",
+    "note": "Source retrievals occurred within this window. Individual timestamps were not logged; this window is not publication-time evidence."
+  }
+}
