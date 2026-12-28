@@ -1,0 +1,50 @@
+{
+  "trading_date": "2026-12-28",
+  "generated_at": "2026-12-28T08:56:08+08:00",
+  "data_cutoff_at": "2026-12-28T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-scenario-reconstructed-late-20261228",
+  "feature_version": "1.0-asof-0850-partial-6of18",
+  "prompt_version": "tw-v1-explicit-legacy-0850-reconstruction-v1",
+  "data_manifest_hash": "7000f27d444bc5af6014889ed532c76c1ca2ef9fe5d993ab55f3d7ea1aae1f4a",
+  "scenarios": {
+    "bull": 0.2,
+    "base": 0.45,
+    "bear": 0.35
+  },
+  "targets": {
+    "open_direction": "down",
+    "close_direction": "down",
+    "intraday_regime": "range",
+    "breadth_direction": "flat",
+    "expected_open_gap_bps": -53.75,
+    "expected_close_return_bps": -43.5
+  },
+  "narrative": {
+    "market_view": "【reconstructed／late_generated】2026-12-28，僅以08:50前可驗證資料晚建；未找到同日原始凍結內容。基調為開低後震盪、收盤偏弱，並保留半導體政策消息引發尾端風險。這是舊V1主觀情境、非新版08:30截止OHLC／TimesFM正式準時樣本，評估獨立。",
+    "open_hypothesis": "open_direction=down；相對12/24加權前收38040.02，情境加權預期開盤-53.75bp（-0.5375%）。最新已完成TX202701夜盤37988較同合約前日盤38306跌318點，約-0.8302%；不把較結算跌299點混為前收報酬。",
+    "intraday_hypothesis": "intraday_regime=range：開低後多空拉鋸，外資先前現貨買盤與半導體政策風險相互抵銷；未預測高低點先後。此路徑未經盤中資料校準，不能由日OHLC直接推導。",
+    "close_hypothesis": "close_direction=down；相對前收情境加權預期-43.5bp（-0.435%）。Base收盤約持平，Bear尾端使平均偏負；這個期望值不是保證，也不是最可能情境錨點。",
+    "breadth_hypothesis": "breadth_direction=flat、低信心。以上市上漲家數/(上漲+下跌家數)45%至55%定義，平盤排除。前日櫃買僅+0.10%，弱於加權+2.06%，不代表已掌握今天家數。",
+    "bull_script": "Bull20%：開低壓力被承接或政策疑慮緩和，半導體與權值回升，收盤超過前收+50bp；情境錨點開盤+30bp、收盤+120bp。09:30後連續兩根完成5分K在前收之上且廣度≥60%，支持此路徑，不回寫凍結機率。",
+    "base_script": "Base45%：開低後反覆整理，未形成持續單邊走勢，收盤落於前收±50bp；錨點開盤-55bp、收盤-10bp。45%為最大單一權重，但未過半。",
+    "bear_script": "Bear35%：半導體賣壓擴散、政策不確定性壓過現貨支撐，收盤低於前收-50bp；錨點開盤-100bp、收盤-180bp。連續兩根完成5分K低於前收-100bp且廣度<40%，支持空方延續。"
+  },
+  "key_drivers": [
+    "TX202701最新已完成夜盤屬交易日12/28，但實際交易12/24下午至12/25清晨；收37988，對同合約前日盤38306為-318點，非新週五夜盤。",
+    "最新完成美股12/24：Nasdaq+0.63%、SOX-0.90%、台積電ADR-0.50%，三大指數上漲不能等同半導體轉強。",
+    "12/28 07:00與07:34媒體報導晶片法案及涉台言論；不簽署不等於否決或解除限制。法規生效與執行細節未獨立驗證，不宣稱已全面實施。",
+    "12/24外資及陸資買超252.99億元、三大法人合計246.59億元；屬前一完成交易日，不當成今日買盤。",
+    "央行12/24美元/台幣33.043、前值33.096；美10年債市場殖利率約5.03%，無同口徑前值不估delta。",
+    "油價來源出現布蘭特90.26與90.80差異，採路透結算背景但oil_return_pct保持null；假期陳舊資料與缺值提高不確定性。"
+  ],
+  "invalidation_conditions": [
+    "若實際開盤相對前收≥-5bp，開盤down假說失效。",
+    "若實際收盤相對前收≥-5bp，收盤down假說失效；±5bp為中性帶。",
+    "range評分需分鐘資料：09:30起相對開盤累積單向偏離超過100bp、連續三根完成5分K未回到開盤±25bp，視為震盪主假說受到挑戰；資料不足則不評分。",
+    "09:30後連續兩根完成5分K高於前收38040.02且廣度≥60%，支持Bull；並非本次已觀察輸入。",
+    "連續兩根完成5分K低於前收-100bp且廣度<40%，支持Bear；不改寫已凍結機率。",
+    "收盤上市上漲家數占比低於45%或高於55%，flat廣度失效；家數缺漏不補零。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "2ad78df2c383cb6736aadcebb6517b4051bfbedec3b7ad4d85051954ac190318"
+}
