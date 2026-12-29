@@ -1,0 +1,50 @@
+{
+  "trading_date": "2026-12-29",
+  "generated_at": "2026-12-29T09:00:13+08:00",
+  "data_cutoff_at": "2026-12-29T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-scenario-reconstructed-late-20261229",
+  "feature_version": "1.0-asof-0850-partial-8of18",
+  "prompt_version": "tw-v1-explicit-legacy-0850-reconstruction-v1",
+  "data_manifest_hash": "ad0b69f7369820e28a3655c4845ac2137e20f5de284028ef8de025d532d13662",
+  "scenarios": {
+    "bull": 0.35,
+    "base": 0.45,
+    "bear": 0.2
+  },
+  "targets": {
+    "open_direction": "up",
+    "close_direction": "up",
+    "intraday_regime": "gap_fade",
+    "breadth_direction": "flat",
+    "expected_open_gap_bps": 134.5,
+    "expected_close_return_bps": 61.0
+  },
+  "narrative": {
+    "market_view": "【reconstructed／late_generated】2026-12-29依08:50前可驗證公開資料晚建，未找到同日原始凍結內容。主假說為開高、盤中部分回吐、收盤仍較前收偏漲。此為舊V1未校準主觀情境，非新版08:30截止／08:40保存OHLC或TimesFM正式準時樣本；獨立評估。",
+    "open_hypothesis": "open_direction=up；相對12/28加權前收37870.34，情境加權預期跳空+134.5bp（+1.345%）。TX202701完成夜盤38627對同合約前日盤最後成交37980為+647點、約+1.7035%；較前結算37983的+644點不可混為last/last。",
+    "intraday_hypothesis": "intraday_regime=gap_fade：正向缺口後，先前弱勢廣度與政策不確定性使追價承接待驗證，預期反彈部分回吐；不預測高低點順序。此為未經盤中資料校準情境，不是日OHLC可直接推出的路徑。",
+    "close_hypothesis": "close_direction=up，情境加權相對前收預期+61bp（+0.61%）。Base收盤仍在±50bp，Bull尾端使平均偏正；期望值不是最可能情境錨點，不是獲利保證。",
+    "breadth_hypothesis": "breadth_direction=flat，低信心；上市上漲家數/(上漲+下跌家數)45%至55%，平盤排除。前日249漲、740跌約25.18%，因此不把期貨轉強當作今日全面上漲證據。",
+    "bull_script": "Bull35%：權值與半導體承接擴散，開高缺口大致守住，收盤較前收漲逾50bp；錨點開盤+200bp、收盤+240bp。09:30後兩根完成5分K在實際開盤之上且廣度≥60%，支持Bull，不回寫凍結機率。",
+    "base_script": "Base45%：開高後整理、消化先前賣壓，正向缺口部分回吐，收盤落在前收±50bp；錨點開盤+130bp、收盤+20bp。45%為最高單一權重，但非過半。",
+    "bear_script": "Bear20%：正向夜盤未轉成現貨承接，政策或地緣疑慮使缺口回補，收盤低於前收-50bp；錨點開盤+30bp、收盤-160bp。連續兩根完成5分K跌破前收37870.34且廣度<40%，支持Bear。"
+  },
+  "key_drivers": [
+    "TX202701完成夜盤38627；對同合約前日盤最後成交37980為+647點（約+1.7035%），不是較結算+644點。",
+    "12/28完成美股Nasdaq-0.38%、SOX+0.84%、台積電ADR-0.02%收348.03美元；台積電ADR近持平，不誇稱全面科技股走強。",
+    "12/28加權收37870.34、上市249漲740跌；櫃買收288.87、跌0.47%。前日廣度偏弱，修復是否擴散待驗證。",
+    "央行美元/台幣12/28收33.031、前值33.043；WTI2027/02報79.89美元、跌1.29%。",
+    "古巴軍事事件與晶片出口管制為已刊新聞風險背景，未獨立驗證所有政策執行細節；不由新聞編造軍事情境機率。",
+    "Fed官方排程：12月8-9日會議紀要預計12/30美東14:00、台北12/31 03:00公布，尚未公布；US10Y最新同口徑變動缺漏不補零。"
+  ],
+  "invalidation_conditions": [
+    "若實際開盤相對前收≤+5bp，開盤up失效。",
+    "若實際收盤相對前收≤+5bp，收盤up失效；±5bp為中性帶。",
+    "若實際收盤≥實際開盤，主要gap_fade操作假說失效；盤中路徑需分鐘資料另評分。",
+    "09:30後連續兩根已完成5分K高於實際開盤且上市廣度≥60%，挑戰回吐主假說，支持Bull；不是本次已觀察輸入。",
+    "連續兩根已完成5分K低於前收37870.34且廣度<40%，支持Bear；不修改已凍結機率。",
+    "收盤上市上漲家數占比低於45%或高於55%，flat廣度失效；資料缺漏標為無法評估，不補零。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "b978dc2c47c89c92146185041ab28cde53ca8891da9bd8ccb16942b81b9df64b"
+}
