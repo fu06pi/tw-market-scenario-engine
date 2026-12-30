@@ -1,0 +1,642 @@
+{
+  "trading_date": "2026-12-30",
+  "timezone": "Asia/Taipei",
+  "market": "TWSE_TAIEX",
+  "previous_trading_date": "2026-12-29",
+  "previous_close": 38774.44,
+  "open": 38718.55,
+  "high": 39122.56,
+  "low": 38373.31,
+  "close": 39075.91,
+  "change_points": 301.47,
+  "change_pct": 0.7774967220674167,
+  "turnover": 469508066440,
+  "volume_shares": 7023916058,
+  "trade_count": 2779940,
+  "turnover_scope": [
+    "當日統計資訊含一般、零股、盤後定價，不含鉅額、拍賣、標購。",
+    "不加計外幣交易證券交易金額。"
+  ],
+  "turnover_currency": "TWD",
+  "breadth_up": 521,
+  "breadth_down": 441,
+  "breadth_unchanged": 104,
+  "breadth_no_trade": 16,
+  "breadth_no_comparable": 9,
+  "breadth_ratio": 0.5415800415800416,
+  "breadth_definition": "MI_INDEX股票欄，上漲/(上漲+下跌)，排除平盤、無比價、未成交。",
+  "otc_return_pct": null,
+  "heavyweight_contribution_points": {},
+  "selected_stocks": {
+    "2308": {
+      "name": "台達電",
+      "close": 1090.0,
+      "change_points": -10.0,
+      "return_pct": -0.9090909090909038,
+      "index_contribution_points": null
+    },
+    "2317": {
+      "name": "鴻海",
+      "close": 225.5,
+      "change_points": -3.5,
+      "return_pct": -1.5283842794759805,
+      "index_contribution_points": null
+    },
+    "2330": {
+      "name": "台積電",
+      "close": 2175.0,
+      "change_points": 35.0,
+      "return_pct": 1.6355140186915973,
+      "index_contribution_points": null
+    },
+    "2454": {
+      "name": "聯發科",
+      "close": 3720.0,
+      "change_points": 45.0,
+      "return_pct": 1.2244897959183598,
+      "index_contribution_points": null
+    },
+    "3711": {
+      "name": "日月光投控",
+      "close": 514.0,
+      "change_points": -6.0,
+      "return_pct": -1.1538461538461497,
+      "index_contribution_points": null
+    },
+    "6214": {
+      "name": "精誠",
+      "close": 237.0,
+      "change_points": 21.5,
+      "return_pct": 9.976798143851507,
+      "index_contribution_points": null
+    }
+  },
+  "sector_returns_pct": {
+    "未含電子指數": 0.75,
+    "電子工業類指數": 0.79,
+    "半導體類指數": 1.31,
+    "資訊服務類指數": 7.7,
+    "金融保險類指數": 0.72
+  },
+  "institutional_net_buy_twd": {
+    "自營商(自行買賣)": 6615582945,
+    "自營商(避險)": -210597621,
+    "投信": 1492286248,
+    "外資及陸資(不含外資自營商)": -16440980663,
+    "外資自營商": 0,
+    "合計": -8543709091
+  },
+  "calendar_check": {
+    "target_year": 2026,
+    "returned_actual_year": 2027,
+    "returned_title": "116 年市場開休市日期",
+    "returned_date": "20270101",
+    "same_year_valid": false,
+    "calendar_used": false,
+    "is_trading_day": true,
+    "basis": "Official target-dated OHLC115/12/30, MI_INDEX, MI_5MINS_INDEX3241 observations, FMTQIK and BFI82U corroborate trading. Reject116年2027 calendar despite stat=ok/queryYear."
+  },
+  "observed_at": "2026-12-30T15:20:06+08:00",
+  "source_manifest": [
+    {
+      "source_id": "daily",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261230&type=ALLBUT0999",
+      "fetched_at": "2026-12-30T15:15:44+08:00",
+      "raw_sha256": "9807d389d2962982e0f3d5d34f20287b7f81534d8e7e821ebc283547f748095e",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "previous",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261229&type=ALLBUT0999",
+      "fetched_at": "2026-12-30T15:15:44+08:00",
+      "raw_sha256": "f75c2365702b4351614bcb82a330103009c24f47d11430f6aa7e755a34b20680",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "ohlc",
+      "url": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261230",
+      "fetched_at": "2026-12-30T15:15:44+08:00",
+      "raw_sha256": "ba4c7f03db75dead647bf60fe6dc412b103053fbbf507dca3b7234d5799c3956",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "turnover",
+      "url": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261230",
+      "fetched_at": "2026-12-30T15:15:44+08:00",
+      "raw_sha256": "91ca7d5dd8616c9070b00b47cfd466676830fae511639d59b4d62553464672dc",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "tape",
+      "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_INDEX?response=json&date=20261230",
+      "fetched_at": "2026-12-30T15:16:37+08:00",
+      "raw_sha256": "277c0741cf452020903e9760215772c8dd88ea899e516785677128a78353bafc",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "flow",
+      "url": "https://www.twse.com.tw/fund/BFI82U?response=json&dayDate=20261230&type=day",
+      "fetched_at": "2026-12-30T15:15:43+08:00",
+      "raw_sha256": "063c117e480757a2e165391f8104ab739e34a1ab29885c71cb086397c8a1a2b2",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "previous_flow",
+      "url": "https://www.twse.com.tw/fund/BFI82U?response=json&dayDate=20261229&type=day",
+      "fetched_at": "2026-12-30T15:19:46+08:00",
+      "raw_sha256": "e22d574b1c615d5602fdc8cbee731ec96d68da5c6d035c204a91b33391cd6897",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "calendar",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json&queryYear=115",
+      "fetched_at": "2026-12-30T15:15:44+08:00",
+      "raw_sha256": "5e534be7086049d6cfaa8ea949f32265cc8c58d4745571569d734059c7d038c8",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "tx_night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?queryType=2&marketCode=1&commodity_id=TX&queryDate=2026%2F12%2F30",
+      "fetched_at": "2026-12-30T15:15:42+08:00",
+      "raw_sha256": "0fdad55708b5826463067c2a7ce5ab5fde9982116598ebdc78766725a8adbd5c",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "tx_previous",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?queryType=2&marketCode=0&commodity_id=TX&queryDate=2026%2F12%2F29",
+      "fetched_at": "2026-12-30T15:15:42+08:00",
+      "raw_sha256": "fe0e07d88bcd1bbdb61ca6e70cfb1dd4506b87c150f6d06e62b6e541003c40d9",
+      "available_at": null,
+      "availability_basis": "Post-close retrieval is not historical publication-time proof."
+    },
+    {
+      "source_id": "close_news",
+      "url": "https://money.udn.com/money/story/5607/9970909?from=edn_related_storybottom",
+      "fetched_at": "2026-12-30T15:20:06+08:00",
+      "published_at": "2026-12-30T14:03:59+08:00",
+      "raw_sha256": null,
+      "availability_basis": "Visible dated article / official schedule or dated observations; web HTML bytes not retained."
+    },
+    {
+      "source_id": "cash_news",
+      "url": "https://money.udn.com/money/story/5607/9970901?from=edn_related_storybottom",
+      "fetched_at": "2026-12-30T15:20:06+08:00",
+      "published_at": "2026-12-30T14:02:31+08:00",
+      "raw_sha256": null,
+      "availability_basis": "Visible dated article / official schedule or dated observations; web HTML bytes not retained."
+    },
+    {
+      "source_id": "us_rates",
+      "url": "https://money.udn.com/money/story/123398/9969897?from=edn_editorrelated_story",
+      "fetched_at": "2026-12-30T15:20:06+08:00",
+      "published_at": "2026-12-30T06:32:39+08:00",
+      "raw_sha256": null,
+      "availability_basis": "Visible dated article / official schedule or dated observations; web HTML bytes not retained."
+    },
+    {
+      "source_id": "cbc",
+      "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+      "fetched_at": "2026-12-30T15:20:06+08:00",
+      "published_at": null,
+      "raw_sha256": null,
+      "availability_basis": "Visible dated article / official schedule or dated observations; web HTML bytes not retained."
+    },
+    {
+      "source_id": "fed",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "fetched_at": "2026-12-30T15:20:06+08:00",
+      "published_at": null,
+      "raw_sha256": null,
+      "availability_basis": "Visible dated article / official schedule or dated observations; web HTML bytes not retained."
+    }
+  ],
+  "intraday": {
+    "raw_rows": 3241,
+    "traded_rows": 3240,
+    "interval_seconds": 5,
+    "first_quote_at": "09:00:05",
+    "previous_close_baseline_excluded": true,
+    "low_time": "09:27:55",
+    "high_time": "13:25:00",
+    "ohlc_matches_official": true,
+    "completed_5min_rule": "Right-closed(09:00,09:05],...,(13:25,13:30]; each60 five-second quotes, baseline09:00 excluded.",
+    "completed_5min_bars": [
+      {
+        "end_time": "09:05:00",
+        "open": 38718.55,
+        "high": 38718.55,
+        "low": 38464.07,
+        "close": 38464.07
+      },
+      {
+        "end_time": "09:10:00",
+        "open": 38457.69,
+        "high": 38549.26,
+        "low": 38403.86,
+        "close": 38516.41
+      },
+      {
+        "end_time": "09:15:00",
+        "open": 38515.55,
+        "high": 38630.04,
+        "low": 38474.82,
+        "close": 38481.87
+      },
+      {
+        "end_time": "09:20:00",
+        "open": 38505.22,
+        "high": 38583.78,
+        "low": 38461.62,
+        "close": 38507.7
+      },
+      {
+        "end_time": "09:25:00",
+        "open": 38516.63,
+        "high": 38521.07,
+        "low": 38436.01,
+        "close": 38441.04
+      },
+      {
+        "end_time": "09:30:00",
+        "open": 38442.46,
+        "high": 38457.5,
+        "low": 38373.31,
+        "close": 38407.71
+      },
+      {
+        "end_time": "09:35:00",
+        "open": 38454.04,
+        "high": 38519.74,
+        "low": 38415.35,
+        "close": 38519.74
+      },
+      {
+        "end_time": "09:40:00",
+        "open": 38484.09,
+        "high": 38600.05,
+        "low": 38484.09,
+        "close": 38562.58
+      },
+      {
+        "end_time": "09:45:00",
+        "open": 38565.0,
+        "high": 38690.74,
+        "low": 38522.29,
+        "close": 38678.35
+      },
+      {
+        "end_time": "09:50:00",
+        "open": 38678.62,
+        "high": 38704.89,
+        "low": 38611.95,
+        "close": 38662.33
+      },
+      {
+        "end_time": "09:55:00",
+        "open": 38664.62,
+        "high": 38702.58,
+        "low": 38617.85,
+        "close": 38648.6
+      },
+      {
+        "end_time": "10:00:00",
+        "open": 38650.45,
+        "high": 38691.18,
+        "low": 38581.07,
+        "close": 38581.07
+      },
+      {
+        "end_time": "10:05:00",
+        "open": 38579.85,
+        "high": 38642.11,
+        "low": 38510.59,
+        "close": 38597.08
+      },
+      {
+        "end_time": "10:10:00",
+        "open": 38597.7,
+        "high": 38633.85,
+        "low": 38579.11,
+        "close": 38597.76
+      },
+      {
+        "end_time": "10:15:00",
+        "open": 38636.89,
+        "high": 38651.81,
+        "low": 38591.99,
+        "close": 38632.35
+      },
+      {
+        "end_time": "10:20:00",
+        "open": 38631.8,
+        "high": 38631.8,
+        "low": 38536.06,
+        "close": 38536.06
+      },
+      {
+        "end_time": "10:25:00",
+        "open": 38533.77,
+        "high": 38602.05,
+        "low": 38496.8,
+        "close": 38595.29
+      },
+      {
+        "end_time": "10:30:00",
+        "open": 38559.4,
+        "high": 38607.87,
+        "low": 38558.32,
+        "close": 38582.37
+      },
+      {
+        "end_time": "10:35:00",
+        "open": 38628.4,
+        "high": 38642.65,
+        "low": 38577.18,
+        "close": 38642.65
+      },
+      {
+        "end_time": "10:40:00",
+        "open": 38640.74,
+        "high": 38698.65,
+        "low": 38604.45,
+        "close": 38691.15
+      },
+      {
+        "end_time": "10:45:00",
+        "open": 38693.56,
+        "high": 38791.93,
+        "low": 38692.27,
+        "close": 38722.71
+      },
+      {
+        "end_time": "10:50:00",
+        "open": 38722.38,
+        "high": 38727.07,
+        "low": 38651.27,
+        "close": 38672.49
+      },
+      {
+        "end_time": "10:55:00",
+        "open": 38710.45,
+        "high": 38711.47,
+        "low": 38625.36,
+        "close": 38631.57
+      },
+      {
+        "end_time": "11:00:00",
+        "open": 38630.74,
+        "high": 38689.65,
+        "low": 38625.77,
+        "close": 38637.38
+      },
+      {
+        "end_time": "11:05:00",
+        "open": 38640.0,
+        "high": 38711.46,
+        "low": 38636.08,
+        "close": 38711.46
+      },
+      {
+        "end_time": "11:10:00",
+        "open": 38679.55,
+        "high": 38751.39,
+        "low": 38678.31,
+        "close": 38750.38
+      },
+      {
+        "end_time": "11:15:00",
+        "open": 38749.4,
+        "high": 38868.53,
+        "low": 38749.4,
+        "close": 38865.28
+      },
+      {
+        "end_time": "11:20:00",
+        "open": 38822.1,
+        "high": 38858.93,
+        "low": 38739.83,
+        "close": 38787.36
+      },
+      {
+        "end_time": "11:25:00",
+        "open": 38827.91,
+        "high": 38830.36,
+        "low": 38747.98,
+        "close": 38747.98
+      },
+      {
+        "end_time": "11:30:00",
+        "open": 38745.47,
+        "high": 38825.69,
+        "low": 38745.47,
+        "close": 38806.16
+      },
+      {
+        "end_time": "11:35:00",
+        "open": 38808.98,
+        "high": 38817.8,
+        "low": 38767.34,
+        "close": 38771.87
+      },
+      {
+        "end_time": "11:40:00",
+        "open": 38771.75,
+        "high": 38822.63,
+        "low": 38764.19,
+        "close": 38774.13
+      },
+      {
+        "end_time": "11:45:00",
+        "open": 38777.37,
+        "high": 38829.21,
+        "low": 38770.24,
+        "close": 38785.83
+      },
+      {
+        "end_time": "11:50:00",
+        "open": 38785.75,
+        "high": 38822.82,
+        "low": 38775.48,
+        "close": 38779.22
+      },
+      {
+        "end_time": "11:55:00",
+        "open": 38782.18,
+        "high": 38822.07,
+        "low": 38739.88,
+        "close": 38740.92
+      },
+      {
+        "end_time": "12:00:00",
+        "open": 38741.71,
+        "high": 38785.53,
+        "low": 38736.83,
+        "close": 38737.84
+      },
+      {
+        "end_time": "12:05:00",
+        "open": 38741.29,
+        "high": 38741.29,
+        "low": 38674.32,
+        "close": 38675.09
+      },
+      {
+        "end_time": "12:10:00",
+        "open": 38673.92,
+        "high": 38750.01,
+        "low": 38673.92,
+        "close": 38750.01
+      },
+      {
+        "end_time": "12:15:00",
+        "open": 38747.53,
+        "high": 38810.24,
+        "low": 38747.38,
+        "close": 38779.33
+      },
+      {
+        "end_time": "12:20:00",
+        "open": 38781.66,
+        "high": 38821.01,
+        "low": 38771.71,
+        "close": 38815.26
+      },
+      {
+        "end_time": "12:25:00",
+        "open": 38812.85,
+        "high": 38832.44,
+        "low": 38775.74,
+        "close": 38791.28
+      },
+      {
+        "end_time": "12:30:00",
+        "open": 38788.71,
+        "high": 38826.42,
+        "low": 38777.96,
+        "close": 38820.65
+      },
+      {
+        "end_time": "12:35:00",
+        "open": 38820.67,
+        "high": 38825.32,
+        "low": 38744.59,
+        "close": 38748.74
+      },
+      {
+        "end_time": "12:40:00",
+        "open": 38752.9,
+        "high": 38792.92,
+        "low": 38742.13,
+        "close": 38750.6
+      },
+      {
+        "end_time": "12:45:00",
+        "open": 38746.94,
+        "high": 38795.2,
+        "low": 38736.58,
+        "close": 38778.13
+      },
+      {
+        "end_time": "12:50:00",
+        "open": 38737.43,
+        "high": 38779.88,
+        "low": 38715.01,
+        "close": 38752.34
+      },
+      {
+        "end_time": "12:55:00",
+        "open": 38757.71,
+        "high": 38778.46,
+        "low": 38721.06,
+        "close": 38778.46
+      },
+      {
+        "end_time": "13:00:00",
+        "open": 38777.8,
+        "high": 38780.7,
+        "low": 38728.28,
+        "close": 38775.85
+      },
+      {
+        "end_time": "13:05:00",
+        "open": 38777.77,
+        "high": 38915.47,
+        "low": 38777.77,
+        "close": 38915.47
+      },
+      {
+        "end_time": "13:10:00",
+        "open": 38911.47,
+        "high": 38993.81,
+        "low": 38897.18,
+        "close": 38993.81
+      },
+      {
+        "end_time": "13:15:00",
+        "open": 38996.27,
+        "high": 39087.58,
+        "low": 38965.93,
+        "close": 39082.77
+      },
+      {
+        "end_time": "13:20:00",
+        "open": 39082.25,
+        "high": 39089.9,
+        "low": 39032.82,
+        "close": 39070.35
+      },
+      {
+        "end_time": "13:25:00",
+        "open": 39073.4,
+        "high": 39122.56,
+        "low": 39015.69,
+        "close": 39122.56
+      },
+      {
+        "end_time": "13:30:00",
+        "open": 39082.23,
+        "high": 39082.23,
+        "low": 39075.91,
+        "close": 39075.91
+      }
+    ],
+    "range_challenge_windows": [
+      {
+        "at": "13:25:00",
+        "window": [
+          {
+            "end_time": "13:15:00",
+            "open": 38996.27,
+            "high": 39087.58,
+            "low": 38965.93,
+            "close": 39082.77
+          },
+          {
+            "end_time": "13:20:00",
+            "open": 39082.25,
+            "high": 39089.9,
+            "low": 39032.82,
+            "close": 39070.35
+          },
+          {
+            "end_time": "13:25:00",
+            "open": 39073.4,
+            "high": 39122.56,
+            "low": 39015.69,
+            "close": 39122.56
+          }
+        ]
+      }
+    ],
+    "intraday_breadth": null
+  }
+}
