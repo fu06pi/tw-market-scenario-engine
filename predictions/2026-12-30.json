@@ -1,0 +1,50 @@
+{
+  "trading_date": "2026-12-30",
+  "generated_at": "2026-12-30T08:54:39+08:00",
+  "data_cutoff_at": "2026-12-30T08:50:00+08:00",
+  "model_version": "V1-legacy-analyst-scenario-reconstructed-late-20261230",
+  "feature_version": "1.0-asof-0850-partial-8of18",
+  "prompt_version": "tw-v1-explicit-legacy-0850-reconstruction-v1",
+  "data_manifest_hash": "384106722b5db1d676852835cd6d4e9edb8b3e54249eb507444a8351dac860c6",
+  "scenarios": {
+    "bull": 0.2,
+    "base": 0.45,
+    "bear": 0.35
+  },
+  "targets": {
+    "open_direction": "down",
+    "close_direction": "down",
+    "intraday_regime": "range",
+    "breadth_direction": "flat",
+    "expected_open_gap_bps": -69.0,
+    "expected_close_return_bps": -46.5
+  },
+  "narrative": {
+    "market_view": "【reconstructed／late_generated】2026-12-30僅依08:50前可驗證資訊晚建；未找到同日原始凍結內容。基調為開低後震盪、收盤偏弱，但前日廣度強，保留低檔承接。舊V1未校準主觀情境，非新版08:30截止/08:40保存OHLC或TimesFM準時正式樣本，獨立評估。",
+    "open_hypothesis": "open_direction=down；以12/29加權收盤38774.44為基準，情境加權預期開盤-69bp（-0.69%）。TX202701夜盤38709對同合約前日盤最後成交39062為-353點，約-0.9037%；新聞-370點是前結算39079基準，不混用。",
+    "intraday_hypothesis": "intraday_regime=range：開低後承接與賣壓拉鋸，不預設單邊走跌。前日上市廣度約82.70%、櫃買+4.11%，提供修復背景；今晚Fed紀要前可能觀望。路徑未經分鐘資料校準，不能由日OHLC直接推導。",
+    "close_hypothesis": "close_direction=down；機率加權相對前收預期-46.5bp（-0.465%）。Base錨點接近平盤，Bear尾端使平均偏負；期望值不是最可能單一情境，也非報酬保證。",
+    "breadth_hypothesis": "breadth_direction=flat、低信心；上市上漲家數/(上漲+下跌家數)介於45%至55%，平盤排除。預期前日普漲降溫，但不將前日846漲177跌當成今日已知廣度。",
+    "bull_script": "Bull20%：開低壓力被承接，權值與前日強勢中小股回升，收盤超過前收+50bp；錨點開盤+40bp、收盤+140bp。09:30後兩根完成5分K在前收之上且廣度≥60%，支持此路徑，不回寫凍結機率。",
+    "base_script": "Base45%：開低後反覆整理、局部回補缺口，收盤落在前收±50bp；錨點開盤-70bp、收盤-10bp。為最高單一權重，未過半。",
+    "bear_script": "Bear35%：半導體賣壓擴散、殖利率壓力壓過前日承接，收盤低於前收-50bp；錨點開盤-130bp、收盤-200bp。若連續兩根完成5分K低於前收-100bp且廣度<40%，支持空方延續。"
+  },
+  "key_drivers": [
+    "TX202701完成夜盤38709，較同合約前日盤39062跌353點（約-0.9037%）；較前結算跌370點屬不同分母。",
+    "完成美股12/29：Nasdaq約-0.61%、費半報導約-1.9%、台積電ADR-1.56%收342.59美元，半導體承壓。",
+    "美10年債市場殖利率報5.063%、上升2.8bp；來源為同篇市場報導，非混接官方常數到期殖利率。",
+    "12/29加權38774.44、漲2.39%；上市846漲177跌，櫃買300.75、漲4.11%；前日修復有廣度，不保證今日續漲。",
+    "央行美元/台幣33.025、前值33.031；CNA報外資前日買超224.44億元，屬既有背景不是今日即時買盤。",
+    "Fed紀要預定12/31台北03:00公布，尚未公布。台積電資安僅有未證實聲稱，不當成已確認停產；晶片管制和地緣事件維持消息風險。"
+  ],
+  "invalidation_conditions": [
+    "實際開盤相對前收≥-5bp，開盤down失效。",
+    "實際收盤相對前收≥-5bp，收盤down失效；±5bp為中性帶。",
+    "range需分鐘資料另驗：09:30起相對開盤單向偏離逾100bp且連續三根完成5分K未回到開盤±25bp，視為震盪假說受到挑戰；資料不足不評分。",
+    "09:30後兩根完成5分K高於前收38774.44且廣度≥60%，支持Bull；只是未來條件不是本次已知行情。",
+    "兩根完成5分K低於前收-100bp且廣度<40%，支持Bear；不修改已凍結機率。",
+    "收盤上市廣度低於45%或高於55%，flat失效；家數缺漏標為無法評估，不補零。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "fdfdc7a9a1bd285d2757e4035605d54573ac82664ec5aff35db15344fa257287"
+}
