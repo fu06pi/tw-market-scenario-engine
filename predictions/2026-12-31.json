@@ -1,0 +1,46 @@
+{
+  "trading_date": "2026-12-31",
+  "generated_at": "2026-12-31T08:58:30+08:00",
+  "data_cutoff_at": "2026-12-31T08:50:00+08:00",
+  "model_version": "v1-legacy-analyst-scenario-20261231-uncalibrated",
+  "feature_version": "1.0-asof0850-partial-20261231",
+  "prompt_version": "user-v1-scenario-reconstruction-20261231-v1",
+  "data_manifest_hash": "155c7ae6340f69f9d0244b4eb0ef3764f1c51140d8524c7b580a5813609a46b5",
+  "scenarios": {
+    "bull": 0.15,
+    "base": 0.45,
+    "bear": 0.4
+  },
+  "targets": {
+    "open_direction": "down",
+    "close_direction": "down",
+    "intraday_regime": "range",
+    "breadth_direction": "down",
+    "expected_open_gap_bps": -148.5,
+    "expected_close_return_bps": -87.0
+  },
+  "narrative": {
+    "market_view": "延遲補建的 legacy 研究情境：外部風險偏空，預期低開後弱勢震盪，收盤仍低於前收。不是08:50前已存在的正式樣本，亦非新版OHLC模型輸出；機率未校準。",
+    "open_hypothesis": "預期低開，混合情境期望開盤缺口-148.5bp。TX202701已完成夜盤收38470，對同合約前日盤最後成交39205下跌735點；此基準不同於交易所對結算價的-720點。",
+    "intraday_hypothesis": "主路徑為低開後嘗試修復、反彈遇壓的弱勢區間，標籤range；不是從日線推定高低點順序，路徑尚未經盤中資料驗證。",
+    "close_hypothesis": "預期收盤偏低，混合期望報酬-87bp，相對12/30加權前收39075.91。Base情境本身接近平盤偏低，但Bear尾部拉低整體期望；不保證收盤反彈。",
+    "breadth_hypothesis": "預期跌家優勢，電子/半導體承壓；前日加權上漲而OTC下跌顯示指數與中小型股分歧。未驗證個股漲跌家數模型，資安相對強勢不等於全市場普漲。",
+    "bull_script": "Bull15%：負面消息被消化，台積電與權值支撐擴散至其他族群；低開顯著收斂並翻正，收盤情境錨+120bp。須有廣度改善支持，非只靠少數股拉抬。",
+    "base_script": "Base45%：夜盤跌勢在開盤部分反映，隨後修復但量能與廣度不足，收盤近前收偏低；開盤/收盤情境錨-130/-20bp，屬弱勢區間而非確認轉多。",
+    "bear_script": "Bear40%：半導體賣壓及年底風險減碼持續，低開反彈失敗且跌勢擴散，收盤情境錨-240bp，開盤錨-210bp。"
+  },
+  "key_drivers": [
+    "同合約夜盤報酬約-1.875%；非以結算差或跨月份連續合約混算。",
+    "美股12/30 Nasdaq約-0.83%、SOX約-1.5%、TSM ADR-0.35%。",
+    "Fed紀要已於今日03:00公布；後續升息取向為已知背景，不再列作待公布事件。",
+    "前日加權+0.78%而OTC約-0.263%；新臺幣貶至33.050/美元。",
+    "10年債殖利率5.055%、當日下降0.8bp，不能誤述為各期限同步上升；WTI跌3.3%可能減輕部分通膨壓力。"
+  ],
+  "invalidation_conditions": [
+    "若開盤後加權回到39075.91上方並連續30分鐘守穩，且上漲家數超過下跌家數，低開弱勢主敘事失效；僅供盤後檢驗，不修改凍結快照。",
+    "若盤中跌破開盤後首30分鐘低點且隨後30分鐘無法收復、下跌家數超過上漲家數，Base修復路徑失效並偏向Bear。",
+    "若出現08:50後新政策或公司重大消息，屬資訊集合外衝擊；不得用它回填當日晨間數字。"
+  ],
+  "v0_references": [],
+  "snapshot_hash": "a23e2d183d1905a5508f17e941a98495717df97c37851b0cdb3f27bfe79daa79"
+}
