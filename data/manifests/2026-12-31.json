@@ -1,0 +1,354 @@
+{
+  "trading_date": "2026-12-31",
+  "generated_at": "2026-12-31T08:58:30+08:00",
+  "data_cutoff_at": "2026-12-31T08:50:00+08:00",
+  "status": "reconstructed",
+  "reconstructed": true,
+  "late_generated": true,
+  "official_on_time_prediction": false,
+  "evaluation_cohort": "legacy_scenario_late_reconstructed_uncalibrated",
+  "prediction_path": "predictions/2026-12-31.json",
+  "retrieval_window": {
+    "start": "2026-12-31T08:53:49+08:00",
+    "end": "2026-12-31T08:58:30+08:00"
+  },
+  "scope": "TAIEX legacy scenario, returns relative to previous TAIEX close. TX202701 completed night is an explanatory feature, not a forecast of TX day OHLC.",
+  "authority_resolution": "Explicit current user asks legacy scenario with08:50 cutoff and V0 read-only. Repo newer OHLC08:30/08:40 rules retained and not modified; this sample fails on-time gate and is excluded from new-model OHLC and genuine pre-open forward evaluation.",
+  "same_day_snapshot_check": {
+    "path": "predictions/2026-12-31.json",
+    "result": "GitHub API404 NOT_FOUND",
+    "other_prediction_dates_read": false,
+    "original_same_day_frozen_content_found": false
+  },
+  "sources": [
+    {
+      "id": "calendar",
+      "url": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?date=2026&response=html",
+      "available_at": "2026-12-30T23:59:59+08:00",
+      "availability_basis": "2026 official calendar, indexed yesterday; Dec 31 is Thursday and absent from closure list. Jan 1 closure independently announced Dec 18.",
+      "facts": {
+        "trading_date": "2026-12-31",
+        "is_trading_day": true
+      },
+      "refs": [
+        "turn985762056view2"
+      ]
+    },
+    {
+      "id": "jan1_holiday",
+      "url": "https://www.twse.com.tw/zh/announcement/announcement/detail.html?9FCECE8DFAC711F19A80005056BE3760=",
+      "available_at": "2026-12-18T23:59:59+08:00",
+      "availability_basis": "Official announcement dated Dec 18; conservative end-of-date bound, not a fabricated exact publication time.",
+      "facts": {
+        "next_holiday": "2027-01-01"
+      },
+      "refs": [
+        "turn985762056view3"
+      ]
+    },
+    {
+      "id": "tx_night",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel?commodity_id=TX&marketCode=1",
+      "available_at": "2026-12-31T05:09:28+08:00",
+      "availability_basis": "Official completed-night table; contemporaneous UDN 05:09:28 report independently confirms last 38470 before cutoff.",
+      "corroboration_url": "https://money.udn.com/money/story/11112/9972141?from=edn_hottestlist_rank",
+      "facts": {
+        "exchange_trading_date": "2026-12-31",
+        "session_start": "2026-12-30T15:00:00+08:00",
+        "session_end": "2026-12-31T05:00:00+08:00",
+        "contract": "TX202701",
+        "open": 39178,
+        "high": 39358,
+        "low": 38215,
+        "last": 38470,
+        "volume_contracts": 28447,
+        "exchange_display_change_vs_settlement": -720,
+        "exchange_display_change_pct": -1.84
+      },
+      "refs": [
+        "turn778893746view5",
+        "turn985762056search2"
+      ]
+    },
+    {
+      "id": "tx_day_previous",
+      "url": "https://www.taifex.com.tw/cht/3/futDailyMarketExcel",
+      "available_at": "2026-12-31T05:09:28+08:00",
+      "availability_basis": "Official Dec 30 daytime table, not Dec 31 daytime. Night last 38470 and published delta -720 independently imply settlement39190. Completed previous daytime values only.",
+      "facts": {
+        "exchange_trading_date": "2026-12-30",
+        "contract": "TX202701",
+        "open": 38856,
+        "high": 39329,
+        "low": 38580,
+        "last": 39205,
+        "settlement": 39190,
+        "day_volume_contracts": 43102
+      },
+      "refs": [
+        "turn778893746view6"
+      ]
+    },
+    {
+      "id": "us_market",
+      "url": "https://money.udn.com/money/story/123398/9972210?from=edn_newestlist_cate_side",
+      "available_at": "2026-12-31T06:30:41+08:00",
+      "availability_basis": "Explicit article publication timestamp. US Dec30 completed regular session, no Dec31 US observations.",
+      "facts": {
+        "us_session_date": "2026-12-30",
+        "nasdaq_close": 24729.82,
+        "nasdaq_change_points": -206.51,
+        "sox_return_pct_rounded": -1.5,
+        "us10y_yield_pct": 5.055,
+        "us10y_delta_bps": -0.8,
+        "us30y_yield_pct": 5.47
+      },
+      "refs": [
+        "turn956891891view0"
+      ]
+    },
+    {
+      "id": "adr",
+      "url": "https://money.udn.com/money/story/123398/9972217?from=edn_editorrelated_story",
+      "available_at": "2026-12-31T06:52:28+08:00",
+      "availability_basis": "Explicit article publication timestamp. ADR regular close and quoted daily return; do not infer today Taiwan cash price from premium.",
+      "facts": {
+        "us_session_date": "2026-12-30",
+        "tsm_adr_close_usd": 341.38,
+        "tsm_adr_return_pct_rounded": -0.35
+      },
+      "refs": [
+        "turn753866258view1"
+      ]
+    },
+    {
+      "id": "fed_release",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "available_at": "2026-12-31T03:00:00+08:00",
+      "availability_basis": "Official release Dec30 14:00 EST; converted to Taipei Dec31 03:00. Actual release confirmed, not only scheduled.",
+      "facts": {
+        "meeting_dates": "2026-12-08/2026-12-09",
+        "released": true
+      },
+      "refs": [
+        "turn753866258view0"
+      ]
+    },
+    {
+      "id": "fed_minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "available_at": "2026-12-31T03:00:00+08:00",
+      "availability_basis": "Minutes linked by official release; all participants supported a 25bp increase at the Dec meeting, almost all judged further increases likely appropriate. This is a release of a past decision, not a new rate decision today.",
+      "facts": {
+        "qualitative_signal": "hawkish",
+        "future_hikes_conditional": true
+      },
+      "refs": [
+        "turn581724473view0"
+      ]
+    },
+    {
+      "id": "oil",
+      "url": "https://money.udn.com/money/story/5599/9972143",
+      "available_at": "2026-12-31T05:12:20+08:00",
+      "availability_basis": "CNA wire with explicit publication timestamp, completed US Dec30 futures settlements.",
+      "facts": {
+        "wti_feb2027_usd": 76.36,
+        "wti_return_pct_rounded": -3.3,
+        "brent_feb2027_usd": 87.03,
+        "brent_return_pct_rounded": -2.6
+      },
+      "refs": [
+        "turn778893746view0"
+      ]
+    },
+    {
+      "id": "fx",
+      "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+      "available_at": "2026-12-30T17:00:00+08:00",
+      "availability_basis": "CBC states daily bank closing FX is provided between16:00-17:00; use conservative publication bound17:00 for dated Dec30 row.",
+      "facts": {
+        "date": "2026-12-30",
+        "usd_twd": 33.05,
+        "previous_usd_twd": 33.025
+      },
+      "refs": [
+        "turn985762056view4"
+      ]
+    },
+    {
+      "id": "taiwan_previous",
+      "url": "https://money.udn.com/money/story/5607/9970909?from=edn_newest_index",
+      "available_at": "2026-12-30T14:03:59+08:00",
+      "availability_basis": "Explicit dated previous-day close report. Broader universe breadth counts conflict across vendors; excluded rather than reconciled by guess.",
+      "facts": {
+        "date": "2026-12-30",
+        "taiex_close": 39075.91,
+        "taiex_change_points": 301.47,
+        "turnover_twd_100m_rounded": 4584,
+        "tsmc_close_twd": 2175,
+        "tsmc_change_twd": 35
+      },
+      "refs": [
+        "turn753866258view2"
+      ]
+    },
+    {
+      "id": "otc_previous",
+      "url": "https://ww2.money-link.com.tw/realtimenews/Index.aspx?NType=0002&PGNum=13",
+      "available_at": "2026-12-30T13:39:00+08:00",
+      "availability_basis": "Dated 13:39 news index quotes 13:30 OTC close299.96 change-.79; return independently calculated vs300.75. No intraday Dec31 quotes.",
+      "facts": {
+        "date": "2026-12-30",
+        "otc_close": 299.96,
+        "otc_change_points": -0.79,
+        "previous_otc_close": 300.75
+      },
+      "refs": [
+        "turn778893746search11",
+        "turn778893746search6"
+      ]
+    },
+    {
+      "id": "tsmc_dividend",
+      "url": "https://pr.tsmc.com/english/news/3332",
+      "available_at": "2026-08-11T23:59:59+08:00",
+      "availability_basis": "Official TSMC release dated Aug11; end-of-date bound only. Jan7 payment is not Dec31 ex-dividend.",
+      "facts": {
+        "dividend_twd_per_share": 7,
+        "payment_date": "2027-01-07",
+        "ex_dividend_date": "2026-12-10"
+      },
+      "refs": [
+        "turn753866258view3"
+      ]
+    }
+  ],
+  "fetched_at_policy": "All extraction performed within retrieval_window; actual retrieval later than cutoff is not claimed as historical availability. available_at values are publisher timestamps or explicitly labelled conservative bounds.",
+  "repo_versions": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "eaa33e134bb338645c30114d24a7b50344ded145"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha": "ee10da2f44adc69268c7f7e66dd8931d95c93628"
+    },
+    {
+      "path": "CODEX_HANDOFF.md",
+      "git_blob_sha": "07d703d3b307cd0d0eb358df2ce39142b9b1ae13"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "git_blob_sha": "8ef47c0e2b37a7bdff2a89373dd627d541276991"
+    },
+    {
+      "path": "config/features.yaml",
+      "git_blob_sha": "c9552c952e59cded043ada6eecea8773460988ef"
+    },
+    {
+      "path": "config/targets.yaml",
+      "git_blob_sha": "20fcb74502be89841c2dddfb55091160f39d8035"
+    },
+    {
+      "path": "schemas/prediction_snapshot.schema.json",
+      "git_blob_sha": "77edf088921c9ae8556d707a7abb5f42c627935c"
+    },
+    {
+      "path": "src/tw_scenario/models.py",
+      "git_blob_sha": "b512fc39335cba97c7f0cf76ee67e01b74fecbe1"
+    },
+    {
+      "path": "src/tw_scenario/snapshot.py",
+      "git_blob_sha": "9a8f8c57d2da8c7b702420edc9c1ea7bd9f8830b"
+    },
+    {
+      "path": "docs/methodology/RESEARCH_DESIGN.md",
+      "git_blob_sha": "e9a84e2017233ff1506add30acd84ef6a085dde2"
+    }
+  ],
+  "model": {
+    "version": "v1-legacy-analyst-scenario-20261231-uncalibrated",
+    "inference": "Independent analyst judgement, no trained estimator or TimesFM executed; no empirical calibration asserted.",
+    "probabilities": {
+      "bull": 0.15,
+      "base": 0.45,
+      "bear": 0.4
+    },
+    "conditional_anchors_bps": {
+      "bull": {
+        "open": -40,
+        "close": 120
+      },
+      "base": {
+        "open": -130,
+        "close": -20
+      },
+      "bear": {
+        "open": -210,
+        "close": -240
+      }
+    },
+    "aggregation": "Probability-weighted conditional anchors. These are subjective scenario assumptions, not fitted conditional means or confidence intervals.",
+    "reason": "Large completed-night decline and weak SOX dominate opening risk; relatively smaller ADR decline, slight10y easing and possible year-end support leave a partial recovery base case. Downside tail keeps expected close negative.",
+    "primary_regime": "range",
+    "regime_and_breadth_validation": "Unvalidated hypotheses, not inferable from daily OHLC alone."
+  },
+  "features": {
+    "taifex_night_return_pct": -1.8747608723377107,
+    "sox_return_pct": -1.5,
+    "nasdaq_return_pct": -0.8281491302048057,
+    "tsmc_adr_return_pct": -0.35,
+    "usd_twd_return_pct": 0.07570022710068347,
+    "us10y_delta_bps": -0.8,
+    "oil_return_pct": -3.3,
+    "tsmc_weight_proxy": null,
+    "top10_weight_concentration": null,
+    "previous_day_breadth_ratio": null,
+    "previous_day_otc_return_pct": -0.2626766417290205,
+    "macro_event_count_high_impact": null,
+    "tsmc_event_flag": 1,
+    "major_company_event_count": null,
+    "ex_dividend_weight_points": null,
+    "catalyst_age_hours": null,
+    "previous_day_stock_return_pct": null,
+    "previous_day_relative_volume": null
+  },
+  "v0": {
+    "consulted": false,
+    "modified": false,
+    "references": [],
+    "reason": "Optional V0 reference not used; no Sheet API writes or schedule changes."
+  },
+  "limitations": [
+    "No original same-day pre-cutoff frozen payload located in checked repository/local workspace.",
+    "Reconstructed from dated public sources; not an on-time formal sample, no contemporaneous publication proof claimed.",
+    "US equity/rates/oil use timestamped secondary reports where official historical quote extraction was not completed; returns may be rounded.",
+    "Conflicting previous-day stock-universe breadth counts excluded. No verified exact concentration, ex-dividend index impact or comprehensive macro/company event count.",
+    "Company-event coverage limited to verified TSMC announced dividend and broad risk context; not an exhaustive event census.",
+    "No intraday bars, calibrated scenario probabilities, fitted model, prediction intervals or forward accuracy claim.",
+    "No same-day Taiwan daytime open/high/low/close, after08:50 article content or previous prediction quantities used."
+  ],
+  "retrieval_errors": [
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "error": "Internal Error ()",
+      "recovery": "Recovered by clicking official Fed home -> release -> HTML minutes; actual content read."
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+      "error": "Internal Error ()",
+      "recovery": "Used recovered official HTML minutes."
+    },
+    {
+      "url": "https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=2002&SN=6405973001",
+      "error": "Internal Error ()",
+      "recovery": "Used dated13:39 news index and other previous-day OTC quote; do not invent missing page."
+    }
+  ],
+  "feature_notes": {
+    "tsmc_event_flag": "Known future dividend payment; no same-day ex-dividend asserted.",
+    "previous_day_stock_return_pct": "Null: ambiguous individual-stock target, not silently substituted TAIEX return.",
+    "catalyst_age_hours": "Null: multiple catalysts and no single declared age aggregation."
+  }
+}
